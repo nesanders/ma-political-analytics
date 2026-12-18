@@ -5,14 +5,110 @@ district_id: '007'
 district_name: 1st Berkshire District
 geo_slug: house-1st-berkshire-district-2022-present
 years:
+- 2026
 - 2024
 - 2022
-lean_dem_share: 0.6539
-lean_dem_share_structural: 0.6696
+lean_dem_share: 0.68
+lean_dem_share_structural: 0.6731
 competitiveness: Safe
 competitiveness_label: Safe D
 party_favored: Democratic
 results_by_year:
+- year: 2026
+  lean_dem_share: 0.68
+  competitiveness: Safe
+  competitiveness_label: Safe D
+  party_favored: Democratic
+  is_uncontested: true
+  turnout_ratio: 0.8282
+  candidates:
+  - name: John P. Barrett, III
+    slug: john-p-barrett-iii
+    party: Democratic
+    votes: 13875
+    winner: true
+    actual_two_party_share: 1.0
+    war: 0.32
+    is_incumbent: true
+    incumbent_terms: 2
+    intercept_component: 0.4977
+    intercept_component_sd: 0.0484
+    lean_component: 0.1355
+    lean_component_sd: 0.009
+    lean_standardized: 0.0755
+    lean_standardized_sd: 0.005
+    tide_component: -0.0035
+    tide_component_sd: 0.0069
+    tide_standardized: -0.0028
+    tide_standardized_sd: 0.0056
+    approval_component: 0.0255
+    approval_component_sd: 0.0039
+    approval_standardized: 0.0126
+    approval_standardized_sd: 0.0019
+    incumbency_adjustment: 0.0795
+    incumbency_adjustment_sd: 0.0123
+    incumbency_standardized: 0.0358
+    incumbency_standardized_sd: 0.0055
+    demographics_component: -0.0035
+    demographics_component_sd: 0.0176
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
+    fundraising_component: null
+    fundraising_component_sd: null
+    fundraising_standardized: null
+    fundraising_standardized_sd: null
+    demographics_tier: full
+    expected_share_resolved: 0.7312
+    war_resolved: null
+    war_resolved_sd: null
+    war_factors:
+    - District lean
+    - Statewide tide
+    - National presidential approval
+    - Incumbency
+    - District demographics (bachelor's degree %, Hispanic/Latino %, voting-age %,
+      income, median age, homeownership %, white %)
+  - name: Andrew James Fitch
+    slug: andrew-james-fitch
+    party: Other
+    votes: 158
+    winner: false
+    actual_two_party_share: 0.0114
+    war: null
+    is_incumbent: false
+    incumbent_terms: 0
+    intercept_component: null
+    intercept_component_sd: null
+    lean_component: null
+    lean_component_sd: null
+    lean_standardized: null
+    lean_standardized_sd: null
+    tide_component: null
+    tide_component_sd: null
+    tide_standardized: null
+    tide_standardized_sd: null
+    approval_component: null
+    approval_component_sd: null
+    approval_standardized: null
+    approval_standardized_sd: null
+    incumbency_adjustment: null
+    incumbency_adjustment_sd: null
+    incumbency_standardized: null
+    incumbency_standardized_sd: null
+    demographics_component: null
+    demographics_component_sd: null
+    demographics_standardized: null
+    demographics_standardized_sd: null
+    fundraising_component: null
+    fundraising_component_sd: null
+    fundraising_standardized: null
+    fundraising_standardized_sd: null
+    demographics_tier: null
+    expected_share_resolved: null
+    war_resolved: null
+    war_resolved_sd: null
+    war_factors: null
+  is_open_seat: false
 - year: 2024
   lean_dem_share: 0.6539
   competitiveness: Safe
@@ -30,34 +126,34 @@ results_by_year:
     war: 0.3461
     is_incumbent: true
     incumbent_terms: 1
-    intercept_component: 0.4996
-    intercept_component_sd: 0.0495
-    lean_component: 0.1346
-    lean_component_sd: 0.0089
-    lean_standardized: 0.0768
-    lean_standardized_sd: 0.0051
-    tide_component: 0.0001
-    tide_component_sd: 0.0064
-    tide_standardized: 0.0001
-    tide_standardized_sd: 0.0057
-    approval_component: -0.0177
-    approval_component_sd: 0.0019
-    approval_standardized: 0.0184
+    intercept_component: 0.4977
+    intercept_component_sd: 0.0484
+    lean_component: 0.1355
+    lean_component_sd: 0.009
+    lean_standardized: 0.0755
+    lean_standardized_sd: 0.005
+    tide_component: -0.0031
+    tide_component_sd: 0.0062
+    tide_standardized: -0.0028
+    tide_standardized_sd: 0.0056
+    approval_component: -0.0109
+    approval_component_sd: 0.0017
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
-    incumbency_adjustment: 0.0764
-    incumbency_adjustment_sd: 0.0129
-    incumbency_standardized: 0.0342
-    incumbency_standardized_sd: 0.0058
-    demographics_component: -0.0012
-    demographics_component_sd: 0.0206
-    demographics_standardized: -0.0012
-    demographics_standardized_sd: 0.008
+    incumbency_adjustment: 0.0795
+    incumbency_adjustment_sd: 0.0123
+    incumbency_standardized: 0.0358
+    incumbency_standardized_sd: 0.0055
+    demographics_component: -0.0035
+    demographics_component_sd: 0.0176
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: full
-    expected_share_resolved: 0.6919
+    expected_share_resolved: 0.6951
     war_resolved: null
     war_resolved_sd: null
     war_factors:
@@ -85,34 +181,34 @@ results_by_year:
     war: 0.3147
     is_incumbent: false
     incumbent_terms: 0
-    intercept_component: 0.5113
-    intercept_component_sd: 0.0495
-    lean_component: 0.1346
-    lean_component_sd: 0.0089
-    lean_standardized: 0.0768
-    lean_standardized_sd: 0.0051
-    tide_component: 0.0002
-    tide_component_sd: 0.0073
-    tide_standardized: 0.0001
-    tide_standardized_sd: 0.0057
-    approval_component: -0.0197
-    approval_component_sd: 0.0021
-    approval_standardized: 0.0184
+    intercept_component: 0.5097
+    intercept_component_sd: 0.0483
+    lean_component: 0.1355
+    lean_component_sd: 0.009
+    lean_standardized: 0.0755
+    lean_standardized_sd: 0.005
+    tide_component: -0.0036
+    tide_component_sd: 0.0071
+    tide_standardized: -0.0028
+    tide_standardized_sd: 0.0056
+    approval_component: -0.0121
+    approval_component_sd: 0.0019
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
     incumbency_adjustment: 0.0
     incumbency_adjustment_sd: 0.0
-    incumbency_standardized: 0.0342
-    incumbency_standardized_sd: 0.0058
-    demographics_component: -0.0012
-    demographics_component_sd: 0.0206
-    demographics_standardized: -0.0012
-    demographics_standardized_sd: 0.008
+    incumbency_standardized: 0.0358
+    incumbency_standardized_sd: 0.0055
+    demographics_component: -0.0035
+    demographics_component_sd: 0.0176
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: full
-    expected_share_resolved: 0.6252
+    expected_share_resolved: 0.6259
     war_resolved: null
     war_resolved_sd: null
     war_factors:
@@ -124,6 +220,55 @@ results_by_year:
       income, median age, homeownership %, white %)
   is_open_seat: null
 primaries:
+- year: 2026
+  party: Democratic
+  is_special: false
+  n_candidates: 2
+  is_contested: true
+  candidates:
+  - name: John P. Barrett, III
+    slug: john-p-barrett-iii
+    party: Democratic
+    votes: 3698
+    winner: true
+    actual_primary_share: 0.5111
+    is_incumbent: true
+    incumbent_terms: 2
+    fair_share: 0.5
+    primary_baseline_component: 0.3926
+    primary_baseline_component_sd: 0.0037
+    primary_incumbency_component: 0.1435
+    primary_incumbency_component_sd: 0.0918
+    primary_fundraising_component: 0.039
+    primary_fundraising_component_sd: 0.0023
+    primary_expected_share: 0.5751
+    primary_war: -0.064
+    primary_war_sd: 0.1636
+    primary_war_factors:
+    - Equal share among candidates
+    - Incumbency (interacted with statewide tide and district lean)
+    - Campaign fundraising
+  - name: Andrew J. Fitch
+    slug: andrew-j-fitch
+    party: Democratic
+    votes: 3538
+    winner: false
+    actual_primary_share: 0.4889
+    is_incumbent: false
+    incumbent_terms: 0
+    fair_share: 0.5
+    primary_baseline_component: 0.3926
+    primary_baseline_component_sd: 0.0037
+    primary_incumbency_component: 0.0
+    primary_incumbency_component_sd: 0.0
+    primary_fundraising_component: 0.0323
+    primary_fundraising_component_sd: 0.0019
+    primary_expected_share: 0.4249
+    primary_war: 0.064
+    primary_war_sd: 0.1636
+    primary_war_factors:
+    - Equal share among candidates
+    - Campaign fundraising
 - year: 2024
   party: Democratic
   is_special: false
@@ -139,12 +284,12 @@ primaries:
     is_incumbent: true
     incumbent_terms: 1
     fair_share: 1.0
-    primary_baseline_component: 0.8299
-    primary_baseline_component_sd: 0.0039
-    primary_incumbency_component: 0.1548
-    primary_incumbency_component_sd: 0.0977
-    primary_fundraising_component: 0.0153
-    primary_fundraising_component_sd: 0.0009
+    primary_baseline_component: 0.8353
+    primary_baseline_component_sd: 0.0038
+    primary_incumbency_component: 0.1512
+    primary_incumbency_component_sd: 0.0948
+    primary_fundraising_component: 0.0135
+    primary_fundraising_component_sd: 0.0008
     primary_expected_share: 1.0
     primary_war: null
     primary_war_sd: null
@@ -167,15 +312,15 @@ primaries:
     is_incumbent: false
     incumbent_terms: 0
     fair_share: 0.5
-    primary_baseline_component: 0.5351
+    primary_baseline_component: 0.5374
     primary_baseline_component_sd: 0.0051
     primary_incumbency_component: 0.0
     primary_incumbency_component_sd: 0.0
-    primary_fundraising_component: 0.0285
-    primary_fundraising_component_sd: 0.0017
-    primary_expected_share: 0.5636
-    primary_war: 0.1517
-    primary_war_sd: 0.1641
+    primary_fundraising_component: 0.0261
+    primary_fundraising_component_sd: 0.0015
+    primary_expected_share: 0.5635
+    primary_war: 0.1518
+    primary_war_sd: 0.1636
     primary_war_factors:
     - Equal share among candidates
     - Campaign fundraising
@@ -188,15 +333,15 @@ primaries:
     is_incumbent: false
     incumbent_terms: 0
     fair_share: 0.5
-    primary_baseline_component: 0.5351
+    primary_baseline_component: 0.5374
     primary_baseline_component_sd: 0.0051
     primary_incumbency_component: 0.0
     primary_incumbency_component_sd: 0.0
-    primary_fundraising_component: -0.0988
-    primary_fundraising_component_sd: 0.0058
-    primary_expected_share: 0.4364
-    primary_war: -0.1517
-    primary_war_sd: 0.1641
+    primary_fundraising_component: -0.101
+    primary_fundraising_component_sd: 0.006
+    primary_expected_share: 0.4365
+    primary_war: -0.1518
+    primary_war_sd: 0.1636
     primary_war_factors:
     - Equal share among candidates
     - Campaign fundraising

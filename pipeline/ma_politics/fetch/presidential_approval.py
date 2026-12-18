@@ -1,5 +1,5 @@
 """Fetch presidential job approval near each even-year MA general election
-(2002-2024), from The American Presidency Project (UCSB) — the same Gallup
+(2002-2026), from The American Presidency Project (UCSB) — the same Gallup
 approval series (plus, since Gallup discontinued the question, AP-NORC/
 CNN-SSRS/Marist/Verasight/Pew, per that site's own sourcing note) political
 scientists and journalists cite for exactly this "national fundamentals"
@@ -72,6 +72,9 @@ _PRESIDENT_BY_YEAR = {
     2020: ("donald-j-trump-public-approval", "Republican"),
     2022: ("joseph-r-biden-public-approval", "Democratic"),
     2024: ("joseph-r-biden-public-approval", "Democratic"),
+    # Trump's second term is a separate page from his first on this site
+    # (found live, 2026-12) — the first-term page's series ends Jan 2021.
+    2026: ("donald-j-trump-2nd-term-public-approval", "Republican"),
 }
 
 
@@ -112,7 +115,14 @@ def _parse_approval_table(html: str) -> pd.DataFrame:
     # table with plain integer column labels — found live, not assumed —
     # so the real one is picked by its actual column names rather than by
     # position.
-    tables = [t for t in pd.read_html(io.StringIO(html)) if "Start Date" in t.columns]
+    # Header capitalization isn't consistent across pages either — Trump's
+    # 2nd-term page says "Start date", every earlier page "Start Date"
+    # (found live, 2026-12) — so headers are normalized before matching.
+    tables = [
+        t.rename(columns=lambda c: "Start Date" if str(c).strip().lower() == "start date" else c)
+        for t in pd.read_html(io.StringIO(html))
+    ]
+    tables = [t for t in tables if "Start Date" in t.columns]
     if len(tables) != 1:
         raise ValueError(f"Expected exactly one approval table, found {len(tables)}")
     table = tables[0].dropna(subset=["Start Date", "End Date", "Approving"])
@@ -122,7 +132,7 @@ def _parse_approval_table(html: str) -> pd.DataFrame:
     return table[["start_date", "end_date", "approving"]].sort_values("end_date").reset_index(drop=True)
 
 
-def fetch_approval_by_year(year_from: int = 2002, year_to: int = 2024, session=None) -> pd.DataFrame:
+def fetch_approval_by_year(year_from: int = 2002, year_to: int = 2026, session=None) -> pd.DataFrame:
     session = session or make_session(min_interval_s=1.0)
     pages: dict[str, pd.DataFrame] = {}
     rows = []
@@ -160,7 +170,7 @@ def fetch_approval_by_year(year_from: int = 2002, year_to: int = 2024, session=N
 
 @click.command()
 @click.option("--year-from", type=int, default=2002)
-@click.option("--year-to", type=int, default=2024)
+@click.option("--year-to", type=int, default=2026)
 @click.option("--out-dir", type=click.Path(path_type=Path), default=Path("data/raw/presidential_approval"))
 @click.option("-v", "--verbose", is_flag=True)
 def main(year_from: int, year_to: int, out_dir: Path, verbose: bool):

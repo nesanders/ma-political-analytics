@@ -2088,3 +2088,68 @@ readable at both ends of the forest-plot axis; the multi-year
 attribution chart's year labels read horizontally without a head-tilt;
 uncontested trend points render hollow; results-table cells show an em
 dash instead of blank space and colored factor chips instead of prose.
+
+## 2026 election added (December 2026)
+
+PD43+ posted certified 2026 results (161 House, 41 Senate, Governor, 9
+U.S. House, U.S. Senate generals, plus every 2026 primary), and every
+model was refit with them. Fetch defaults (`fetch.pd43`,
+`fetch.campaign_finance`, `fetch.presidential_approval`) and
+`.github/workflows/backfill.yml` now run through 2026.
+
+**Rebuilt from scratch first, and checked against what was deployed.**
+This run started in a fresh container with no `data/raw`/`data/interim`,
+so everything was re-fetched (boundaries, towns, OCPF, approval, all four
+PD43+ chambers) except House/Senate/Governor/President 2002-2024, restored
+from the `pd43-raw-cache` branch. Before adding 2026, the rebuild was run
+through 2024 only and diffed against the committed site: the general and
+U.S. House models reproduced **exactly** (n=1,494, R²=0.7871, every
+coefficient identical; n=116, R²=0.9182). The only differences were in
+the primary model (R² 0.2745 -> 0.2739), traced to OCPF's filer roster
+recording each committee's *current* office: three candidates who ran
+for a different seat in 2026 (e.g. Kate Lipper-Garabedian, now "Lipper",
+filed for 5th Middlesex Senate) no longer match their earlier House
+primaries under the last-name + district + chamber matcher. A real
+limitation of that matcher, not of the rebuild; not fixed here.
+
+**Demographics recovered, not re-fetched.** api.census.gov rejects every
+request without a key and none was set in this environment. The
+2022-present districts' PL 94-171/ACS 2022 values don't change, and were
+already published in full in `site/_districts/*-2022-present.md` front
+matter, so the two `data/raw/demographics/*.parquet` inputs were rebuilt
+from those pages (with `NAME` set to the site's own district name, which
+`demographics_match.load_demographics` maps back 1:1). Byte-identical
+downstream: the reproduction check above includes the demographics terms.
+A real Census key is still needed to move to a newer ACS year.
+
+**2026 presidential approval** comes from a separate UCSB page for
+Trump's second term (`donald-j-trump-2nd-term-public-approval`; the
+first-term page ends Jan 2021), whose table header is "Start date" rather
+than "Start Date" — the parser now normalizes header case. The documented
+rule (latest poll whose window ends on or before Election Day) picks a
+single 29% reading (Oct 16-20, 2026); other late-October polls on that
+page run 31-35%. Checked how much this matters: the general model's
+`national_approval` coefficient is +0.121 at 29%, +0.136 at the October
+average (32.4%), +0.147 at 35% — so most of its drop from +0.197 is 2026
+itself, not the poll choice. Rule kept as-is for consistency with every
+earlier year.
+
+**Found and fixed: a race with no major-party candidate at all.** 2nd
+Franklin's 2026 general had only an unenrolled incumbent (Susannah
+Whipps), so `derived_metrics.compute_war`'s two-party share divided by
+zero and wrote `.inf` into the site YAML, which broke the Jekyll build
+(`jsonify` refuses Infinity). Two-party share is now null when a race has
+no Democrat and no Republican. This also creates the site's first
+Independent party page.
+
+Refit (2002-2026): general model n=1,586 contested races (+92), R²=0.7821,
+own_lean +0.706, national_approval +0.121, incumbent +0.134,
+fundraising_share +0.175, log_raised +0.0002 (still indistinguishable
+from zero); U.S. House n=126, R²=0.9074; primary n=1,562, R²=0.2726.
+Odd-year special primaries (2023, 2025) are on disk but, as before, not
+run through `derived_metrics` (it's invoked per even year).
+
+Not done: the new 2025-2026 PD43+ rows weren't pushed to the
+`pd43-raw-cache` branch (only the working branch was authorized), so a
+fresh container will need to re-fetch them — the backfill workflow, now
+extended to 2026, will do that on its next run.

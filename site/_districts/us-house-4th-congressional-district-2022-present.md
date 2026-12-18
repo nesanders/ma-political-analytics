@@ -5,14 +5,112 @@ district_id: '04'
 district_name: 4th Congressional District
 geo_slug: us-house-4th-congressional-district-2022-present
 years:
+- 2026
 - 2024
 - 2022
-lean_dem_share: 0.601
-lean_dem_share_structural: 0.6151
+lean_dem_share: 0.6127
+lean_dem_share_structural: 0.6143
 competitiveness: Safe
 competitiveness_label: Safe D
 party_favored: Democratic
 results_by_year:
+- year: 2026
+  lean_dem_share: 0.6127
+  competitiveness: Safe
+  competitiveness_label: Safe D
+  party_favored: Democratic
+  is_uncontested: false
+  turnout_ratio: 0.9898
+  candidates:
+  - name: Jake Auchincloss
+    slug: jake-auchincloss
+    party: Democratic
+    votes: 201643
+    winner: true
+    actual_two_party_share: 0.6678
+    war: 0.055
+    is_incumbent: true
+    incumbent_terms: 2
+    intercept_component: 0.6003
+    intercept_component_sd: 0.1261
+    lean_component: 0.07
+    lean_component_sd: 0.0168
+    lean_standardized: 0.0562
+    lean_standardized_sd: 0.0135
+    tide_component: 0.005
+    tide_component_sd: 0.0175
+    tide_standardized: 0.0043
+    tide_standardized_sd: 0.015
+    approval_component: 0.0328
+    approval_component_sd: 0.0106
+    approval_standardized: 0.0174
+    approval_standardized_sd: 0.0056
+    incumbency_adjustment: 0.0255
+    incumbency_adjustment_sd: 0.0543
+    incumbency_standardized: 0.0117
+    incumbency_standardized_sd: 0.0249
+    demographics_component: null
+    demographics_component_sd: null
+    demographics_standardized: null
+    demographics_standardized_sd: null
+    fundraising_component: null
+    fundraising_component_sd: null
+    fundraising_standardized: null
+    fundraising_standardized_sd: null
+    demographics_tier: null
+    expected_share_resolved: 0.7336
+    war_resolved: -0.0658
+    war_resolved_sd: 0.0589
+    war_factors:
+    - District lean
+    - Statewide tide
+    - National presidential approval
+    - Incumbency
+  - name: Thomas Stalcup
+    slug: thomas-stalcup
+    party: Republican
+    votes: 100330
+    winner: false
+    actual_two_party_share: 0.3322
+    war: -0.055
+    is_incumbent: false
+    incumbent_terms: 0
+    intercept_component: 0.3647
+    intercept_component_sd: 0.0828
+    lean_component: -0.0561
+    lean_component_sd: 0.0111
+    lean_standardized: 0.0451
+    lean_standardized_sd: 0.0089
+    tide_component: 0.0077
+    tide_component_sd: 0.0107
+    tide_standardized: -0.0066
+    tide_standardized_sd: 0.0092
+    approval_component: -0.0328
+    approval_component_sd: 0.0106
+    approval_standardized: 0.0174
+    approval_standardized_sd: 0.0056
+    incumbency_adjustment: 0.0
+    incumbency_adjustment_sd: 0.0
+    incumbency_standardized: 0.014
+    incumbency_standardized_sd: 0.0182
+    demographics_component: null
+    demographics_component_sd: null
+    demographics_standardized: null
+    demographics_standardized_sd: null
+    fundraising_component: null
+    fundraising_component_sd: null
+    fundraising_standardized: null
+    fundraising_standardized_sd: null
+    demographics_tier: null
+    expected_share_resolved: 0.2835
+    war_resolved: 0.0487
+    war_resolved_sd: 0.0589
+    war_factors:
+    - District lean
+    - Statewide tide
+    - National presidential approval
+    - Incumbency
+  is_open_seat: false
 - year: 2024
   lean_dem_share: 0.601
   competitiveness: Safe
@@ -30,24 +128,24 @@ results_by_year:
     war: 0.399
     is_incumbent: true
     incumbent_terms: 1
-    intercept_component: 0.6044
-    intercept_component_sd: 0.1297
-    lean_component: 0.08
-    lean_component_sd: 0.0171
-    lean_standardized: 0.0609
-    lean_standardized_sd: 0.013
-    tide_component: 0.0076
-    tide_component_sd: 0.0153
-    tide_standardized: 0.0072
-    tide_standardized_sd: 0.0145
-    approval_component: -0.0248
-    approval_component_sd: 0.005
-    approval_standardized: 0.0272
-    approval_standardized_sd: 0.0055
-    incumbency_adjustment: 0.0178
-    incumbency_adjustment_sd: 0.0531
-    incumbency_standardized: 0.0081
-    incumbency_standardized_sd: 0.0242
+    intercept_component: 0.6003
+    intercept_component_sd: 0.1261
+    lean_component: 0.07
+    lean_component_sd: 0.0168
+    lean_standardized: 0.0562
+    lean_standardized_sd: 0.0135
+    tide_component: 0.0044
+    tide_component_sd: 0.0156
+    tide_standardized: 0.0043
+    tide_standardized_sd: 0.015
+    approval_component: -0.014
+    approval_component_sd: 0.0046
+    approval_standardized: 0.0174
+    approval_standardized_sd: 0.0056
+    incumbency_adjustment: 0.0255
+    incumbency_adjustment_sd: 0.0543
+    incumbency_standardized: 0.0117
+    incumbency_standardized_sd: 0.0249
     demographics_component: null
     demographics_component_sd: null
     demographics_standardized: null
@@ -57,7 +155,7 @@ results_by_year:
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: null
-    expected_share_resolved: 0.685
+    expected_share_resolved: 0.6862
     war_resolved: null
     war_resolved_sd: null
     war_factors:
@@ -123,24 +221,24 @@ results_by_year:
     war: 0.3708
     is_incumbent: false
     incumbent_terms: 0
-    intercept_component: 0.6068
-    intercept_component_sd: 0.1297
-    lean_component: 0.08
-    lean_component_sd: 0.0171
-    lean_standardized: 0.0609
-    lean_standardized_sd: 0.013
-    tide_component: 0.0087
-    tide_component_sd: 0.0176
-    tide_standardized: 0.0072
-    tide_standardized_sd: 0.0145
-    approval_component: -0.0275
-    approval_component_sd: 0.0056
-    approval_standardized: 0.0272
-    approval_standardized_sd: 0.0055
+    intercept_component: 0.6032
+    intercept_component_sd: 0.1261
+    lean_component: 0.07
+    lean_component_sd: 0.0168
+    lean_standardized: 0.0562
+    lean_standardized_sd: 0.0135
+    tide_component: 0.0051
+    tide_component_sd: 0.0179
+    tide_standardized: 0.0043
+    tide_standardized_sd: 0.015
+    approval_component: -0.0156
+    approval_component_sd: 0.0051
+    approval_standardized: 0.0174
+    approval_standardized_sd: 0.0056
     incumbency_adjustment: 0.0
     incumbency_adjustment_sd: 0.0
-    incumbency_standardized: 0.0081
-    incumbency_standardized_sd: 0.0242
+    incumbency_standardized: 0.0117
+    incumbency_standardized_sd: 0.0249
     demographics_component: null
     demographics_component_sd: null
     demographics_standardized: null
@@ -150,7 +248,7 @@ results_by_year:
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: null
-    expected_share_resolved: 0.668
+    expected_share_resolved: 0.6627
     war_resolved: null
     war_resolved_sd: null
     war_factors:
@@ -160,6 +258,42 @@ results_by_year:
     - Incumbency
   is_open_seat: null
 primaries:
+- year: 2026
+  party: Democratic
+  is_special: false
+  n_candidates: 2
+  is_contested: true
+  candidates:
+  - name: Jake Auchincloss
+    slug: jake-auchincloss
+    party: Democratic
+    votes: 66952
+    winner: true
+    actual_primary_share: 0.7319
+    is_incumbent: true
+    incumbent_terms: 2
+  - name: Jason Poulos
+    slug: jason-poulos
+    party: Democratic
+    votes: 24524
+    winner: false
+    actual_primary_share: 0.2681
+    is_incumbent: false
+    incumbent_terms: 0
+- year: 2026
+  party: Republican
+  is_special: false
+  n_candidates: 1
+  is_contested: false
+  candidates:
+  - name: Thomas Stalcup
+    slug: thomas-stalcup
+    party: Republican
+    votes: 21905
+    winner: true
+    actual_primary_share: 1.0
+    is_incumbent: false
+    incumbent_terms: 0
 - year: 2024
   party: Democratic
   is_special: false

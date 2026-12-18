@@ -5,14 +5,109 @@ district_id: D28
 district_name: Suffolk and Middlesex District
 geo_slug: senate-suffolk-and-middlesex-district-2022-present
 years:
+- 2026
 - 2024
 - 2022
-lean_dem_share: 0.817
-lean_dem_share_structural: 0.8209
+lean_dem_share: 0.8343
+lean_dem_share_structural: 0.8254
 competitiveness: Safe
 competitiveness_label: Safe D
 party_favored: Democratic
 results_by_year:
+- year: 2026
+  lean_dem_share: 0.8343
+  competitiveness: Safe
+  competitiveness_label: Safe D
+  party_favored: Democratic
+  is_uncontested: true
+  turnout_ratio: 0.9561
+  candidates:
+  - name: William N. Brownsberger
+    slug: william-n-brownsberger
+    party: Democratic
+    votes: 46750
+    winner: true
+    actual_two_party_share: 1.0
+    war: 0.1657
+    is_incumbent: true
+    incumbent_terms: 2
+    intercept_component: 0.4977
+    intercept_component_sd: 0.0484
+    lean_component: 0.2547
+    lean_component_sd: 0.0169
+    lean_standardized: 0.0755
+    lean_standardized_sd: 0.005
+    tide_component: -0.0035
+    tide_component_sd: 0.0069
+    tide_standardized: -0.0028
+    tide_standardized_sd: 0.0056
+    approval_component: 0.0255
+    approval_component_sd: 0.0039
+    approval_standardized: 0.0126
+    approval_standardized_sd: 0.0019
+    incumbency_adjustment: 0.0795
+    incumbency_adjustment_sd: 0.0123
+    incumbency_standardized: 0.0358
+    incumbency_standardized_sd: 0.0055
+    demographics_component: 0.0026
+    demographics_component_sd: 0.0078
+    demographics_standardized: 0.0009
+    demographics_standardized_sd: 0.0027
+    fundraising_component: null
+    fundraising_component_sd: null
+    fundraising_standardized: null
+    fundraising_standardized_sd: null
+    demographics_tier: core
+    expected_share_resolved: 0.8565
+    war_resolved: null
+    war_resolved_sd: null
+    war_factors:
+    - District lean
+    - Statewide tide
+    - National presidential approval
+    - Incumbency
+    - District demographics (bachelor's degree %)
+  - name: Brandon Charles Wood
+    slug: brandon-charles-wood
+    party: Other
+    votes: 4713
+    winner: false
+    actual_two_party_share: 0.1008
+    war: null
+    is_incumbent: false
+    incumbent_terms: 0
+    intercept_component: null
+    intercept_component_sd: null
+    lean_component: null
+    lean_component_sd: null
+    lean_standardized: null
+    lean_standardized_sd: null
+    tide_component: null
+    tide_component_sd: null
+    tide_standardized: null
+    tide_standardized_sd: null
+    approval_component: null
+    approval_component_sd: null
+    approval_standardized: null
+    approval_standardized_sd: null
+    incumbency_adjustment: null
+    incumbency_adjustment_sd: null
+    incumbency_standardized: null
+    incumbency_standardized_sd: null
+    demographics_component: null
+    demographics_component_sd: null
+    demographics_standardized: null
+    demographics_standardized_sd: null
+    fundraising_component: null
+    fundraising_component_sd: null
+    fundraising_standardized: null
+    fundraising_standardized_sd: null
+    demographics_tier: null
+    expected_share_resolved: null
+    war_resolved: null
+    war_resolved_sd: null
+    war_factors: null
+  is_open_seat: false
 - year: 2024
   lean_dem_share: 0.817
   competitiveness: Safe
@@ -30,34 +125,34 @@ results_by_year:
     war: 0.183
     is_incumbent: true
     incumbent_terms: 1
-    intercept_component: 0.4996
-    intercept_component_sd: 0.0495
+    intercept_component: 0.4977
+    intercept_component_sd: 0.0484
     lean_component: 0.2547
-    lean_component_sd: 0.0168
-    lean_standardized: 0.0768
-    lean_standardized_sd: 0.0051
-    tide_component: 0.0001
-    tide_component_sd: 0.0064
-    tide_standardized: 0.0001
-    tide_standardized_sd: 0.0057
-    approval_component: -0.0177
-    approval_component_sd: 0.0019
-    approval_standardized: 0.0184
+    lean_component_sd: 0.0169
+    lean_standardized: 0.0755
+    lean_standardized_sd: 0.005
+    tide_component: -0.0031
+    tide_component_sd: 0.0062
+    tide_standardized: -0.0028
+    tide_standardized_sd: 0.0056
+    approval_component: -0.0109
+    approval_component_sd: 0.0017
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
-    incumbency_adjustment: 0.0764
-    incumbency_adjustment_sd: 0.0129
-    incumbency_standardized: 0.0342
-    incumbency_standardized_sd: 0.0058
-    demographics_component: -0.0002
-    demographics_component_sd: 0.0084
-    demographics_standardized: -0.0001
-    demographics_standardized_sd: 0.0025
+    incumbency_adjustment: 0.0795
+    incumbency_adjustment_sd: 0.0123
+    incumbency_standardized: 0.0358
+    incumbency_standardized_sd: 0.0055
+    demographics_component: 0.0026
+    demographics_component_sd: 0.0078
+    demographics_standardized: 0.0009
+    demographics_standardized_sd: 0.0027
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: core
-    expected_share_resolved: 0.813
+    expected_share_resolved: 0.8204
     war_resolved: null
     war_resolved_sd: null
     war_factors:
@@ -84,34 +179,34 @@ results_by_year:
     war: 0.1752
     is_incumbent: false
     incumbent_terms: 0
-    intercept_component: 0.5113
-    intercept_component_sd: 0.0495
+    intercept_component: 0.5097
+    intercept_component_sd: 0.0483
     lean_component: 0.2547
-    lean_component_sd: 0.0168
-    lean_standardized: 0.0768
-    lean_standardized_sd: 0.0051
-    tide_component: 0.0002
-    tide_component_sd: 0.0073
-    tide_standardized: 0.0001
-    tide_standardized_sd: 0.0057
-    approval_component: -0.0197
-    approval_component_sd: 0.0021
-    approval_standardized: 0.0184
+    lean_component_sd: 0.0169
+    lean_standardized: 0.0755
+    lean_standardized_sd: 0.005
+    tide_component: -0.0036
+    tide_component_sd: 0.0071
+    tide_standardized: -0.0028
+    tide_standardized_sd: 0.0056
+    approval_component: -0.0121
+    approval_component_sd: 0.0019
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
     incumbency_adjustment: 0.0
     incumbency_adjustment_sd: 0.0
-    incumbency_standardized: 0.0342
-    incumbency_standardized_sd: 0.0058
-    demographics_component: -0.0002
-    demographics_component_sd: 0.0084
-    demographics_standardized: -0.0001
-    demographics_standardized_sd: 0.0025
+    incumbency_standardized: 0.0358
+    incumbency_standardized_sd: 0.0055
+    demographics_component: 0.0026
+    demographics_component_sd: 0.0078
+    demographics_standardized: 0.0009
+    demographics_standardized_sd: 0.0027
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: core
-    expected_share_resolved: 0.7463
+    expected_share_resolved: 0.7513
     war_resolved: null
     war_resolved_sd: null
     war_factors:
@@ -122,6 +217,55 @@ results_by_year:
     - District demographics (bachelor's degree %)
   is_open_seat: null
 primaries:
+- year: 2026
+  party: Democratic
+  is_special: false
+  n_candidates: 2
+  is_contested: true
+  candidates:
+  - name: William N. Brownsberger
+    slug: william-n-brownsberger
+    party: Democratic
+    votes: 12293
+    winner: true
+    actual_primary_share: 0.5007
+    is_incumbent: true
+    incumbent_terms: 2
+    fair_share: 0.5
+    primary_baseline_component: 0.3507
+    primary_baseline_component_sd: 0.0033
+    primary_incumbency_component: 0.1438
+    primary_incumbency_component_sd: 0.0875
+    primary_fundraising_component: 0.0897
+    primary_fundraising_component_sd: 0.0053
+    primary_expected_share: 0.5843
+    primary_war: -0.0836
+    primary_war_sd: 0.1636
+    primary_war_factors:
+    - Equal share among candidates
+    - Incumbency (interacted with statewide tide and district lean)
+    - Campaign fundraising
+  - name: Daniel Lander
+    slug: daniel-lander
+    party: Democratic
+    votes: 12258
+    winner: false
+    actual_primary_share: 0.4993
+    is_incumbent: false
+    incumbent_terms: 0
+    fair_share: 0.5
+    primary_baseline_component: 0.3507
+    primary_baseline_component_sd: 0.0033
+    primary_incumbency_component: 0.0
+    primary_incumbency_component_sd: 0.0
+    primary_fundraising_component: 0.065
+    primary_fundraising_component_sd: 0.0038
+    primary_expected_share: 0.4157
+    primary_war: 0.0836
+    primary_war_sd: 0.1636
+    primary_war_factors:
+    - Equal share among candidates
+    - Campaign fundraising
 - year: 2024
   party: Democratic
   is_special: false
@@ -137,11 +281,11 @@ primaries:
     is_incumbent: true
     incumbent_terms: 1
     fair_share: 1.0
-    primary_baseline_component: 0.806
+    primary_baseline_component: 0.8151
     primary_baseline_component_sd: 0.0038
-    primary_incumbency_component: 0.1728
-    primary_incumbency_component_sd: 0.1014
-    primary_fundraising_component: 0.0212
+    primary_incumbency_component: 0.1653
+    primary_incumbency_component_sd: 0.0987
+    primary_fundraising_component: 0.0196
     primary_fundraising_component_sd: 0.0012
     primary_expected_share: 1.0
     primary_war: null
@@ -165,12 +309,12 @@ primaries:
     is_incumbent: false
     incumbent_terms: 0
     fair_share: 1.0
-    primary_baseline_component: 0.9836
-    primary_baseline_component_sd: 0.0046
+    primary_baseline_component: 0.9858
+    primary_baseline_component_sd: 0.0045
     primary_incumbency_component: 0.0
     primary_incumbency_component_sd: 0.0
-    primary_fundraising_component: 0.0164
-    primary_fundraising_component_sd: 0.001
+    primary_fundraising_component: 0.0142
+    primary_fundraising_component_sd: 0.0008
     primary_expected_share: 1.0
     primary_war: null
     primary_war_sd: null

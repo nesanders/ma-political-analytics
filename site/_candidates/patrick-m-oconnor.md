@@ -4,6 +4,87 @@ name: Patrick M. O'Connor
 party: Republican
 races:
 - chamber: senate
+  year: 2026
+  vintage: 2022-present
+  district_name: First Plymouth and Norfolk District
+  district_url: /district/senate-first-plymouth-and-norfolk-district-2022-present/
+  party: Republican
+  votes: 62034
+  winner: true
+  actual_two_party_share: 1.0
+  war: 0.5744
+  intercept_component: 0.4686
+  intercept_component_sd: 0.0298
+  lean_component: -0.0617
+  lean_component_sd: 0.0027
+  lean_standardized: 0.0681
+  lean_standardized_sd: 0.003
+  tide_component: 0.0048
+  tide_component_sd: 0.0041
+  tide_standardized: -0.0039
+  tide_standardized_sd: 0.0033
+  approval_component: -0.0255
+  approval_component_sd: 0.0039
+  approval_standardized: 0.0126
+  approval_standardized_sd: 0.0019
+  incumbency_adjustment: 0.0
+  incumbency_adjustment_sd: 0.0
+  incumbency_standardized: 0.0602
+  incumbency_standardized_sd: 0.0036
+  demographics_component: 0.0032
+  demographics_component_sd: 0.0095
+  demographics_standardized: 0.0009
+  demographics_standardized_sd: 0.0027
+  fundraising_component: null
+  fundraising_component_sd: null
+  fundraising_standardized: null
+  fundraising_standardized_sd: null
+  demographics_tier: core
+  expected_share_resolved: 0.3894
+  war_resolved: null
+  war_resolved_sd: null
+  war_factors:
+  - District lean
+  - Statewide tide
+  - National presidential approval
+  - Incumbency
+  - District demographics (bachelor's degree %)
+  is_uncontested: true
+  is_incumbent: false
+  incumbent_terms: 0
+  is_redistricting_year: false
+  stage: general
+  is_special: false
+- chamber: senate
+  year: 2026
+  vintage: 2022-present
+  district_name: First Plymouth and Norfolk District
+  district_url: /district/senate-first-plymouth-and-norfolk-district-2022-present/
+  party: Republican
+  votes: 9876
+  winner: true
+  actual_primary_share: 1.0
+  fair_share: 1.0
+  n_candidates: 1
+  primary_baseline_component: 0.9866
+  primary_baseline_component_sd: 0.0045
+  primary_incumbency_component: 0.0
+  primary_incumbency_component_sd: 0.0
+  primary_fundraising_component: 0.0134
+  primary_fundraising_component_sd: 0.0008
+  primary_expected_share: 1.0
+  primary_war: null
+  primary_war_sd: null
+  primary_war_factors:
+  - Equal share among candidates
+  - Campaign fundraising
+  is_uncontested: true
+  is_incumbent: false
+  incumbent_terms: 0
+  is_redistricting_year: false
+  stage: primary
+  is_special: false
+- chamber: senate
   year: 2018
   vintage: 2012-2020
   district_name: Plymouth & Norfolk District
@@ -13,41 +94,42 @@ races:
   winner: true
   actual_two_party_share: 0.5352
   war: -0.2234
-  intercept_component: 0.423
-  intercept_component_sd: 0.0305
-  lean_component: 0.0248
+  intercept_component: 0.4223
+  intercept_component_sd: 0.0295
+  lean_component: 0.0246
   lean_component_sd: 0.0011
-  lean_standardized: 0.0686
-  lean_standardized_sd: 0.0029
-  tide_component: -0.0034
-  tide_component_sd: 0.0048
-  tide_standardized: -0.0023
+  lean_standardized: 0.0681
+  lean_standardized_sd: 0.003
+  tide_component: -0.0056
+  tide_component_sd: 0.0047
+  tide_standardized: -0.0039
   tide_standardized_sd: 0.0033
-  approval_component: -0.0197
-  approval_component_sd: 0.0021
-  approval_standardized: 0.0184
+  approval_component: -0.0121
+  approval_component_sd: 0.0019
+  approval_standardized: 0.0126
   approval_standardized_sd: 0.0019
-  incumbency_adjustment: 0.1337
-  incumbency_adjustment_sd: 0.0085
-  incumbency_standardized: 0.0598
-  incumbency_standardized_sd: 0.0038
+  incumbency_adjustment: 0.1338
+  incumbency_adjustment_sd: 0.0081
+  incumbency_standardized: 0.0602
+  incumbency_standardized_sd: 0.0036
   demographics_component: null
   demographics_component_sd: null
   demographics_standardized: null
   demographics_standardized_sd: null
-  fundraising_component: null
-  fundraising_component_sd: null
-  fundraising_standardized: null
-  fundraising_standardized_sd: null
+  fundraising_component: 0.0175
+  fundraising_component_sd: 0.0031
+  fundraising_standardized: 0.0413
+  fundraising_standardized_sd: 0.0035
   demographics_tier: null
-  expected_share_resolved: 0.5584
-  war_resolved: -0.0232
-  war_resolved_sd: 0.0725
+  expected_share_resolved: 0.5804
+  war_resolved: -0.0452
+  war_resolved_sd: 0.0726
   war_factors:
   - District lean
   - Statewide tide
   - National presidential approval
   - Incumbency
+  - Campaign fundraising (relative share and absolute total)
   is_uncontested: false
   is_incumbent: true
   incumbent_terms: 1
@@ -65,18 +147,19 @@ races:
   actual_primary_share: 1.0
   fair_share: 1.0
   n_candidates: 1
-  primary_baseline_component: 0.865
-  primary_baseline_component_sd: 0.0041
-  primary_incumbency_component: 0.135
-  primary_incumbency_component_sd: 0.0985
-  primary_fundraising_component: null
-  primary_fundraising_component_sd: null
+  primary_baseline_component: 0.8139
+  primary_baseline_component_sd: 0.0037
+  primary_incumbency_component: 0.1264
+  primary_incumbency_component_sd: 0.0894
+  primary_fundraising_component: 0.0597
+  primary_fundraising_component_sd: 0.0035
   primary_expected_share: 1.0
   primary_war: null
   primary_war_sd: null
   primary_war_factors:
   - Equal share among candidates
   - Incumbency (interacted with statewide tide and district lean)
+  - Campaign fundraising
   is_uncontested: true
   is_incumbent: true
   incumbent_terms: 1
@@ -93,41 +176,42 @@ races:
   winner: true
   actual_two_party_share: 0.5661
   war: 0.14
-  intercept_component: 0.4679
-  intercept_component_sd: 0.0308
-  lean_component: 0.0248
+  intercept_component: 0.4686
+  intercept_component_sd: 0.0298
+  lean_component: 0.0246
   lean_component_sd: 0.0011
-  lean_standardized: 0.0686
-  lean_standardized_sd: 0.0029
-  tide_component: 0.003
-  tide_component_sd: 0.0042
-  tide_standardized: -0.0023
+  lean_standardized: 0.0681
+  lean_standardized_sd: 0.003
+  tide_component: 0.0048
+  tide_component_sd: 0.0041
+  tide_standardized: -0.0039
   tide_standardized_sd: 0.0033
-  approval_component: -0.0059
+  approval_component: -0.0036
   approval_component_sd: 0.0006
-  approval_standardized: 0.0184
+  approval_standardized: 0.0126
   approval_standardized_sd: 0.0019
   incumbency_adjustment: 0.0
   incumbency_adjustment_sd: 0.0
-  incumbency_standardized: 0.0598
-  incumbency_standardized_sd: 0.0038
+  incumbency_standardized: 0.0602
+  incumbency_standardized_sd: 0.0036
   demographics_component: null
   demographics_component_sd: null
   demographics_standardized: null
   demographics_standardized_sd: null
-  fundraising_component: null
-  fundraising_component_sd: null
-  fundraising_standardized: null
-  fundraising_standardized_sd: null
+  fundraising_component: 0.0377
+  fundraising_component_sd: 0.0041
+  fundraising_standardized: 0.0413
+  fundraising_standardized_sd: 0.0035
   demographics_tier: null
-  expected_share_resolved: 0.4897
-  war_resolved: 0.0764
-  war_resolved_sd: 0.0725
+  expected_share_resolved: 0.5321
+  war_resolved: 0.034
+  war_resolved_sd: 0.0726
   war_factors:
   - District lean
   - Statewide tide
   - National presidential approval
   - Incumbency
+  - Campaign fundraising (relative share and absolute total)
   is_uncontested: false
   is_incumbent: false
   incumbent_terms: 0
@@ -145,17 +229,18 @@ races:
   actual_primary_share: 0.7738
   fair_share: 0.5
   n_candidates: 2
-  primary_baseline_component: 0.5599
-  primary_baseline_component_sd: 0.0054
+  primary_baseline_component: 0.5131
+  primary_baseline_component_sd: 0.0048
   primary_incumbency_component: 0.0
   primary_incumbency_component_sd: 0.0
-  primary_fundraising_component: null
-  primary_fundraising_component_sd: null
-  primary_expected_share: 0.5599
-  primary_war: 0.2139
-  primary_war_sd: 0.1641
+  primary_fundraising_component: 0.0851
+  primary_fundraising_component_sd: 0.005
+  primary_expected_share: 0.5982
+  primary_war: 0.1756
+  primary_war_sd: 0.1636
   primary_war_factors:
   - Equal share among candidates
+  - Campaign fundraising
   is_uncontested: false
   is_incumbent: false
   incumbent_terms: 0
@@ -173,17 +258,18 @@ races:
   actual_primary_share: 0.0098
   fair_share: 0.3333
   n_candidates: 3
-  primary_baseline_component: 0.2935
-  primary_baseline_component_sd: 0.0043
+  primary_baseline_component: 0.2743
+  primary_baseline_component_sd: 0.004
   primary_incumbency_component: 0.0
   primary_incumbency_component_sd: 0.0
-  primary_fundraising_component: null
-  primary_fundraising_component_sd: null
-  primary_expected_share: 0.2935
-  primary_war: -0.2837
-  primary_war_sd: 0.1641
+  primary_fundraising_component: 0.0698
+  primary_fundraising_component_sd: 0.0041
+  primary_expected_share: 0.3441
+  primary_war: -0.3343
+  primary_war_sd: 0.1636
   primary_war_factors:
   - Equal share among candidates
+  - Campaign fundraising
   is_uncontested: false
   is_incumbent: false
   incumbent_terms: 0
@@ -201,23 +287,37 @@ races:
   actual_primary_share: 0.8571
   fair_share: 0.5
   n_candidates: 2
-  primary_baseline_component: 0.5599
-  primary_baseline_component_sd: 0.0054
+  primary_baseline_component: 0.5131
+  primary_baseline_component_sd: 0.0048
   primary_incumbency_component: 0.0
   primary_incumbency_component_sd: 0.0
-  primary_fundraising_component: null
-  primary_fundraising_component_sd: null
-  primary_expected_share: 0.5599
-  primary_war: 0.2972
-  primary_war_sd: 0.1641
+  primary_fundraising_component: 0.0851
+  primary_fundraising_component_sd: 0.005
+  primary_expected_share: 0.5982
+  primary_war: 0.2589
+  primary_war_sd: 0.1636
   primary_war_factors:
   - Equal share among candidates
+  - Campaign fundraising
   is_uncontested: false
   is_incumbent: false
   incumbent_terms: 0
   is_redistricting_year: false
   stage: primary
   is_special: true
+ocpf_finance:
+  cpf_ids:
+  - 16317
+  by_year:
+    2016:
+      total_raised: 126375.0
+      total_spent: 126147.44
+    2026:
+      total_raised: 23304.67
+      total_spent: 46773.66
+    2018:
+      total_raised: 104183.0
+      total_spent: 48139.55
 title: Patrick M. O'Connor
 layout: candidate
 ---

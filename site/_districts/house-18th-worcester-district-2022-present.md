@@ -5,14 +5,118 @@ district_id: '159'
 district_name: 18th Worcester District
 geo_slug: house-18th-worcester-district-2022-present
 years:
+- 2026
 - 2024
 - 2022
-lean_dem_share: 0.4538
-lean_dem_share_structural: 0.4609
+lean_dem_share: 0.4691
+lean_dem_share_structural: 0.4636
 competitiveness: Lean
 competitiveness_label: Lean R
 party_favored: Republican
 results_by_year:
+- year: 2026
+  lean_dem_share: 0.4691
+  competitiveness: Lean
+  competitiveness_label: Lean R
+  party_favored: Republican
+  is_uncontested: false
+  turnout_ratio: 1.0319
+  candidates:
+  - name: Joseph D. McKenna
+    slug: joseph-d-mckenna
+    party: Republican
+    votes: 11102
+    winner: true
+    actual_two_party_share: 0.5725
+    war: 0.0417
+    is_incumbent: true
+    incumbent_terms: 2
+    intercept_component: 0.4223
+    intercept_component_sd: 0.0295
+    lean_component: 0.0257
+    lean_component_sd: 0.0011
+    lean_standardized: 0.0681
+    lean_standardized_sd: 0.003
+    tide_component: 0.0048
+    tide_component_sd: 0.0041
+    tide_standardized: -0.0039
+    tide_standardized_sd: 0.0033
+    approval_component: -0.0255
+    approval_component_sd: 0.0039
+    approval_standardized: 0.0126
+    approval_standardized_sd: 0.0019
+    incumbency_adjustment: 0.1338
+    incumbency_adjustment_sd: 0.0081
+    incumbency_standardized: 0.0602
+    incumbency_standardized_sd: 0.0036
+    demographics_component: -0.0021
+    demographics_component_sd: 0.0055
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
+    fundraising_component: 0.027
+    fundraising_component_sd: 0.0018
+    fundraising_standardized: 0.0413
+    fundraising_standardized_sd: 0.0035
+    demographics_tier: full
+    expected_share_resolved: 0.5859
+    war_resolved: -0.0134
+    war_resolved_sd: 0.0726
+    war_factors:
+    - District lean
+    - Statewide tide
+    - National presidential approval
+    - Incumbency
+    - District demographics (bachelor's degree %, Hispanic/Latino %, voting-age %,
+      income, median age, homeownership %, white %)
+    - Campaign fundraising (relative share and absolute total)
+  - name: Jenifer Heck
+    slug: jenifer-heck
+    party: Democratic
+    votes: 8290
+    winner: false
+    actual_two_party_share: 0.4275
+    war: -0.0417
+    is_incumbent: false
+    incumbent_terms: 0
+    intercept_component: 0.4977
+    intercept_component_sd: 0.0484
+    lean_component: -0.0285
+    lean_component_sd: 0.0019
+    lean_standardized: 0.0755
+    lean_standardized_sd: 0.005
+    tide_component: -0.0035
+    tide_component_sd: 0.0069
+    tide_standardized: -0.0028
+    tide_standardized_sd: 0.0056
+    approval_component: 0.0255
+    approval_component_sd: 0.0039
+    approval_standardized: 0.0126
+    approval_standardized_sd: 0.0019
+    incumbency_adjustment: 0.0
+    incumbency_adjustment_sd: 0.0
+    incumbency_standardized: 0.0358
+    incumbency_standardized_sd: 0.0055
+    demographics_component: -0.0021
+    demographics_component_sd: 0.0055
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
+    fundraising_component: -0.027
+    fundraising_component_sd: 0.0019
+    fundraising_standardized: 0.0413
+    fundraising_standardized_sd: 0.0035
+    demographics_tier: full
+    expected_share_resolved: 0.4621
+    war_resolved: -0.0346
+    war_resolved_sd: 0.0726
+    war_factors:
+    - District lean
+    - Statewide tide
+    - National presidential approval
+    - Incumbency
+    - District demographics (bachelor's degree %, Hispanic/Latino %, voting-age %,
+      income, median age, homeownership %, white %)
+    - Campaign fundraising (relative share and absolute total)
+  is_open_seat: false
 - year: 2024
   lean_dem_share: 0.4538
   competitiveness: Lean
@@ -30,34 +134,34 @@ results_by_year:
     war: 0.4538
     is_incumbent: true
     incumbent_terms: 1
-    intercept_component: 0.423
-    intercept_component_sd: 0.0305
-    lean_component: 0.0277
-    lean_component_sd: 0.0012
-    lean_standardized: 0.0686
-    lean_standardized_sd: 0.0029
-    tide_component: 0.0026
-    tide_component_sd: 0.0037
-    tide_standardized: -0.0023
+    intercept_component: 0.4223
+    intercept_component_sd: 0.0295
+    lean_component: 0.0257
+    lean_component_sd: 0.0011
+    lean_standardized: 0.0681
+    lean_standardized_sd: 0.003
+    tide_component: 0.0043
+    tide_component_sd: 0.0036
+    tide_standardized: -0.0039
     tide_standardized_sd: 0.0033
-    approval_component: 0.0177
-    approval_component_sd: 0.0019
-    approval_standardized: 0.0184
+    approval_component: 0.0109
+    approval_component_sd: 0.0017
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
-    incumbency_adjustment: 0.1337
-    incumbency_adjustment_sd: 0.0085
-    incumbency_standardized: 0.0598
-    incumbency_standardized_sd: 0.0038
-    demographics_component: -0.0001
-    demographics_component_sd: 0.007
-    demographics_standardized: -0.0012
-    demographics_standardized_sd: 0.008
+    incumbency_adjustment: 0.1338
+    incumbency_adjustment_sd: 0.0081
+    incumbency_standardized: 0.0602
+    incumbency_standardized_sd: 0.0036
+    demographics_component: -0.0021
+    demographics_component_sd: 0.0055
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: full
-    expected_share_resolved: 0.6047
+    expected_share_resolved: 0.5949
     war_resolved: null
     war_resolved_sd: null
     war_factors:
@@ -85,34 +189,34 @@ results_by_year:
     war: 0.468
     is_incumbent: false
     incumbent_terms: 0
-    intercept_component: 0.4347
-    intercept_component_sd: 0.0305
-    lean_component: 0.0277
-    lean_component_sd: 0.0012
-    lean_standardized: 0.0686
-    lean_standardized_sd: 0.0029
-    tide_component: 0.003
+    intercept_component: 0.4343
+    intercept_component_sd: 0.0295
+    lean_component: 0.0257
+    lean_component_sd: 0.0011
+    lean_standardized: 0.0681
+    lean_standardized_sd: 0.003
+    tide_component: 0.0049
     tide_component_sd: 0.0042
-    tide_standardized: -0.0023
+    tide_standardized: -0.0039
     tide_standardized_sd: 0.0033
-    approval_component: 0.0197
-    approval_component_sd: 0.0021
-    approval_standardized: 0.0184
+    approval_component: 0.0121
+    approval_component_sd: 0.0019
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
     incumbency_adjustment: 0.0
     incumbency_adjustment_sd: 0.0
-    incumbency_standardized: 0.0598
-    incumbency_standardized_sd: 0.0038
-    demographics_component: -0.0001
-    demographics_component_sd: 0.007
-    demographics_standardized: -0.0012
-    demographics_standardized_sd: 0.008
+    incumbency_standardized: 0.0602
+    incumbency_standardized_sd: 0.0036
+    demographics_component: -0.0021
+    demographics_component_sd: 0.0055
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: full
-    expected_share_resolved: 0.485
+    expected_share_resolved: 0.4749
     war_resolved: null
     war_resolved_sd: null
     war_factors:
@@ -124,6 +228,33 @@ results_by_year:
       income, median age, homeownership %, white %)
   is_open_seat: null
 primaries:
+- year: 2026
+  party: Democratic
+  is_special: false
+  n_candidates: 1
+  is_contested: false
+  candidates:
+  - name: Jenifer Heck
+    slug: jenifer-heck
+    party: Democratic
+    votes: 3244
+    winner: true
+    actual_primary_share: 1.0
+    is_incumbent: false
+    incumbent_terms: 0
+    fair_share: 1.0
+    primary_baseline_component: 1.0019
+    primary_baseline_component_sd: 0.0046
+    primary_incumbency_component: 0.0
+    primary_incumbency_component_sd: 0.0
+    primary_fundraising_component: -0.0019
+    primary_fundraising_component_sd: 0.0001
+    primary_expected_share: 1.0
+    primary_war: null
+    primary_war_sd: null
+    primary_war_factors:
+    - Equal share among candidates
+    - Campaign fundraising
 - year: 2024
   party: Republican
   is_special: false
@@ -139,12 +270,12 @@ primaries:
     is_incumbent: true
     incumbent_terms: 1
     fair_share: 1.0
-    primary_baseline_component: 0.844
-    primary_baseline_component_sd: 0.004
-    primary_incumbency_component: 0.17
-    primary_incumbency_component_sd: 0.0839
-    primary_fundraising_component: -0.014
-    primary_fundraising_component_sd: 0.0008
+    primary_baseline_component: 0.8451
+    primary_baseline_component_sd: 0.0039
+    primary_incumbency_component: 0.1707
+    primary_incumbency_component_sd: 0.0805
+    primary_fundraising_component: -0.0158
+    primary_fundraising_component_sd: 0.0009
     primary_expected_share: 1.0
     primary_war: null
     primary_war_sd: null
@@ -167,12 +298,12 @@ primaries:
     is_incumbent: false
     incumbent_terms: 0
     fair_share: 1.0
-    primary_baseline_component: 1.0536
-    primary_baseline_component_sd: 0.005
+    primary_baseline_component: 1.0556
+    primary_baseline_component_sd: 0.0049
     primary_incumbency_component: 0.0
     primary_incumbency_component_sd: 0.0
-    primary_fundraising_component: -0.0536
-    primary_fundraising_component_sd: 0.0031
+    primary_fundraising_component: -0.0556
+    primary_fundraising_component_sd: 0.0033
     primary_expected_share: 1.0
     primary_war: null
     primary_war_sd: null

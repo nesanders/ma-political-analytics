@@ -5,14 +5,118 @@ district_id: '032'
 district_name: 9th Essex District
 geo_slug: house-9th-essex-district-2022-present
 years:
+- 2026
 - 2024
 - 2022
-lean_dem_share: 0.5381
-lean_dem_share_structural: 0.5558
-competitiveness: Lean
-competitiveness_label: Lean D
+lean_dem_share: 0.5792
+lean_dem_share_structural: 0.5636
+competitiveness: Likely
+competitiveness_label: Likely D
 party_favored: Democratic
 results_by_year:
+- year: 2026
+  lean_dem_share: 0.5792
+  competitiveness: Likely
+  competitiveness_label: Likely D
+  party_favored: Democratic
+  is_uncontested: false
+  turnout_ratio: 0.9708
+  candidates:
+  - name: Donald H. Wong
+    slug: donald-h-wong
+    party: Republican
+    votes: 10251
+    winner: true
+    actual_two_party_share: 0.5491
+    war: 0.1284
+    is_incumbent: true
+    incumbent_terms: 2
+    intercept_component: 0.4223
+    intercept_component_sd: 0.0295
+    lean_component: -0.0449
+    lean_component_sd: 0.002
+    lean_standardized: 0.0681
+    lean_standardized_sd: 0.003
+    tide_component: 0.0048
+    tide_component_sd: 0.0041
+    tide_standardized: -0.0039
+    tide_standardized_sd: 0.0033
+    approval_component: -0.0255
+    approval_component_sd: 0.0039
+    approval_standardized: 0.0126
+    approval_standardized_sd: 0.0019
+    incumbency_adjustment: 0.1338
+    incumbency_adjustment_sd: 0.0081
+    incumbency_standardized: 0.0602
+    incumbency_standardized_sd: 0.0036
+    demographics_component: -0.0013
+    demographics_component_sd: 0.0053
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
+    fundraising_component: -0.0689
+    fundraising_component_sd: 0.0044
+    fundraising_standardized: 0.0413
+    fundraising_standardized_sd: 0.0035
+    demographics_tier: full
+    expected_share_resolved: 0.4202
+    war_resolved: 0.1289
+    war_resolved_sd: 0.0726
+    war_factors:
+    - District lean
+    - Statewide tide
+    - National presidential approval
+    - Incumbency
+    - District demographics (bachelor's degree %, Hispanic/Latino %, voting-age %,
+      income, median age, homeownership %, white %)
+    - Campaign fundraising (relative share and absolute total)
+  - name: Peter Meaney
+    slug: peter-meaney
+    party: Democratic
+    votes: 8417
+    winner: false
+    actual_two_party_share: 0.4509
+    war: -0.1284
+    is_incumbent: false
+    incumbent_terms: 0
+    intercept_component: 0.4977
+    intercept_component_sd: 0.0484
+    lean_component: 0.0498
+    lean_component_sd: 0.0033
+    lean_standardized: 0.0755
+    lean_standardized_sd: 0.005
+    tide_component: -0.0035
+    tide_component_sd: 0.0069
+    tide_standardized: -0.0028
+    tide_standardized_sd: 0.0056
+    approval_component: 0.0255
+    approval_component_sd: 0.0039
+    approval_standardized: 0.0126
+    approval_standardized_sd: 0.0019
+    incumbency_adjustment: 0.0
+    incumbency_adjustment_sd: 0.0
+    incumbency_standardized: 0.0358
+    incumbency_standardized_sd: 0.0055
+    demographics_component: -0.0013
+    demographics_component_sd: 0.0053
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
+    fundraising_component: 0.0694
+    fundraising_component_sd: 0.006
+    fundraising_standardized: 0.0413
+    fundraising_standardized_sd: 0.0035
+    demographics_tier: full
+    expected_share_resolved: 0.6376
+    war_resolved: -0.1867
+    war_resolved_sd: 0.0726
+    war_factors:
+    - District lean
+    - Statewide tide
+    - National presidential approval
+    - Incumbency
+    - District demographics (bachelor's degree %, Hispanic/Latino %, voting-age %,
+      income, median age, homeownership %, white %)
+    - Campaign fundraising (relative share and absolute total)
+  is_open_seat: false
 - year: 2024
   lean_dem_share: 0.5381
   competitiveness: Lean
@@ -30,34 +134,34 @@ results_by_year:
     war: 0.5381
     is_incumbent: true
     incumbent_terms: 1
-    intercept_component: 0.423
-    intercept_component_sd: 0.0305
-    lean_component: -0.0396
-    lean_component_sd: 0.0017
-    lean_standardized: 0.0686
-    lean_standardized_sd: 0.0029
-    tide_component: 0.0026
-    tide_component_sd: 0.0037
-    tide_standardized: -0.0023
+    intercept_component: 0.4223
+    intercept_component_sd: 0.0295
+    lean_component: -0.0449
+    lean_component_sd: 0.002
+    lean_standardized: 0.0681
+    lean_standardized_sd: 0.003
+    tide_component: 0.0043
+    tide_component_sd: 0.0036
+    tide_standardized: -0.0039
     tide_standardized_sd: 0.0033
-    approval_component: 0.0177
-    approval_component_sd: 0.0019
-    approval_standardized: 0.0184
+    approval_component: 0.0109
+    approval_component_sd: 0.0017
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
-    incumbency_adjustment: 0.1337
-    incumbency_adjustment_sd: 0.0085
-    incumbency_standardized: 0.0598
-    incumbency_standardized_sd: 0.0038
-    demographics_component: 0.0
-    demographics_component_sd: 0.0064
-    demographics_standardized: -0.0012
-    demographics_standardized_sd: 0.008
+    incumbency_adjustment: 0.1338
+    incumbency_adjustment_sd: 0.0081
+    incumbency_standardized: 0.0602
+    incumbency_standardized_sd: 0.0036
+    demographics_component: -0.0013
+    demographics_component_sd: 0.0053
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: full
-    expected_share_resolved: 0.5375
+    expected_share_resolved: 0.5251
     war_resolved: null
     war_resolved_sd: null
     war_factors:
@@ -85,34 +189,34 @@ results_by_year:
     war: 0.5736
     is_incumbent: false
     incumbent_terms: 0
-    intercept_component: 0.4347
-    intercept_component_sd: 0.0305
-    lean_component: -0.0396
-    lean_component_sd: 0.0017
-    lean_standardized: 0.0686
-    lean_standardized_sd: 0.0029
-    tide_component: 0.003
+    intercept_component: 0.4343
+    intercept_component_sd: 0.0295
+    lean_component: -0.0449
+    lean_component_sd: 0.002
+    lean_standardized: 0.0681
+    lean_standardized_sd: 0.003
+    tide_component: 0.0049
     tide_component_sd: 0.0042
-    tide_standardized: -0.0023
+    tide_standardized: -0.0039
     tide_standardized_sd: 0.0033
-    approval_component: 0.0197
-    approval_component_sd: 0.0021
-    approval_standardized: 0.0184
+    approval_component: 0.0121
+    approval_component_sd: 0.0019
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
     incumbency_adjustment: 0.0
     incumbency_adjustment_sd: 0.0
-    incumbency_standardized: 0.0598
-    incumbency_standardized_sd: 0.0038
-    demographics_component: 0.0
-    demographics_component_sd: 0.0064
-    demographics_standardized: -0.0012
-    demographics_standardized_sd: 0.008
+    incumbency_standardized: 0.0602
+    incumbency_standardized_sd: 0.0036
+    demographics_component: -0.0013
+    demographics_component_sd: 0.0053
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: full
-    expected_share_resolved: 0.4178
+    expected_share_resolved: 0.4052
     war_resolved: null
     war_resolved_sd: null
     war_factors:
@@ -124,6 +228,82 @@ results_by_year:
       income, median age, homeownership %, white %)
   is_open_seat: null
 primaries:
+- year: 2026
+  party: Democratic
+  is_special: false
+  n_candidates: 2
+  is_contested: true
+  candidates:
+  - name: Peter Meaney
+    slug: peter-meaney
+    party: Democratic
+    votes: 3514
+    winner: true
+    actual_primary_share: 0.6865
+    is_incumbent: false
+    incumbent_terms: 0
+    fair_share: 0.5
+    primary_baseline_component: 0.4438
+    primary_baseline_component_sd: 0.0042
+    primary_incumbency_component: 0.0
+    primary_incumbency_component_sd: 0.0
+    primary_fundraising_component: 0.0897
+    primary_fundraising_component_sd: 0.0053
+    primary_expected_share: 0.5335
+    primary_war: 0.153
+    primary_war_sd: 0.1636
+    primary_war_factors:
+    - Equal share among candidates
+    - Campaign fundraising
+  - name: Zosia Jean Vanmeter
+    slug: zosia-jean-vanmeter
+    party: Democratic
+    votes: 1605
+    winner: false
+    actual_primary_share: 0.3135
+    is_incumbent: false
+    incumbent_terms: 0
+    fair_share: 0.5
+    primary_baseline_component: 0.4438
+    primary_baseline_component_sd: 0.0042
+    primary_incumbency_component: 0.0
+    primary_incumbency_component_sd: 0.0
+    primary_fundraising_component: 0.0228
+    primary_fundraising_component_sd: 0.0013
+    primary_expected_share: 0.4665
+    primary_war: -0.153
+    primary_war_sd: 0.1636
+    primary_war_factors:
+    - Equal share among candidates
+    - Campaign fundraising
+- year: 2026
+  party: Republican
+  is_special: false
+  n_candidates: 1
+  is_contested: false
+  candidates:
+  - name: Donald H. Wong
+    slug: donald-h-wong
+    party: Republican
+    votes: 2006
+    winner: true
+    actual_primary_share: 1.0
+    is_incumbent: true
+    incumbent_terms: 2
+    fair_share: 1.0
+    primary_baseline_component: 0.8305
+    primary_baseline_component_sd: 0.0038
+    primary_incumbency_component: 0.1579
+    primary_incumbency_component_sd: 0.0752
+    primary_fundraising_component: 0.0117
+    primary_fundraising_component_sd: 0.0007
+    primary_expected_share: 1.0
+    primary_war: null
+    primary_war_sd: null
+    primary_war_factors:
+    - Equal share among candidates
+    - Incumbency (interacted with statewide tide and district lean)
+    - Campaign fundraising
 - year: 2024
   party: Republican
   is_special: false
@@ -139,12 +319,12 @@ primaries:
     is_incumbent: true
     incumbent_terms: 1
     fair_share: 1.0
-    primary_baseline_component: 0.8511
-    primary_baseline_component_sd: 0.004
-    primary_incumbency_component: 0.1566
-    primary_incumbency_component_sd: 0.0811
-    primary_fundraising_component: -0.0077
-    primary_fundraising_component_sd: 0.0005
+    primary_baseline_component: 0.85
+    primary_baseline_component_sd: 0.0039
+    primary_incumbency_component: 0.1595
+    primary_incumbency_component_sd: 0.0774
+    primary_fundraising_component: -0.0095
+    primary_fundraising_component_sd: 0.0006
     primary_expected_share: 1.0
     primary_war: null
     primary_war_sd: null
@@ -167,12 +347,12 @@ primaries:
     is_incumbent: false
     incumbent_terms: 0
     fair_share: 1.0
-    primary_baseline_component: 1.1058
-    primary_baseline_component_sd: 0.0052
+    primary_baseline_component: 1.1076
+    primary_baseline_component_sd: 0.0051
     primary_incumbency_component: 0.0
     primary_incumbency_component_sd: 0.0
-    primary_fundraising_component: -0.1058
-    primary_fundraising_component_sd: 0.0062
+    primary_fundraising_component: -0.1076
+    primary_fundraising_component_sd: 0.0063
     primary_expected_share: 1.0
     primary_war: null
     primary_war_sd: null

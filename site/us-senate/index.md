@@ -1,7 +1,7 @@
 ---
 layout: default
 title: U.S. Senate
-description: MA's U.S. Senate election results and candidate history, 2002-2024.
+description: MA's U.S. Senate election results and candidate history, 2002-2026.
 permalink: /us-senate/
 ---
 

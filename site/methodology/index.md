@@ -472,7 +472,7 @@ these terms without the other:
 | log(total raised + 1) | {{ site.data.war_model.coefficients.log_raised.posterior_mean | round: 4 }} | [{{ site.data.war_model.coefficients.log_raised.ci_95_low | round: 4 }}, {{ site.data.war_model.coefficients.log_raised.ci_95_high | round: 4 }}] |
 
 Fit on {{ site.data.war_model.n_finance }} candidate-races with both
-candidates' OCPF totals matched, across the full 2002-2024 backfill. A
+candidates' OCPF totals matched, across the full 2002-2026 backfill. A
 positive, clearly-nonzero fundraising-share coefficient (95% credible
 interval entirely above zero) says a candidate who raised a larger share
 of their race's two-party fundraising total also tends to outperform
@@ -560,7 +560,7 @@ reason each:
   has no "Campaign finance" section.
 
 On the last full run: n={{ site.data.us_house_war_model.n }} contested
-major-party candidate-races (2002-2024), R²={{ site.data.us_house_war_model.r_squared }},
+major-party candidate-races (2002-2026), R²={{ site.data.us_house_war_model.r_squared }},
 own-district-lean coefficient {{ site.data.us_house_war_model.coefficients.ush_own_lean.posterior_mean | round: 3 }},
 own-statewide-tide {{ site.data.us_house_war_model.coefficients.ush_own_tide.posterior_mean | round: 3 }},
 national presidential approval {{ site.data.us_house_war_model.coefficients.ush_national_approval.posterior_mean | round: 3 }},
@@ -584,10 +584,8 @@ results with no apportionment, crosswalk, or regression involved.
 
 ## Primary elections
 
-Massachusetts's 2026 state primary happened days before this section was
-written, and PD43+ has always carried primary results alongside the
-general — fetched every year of this site's backfill, just not modeled or
-shown until now. This site now gives every primary its own full
+PD43+ carries primary results alongside the general for every year of
+this site's backfill, and this site gives every primary its own full
 attribution: **primary-only candidates get a full candidate page**, even
 one who never appears in a general, and every district/seat page gets its
 own "Primary results" section alongside "Election results."
@@ -689,12 +687,11 @@ scale.
 posts a special election's own primary and general separately, same as a
 regular cycle's, and this site's backfill loop discovers every primary
 year independent of whether that year's baseline Governor/President race
-exists yet — needed for 2026, whose regular-cycle primary and general
-aren't posted as of this writing, but whose special-election primaries
-already are. Generals keep their pre-existing scope, excluding specials:
+exists yet, so a cycle's primaries can appear on the site before its
+general is posted. Generals keep their pre-existing scope, excluding specials:
 a special general shares a calendar year with that same district's own
 regular-cycle general in 30-plus district-years across this site's
-2002-2024 backfill, which the current one-row-per-(district, year)
+2002-2026 backfill, which the current one-row-per-(district, year)
 incumbency-chain logic isn't built to represent safely. A primary carries
 no such collision risk (each is keyed to its own PD43+ `election_id`, so a
 regular and a special primary in the same district/party/year each get
@@ -780,7 +777,7 @@ section rather than showing someone else's numbers.
 **{{ finance_matched }} of {{ candidate_total }} candidates**
 ({{ finance_matched | times: 100.0 | divided_by: candidate_total | round: 0 }}%)
 in this site's full backfill are matched this way, now that OCPF's own
-bulk export has been pulled for the full 2002-2024 range (see
+bulk export has been pulled for the full 2002-2026 range (see
 `fetch.campaign_finance` in `pipeline/README.md`) rather than just one
 year — the rest either have no OCPF filing on record (common for
 candidates under OCPF's low-fundraising exemption threshold) or use a last

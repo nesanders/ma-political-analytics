@@ -5,14 +5,118 @@ district_id: '117'
 district_name: 7th Plymouth District
 geo_slug: house-7th-plymouth-district-2022-present
 years:
+- 2026
 - 2024
 - 2022
-lean_dem_share: 0.4824
-lean_dem_share_structural: 0.4853
+lean_dem_share: 0.4898
+lean_dem_share_structural: 0.4868
 competitiveness: Tossup
 competitiveness_label: Tossup R
 party_favored: Republican
 results_by_year:
+- year: 2026
+  lean_dem_share: 0.4898
+  competitiveness: Tossup
+  competitiveness_label: Tossup R
+  party_favored: Republican
+  is_uncontested: false
+  turnout_ratio: 1.0046
+  candidates:
+  - name: Alyson M. Sullivan-Almeida
+    slug: alyson-m-sullivan-almeida
+    party: Republican
+    votes: 10763
+    winner: true
+    actual_two_party_share: 0.5859
+    war: 0.0756
+    is_incumbent: true
+    incumbent_terms: 1
+    intercept_component: 0.4223
+    intercept_component_sd: 0.0295
+    lean_component: 0.0093
+    lean_component_sd: 0.0004
+    lean_standardized: 0.0681
+    lean_standardized_sd: 0.003
+    tide_component: 0.0048
+    tide_component_sd: 0.0041
+    tide_standardized: -0.0039
+    tide_standardized_sd: 0.0033
+    approval_component: -0.0255
+    approval_component_sd: 0.0039
+    approval_standardized: 0.0126
+    approval_standardized_sd: 0.0019
+    incumbency_adjustment: 0.1338
+    incumbency_adjustment_sd: 0.0081
+    incumbency_standardized: 0.0602
+    incumbency_standardized_sd: 0.0036
+    demographics_component: -0.0041
+    demographics_component_sd: 0.0091
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
+    fundraising_component: 0.0409
+    fundraising_component_sd: 0.0026
+    fundraising_standardized: 0.0413
+    fundraising_standardized_sd: 0.0035
+    demographics_tier: full
+    expected_share_resolved: 0.5815
+    war_resolved: 0.0044
+    war_resolved_sd: 0.0726
+    war_factors:
+    - District lean
+    - Statewide tide
+    - National presidential approval
+    - Incumbency
+    - District demographics (bachelor's degree %, Hispanic/Latino %, voting-age %,
+      income, median age, homeownership %, white %)
+    - Campaign fundraising (relative share and absolute total)
+  - name: Rosemary Aahanna-Hill
+    slug: rosemary-aahanna-hill
+    party: Democratic
+    votes: 7608
+    winner: false
+    actual_two_party_share: 0.4141
+    war: -0.0756
+    is_incumbent: false
+    incumbent_terms: 0
+    intercept_component: 0.4977
+    intercept_component_sd: 0.0484
+    lean_component: -0.0103
+    lean_component_sd: 0.0007
+    lean_standardized: 0.0755
+    lean_standardized_sd: 0.005
+    tide_component: -0.0035
+    tide_component_sd: 0.0069
+    tide_standardized: -0.0028
+    tide_standardized_sd: 0.0056
+    approval_component: 0.0255
+    approval_component_sd: 0.0039
+    approval_standardized: 0.0126
+    approval_standardized_sd: 0.0019
+    incumbency_adjustment: 0.0
+    incumbency_adjustment_sd: 0.0
+    incumbency_standardized: 0.0358
+    incumbency_standardized_sd: 0.0055
+    demographics_component: -0.0041
+    demographics_component_sd: 0.0091
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
+    fundraising_component: -0.0411
+    fundraising_component_sd: 0.0033
+    fundraising_standardized: 0.0413
+    fundraising_standardized_sd: 0.0035
+    demographics_tier: full
+    expected_share_resolved: 0.4641
+    war_resolved: -0.05
+    war_resolved_sd: 0.0726
+    war_factors:
+    - District lean
+    - Statewide tide
+    - National presidential approval
+    - Incumbency
+    - District demographics (bachelor's degree %, Hispanic/Latino %, voting-age %,
+      income, median age, homeownership %, white %)
+    - Campaign fundraising (relative share and absolute total)
+  is_open_seat: false
 - year: 2024
   lean_dem_share: 0.4824
   competitiveness: Tossup
@@ -30,34 +134,34 @@ results_by_year:
     war: 0.4824
     is_incumbent: false
     incumbent_terms: 0
-    intercept_component: 0.4679
-    intercept_component_sd: 0.0308
-    lean_component: 0.0104
+    intercept_component: 0.4686
+    intercept_component_sd: 0.0298
+    lean_component: 0.0093
     lean_component_sd: 0.0004
-    lean_standardized: 0.0686
-    lean_standardized_sd: 0.0029
-    tide_component: 0.0026
-    tide_component_sd: 0.0037
-    tide_standardized: -0.0023
+    lean_standardized: 0.0681
+    lean_standardized_sd: 0.003
+    tide_component: 0.0043
+    tide_component_sd: 0.0036
+    tide_standardized: -0.0039
     tide_standardized_sd: 0.0033
-    approval_component: 0.0177
-    approval_component_sd: 0.0019
-    approval_standardized: 0.0184
+    approval_component: 0.0109
+    approval_component_sd: 0.0017
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
     incumbency_adjustment: 0.0
     incumbency_adjustment_sd: 0.0
-    incumbency_standardized: 0.0598
-    incumbency_standardized_sd: 0.0038
-    demographics_component: -0.0006
-    demographics_component_sd: 0.0111
-    demographics_standardized: -0.0012
-    demographics_standardized_sd: 0.008
+    incumbency_standardized: 0.0602
+    incumbency_standardized_sd: 0.0036
+    demographics_component: -0.0041
+    demographics_component_sd: 0.0091
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: full
-    expected_share_resolved: 0.498
+    expected_share_resolved: 0.489
     war_resolved: null
     war_resolved_sd: null
     war_factors:
@@ -85,34 +189,34 @@ results_by_year:
     war: 0.4882
     is_incumbent: false
     incumbent_terms: 0
-    intercept_component: 0.4347
-    intercept_component_sd: 0.0305
-    lean_component: 0.0104
+    intercept_component: 0.4343
+    intercept_component_sd: 0.0295
+    lean_component: 0.0093
     lean_component_sd: 0.0004
-    lean_standardized: 0.0686
-    lean_standardized_sd: 0.0029
-    tide_component: 0.003
+    lean_standardized: 0.0681
+    lean_standardized_sd: 0.003
+    tide_component: 0.0049
     tide_component_sd: 0.0042
-    tide_standardized: -0.0023
+    tide_standardized: -0.0039
     tide_standardized_sd: 0.0033
-    approval_component: 0.0197
-    approval_component_sd: 0.0021
-    approval_standardized: 0.0184
+    approval_component: 0.0121
+    approval_component_sd: 0.0019
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
     incumbency_adjustment: 0.0
     incumbency_adjustment_sd: 0.0
-    incumbency_standardized: 0.0598
-    incumbency_standardized_sd: 0.0038
-    demographics_component: -0.0006
-    demographics_component_sd: 0.0111
-    demographics_standardized: -0.0012
-    demographics_standardized_sd: 0.008
+    incumbency_standardized: 0.0602
+    incumbency_standardized_sd: 0.0036
+    demographics_component: -0.0041
+    demographics_component_sd: 0.0091
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: full
-    expected_share_resolved: 0.4672
+    expected_share_resolved: 0.4566
     war_resolved: null
     war_resolved_sd: null
     war_factors:
@@ -164,6 +268,61 @@ results_by_year:
     war_factors: null
   is_open_seat: null
 primaries:
+- year: 2026
+  party: Democratic
+  is_special: false
+  n_candidates: 1
+  is_contested: false
+  candidates:
+  - name: Rosemary Aahanna-Hill
+    slug: rosemary-aahanna-hill
+    party: Democratic
+    votes: 3474
+    winner: true
+    actual_primary_share: 1.0
+    is_incumbent: false
+    incumbent_terms: 0
+    fair_share: 1.0
+    primary_baseline_component: 1.0315
+    primary_baseline_component_sd: 0.0047
+    primary_incumbency_component: 0.0
+    primary_incumbency_component_sd: 0.0
+    primary_fundraising_component: -0.0315
+    primary_fundraising_component_sd: 0.0019
+    primary_expected_share: 1.0
+    primary_war: null
+    primary_war_sd: null
+    primary_war_factors:
+    - Equal share among candidates
+    - Campaign fundraising
+- year: 2026
+  party: Republican
+  is_special: false
+  n_candidates: 1
+  is_contested: false
+  candidates:
+  - name: Alyson M. Sullivan-Almeida
+    slug: alyson-m-sullivan-almeida
+    party: Republican
+    votes: 2125
+    winner: true
+    actual_primary_share: 1.0
+    is_incumbent: true
+    incumbent_terms: 1
+    fair_share: 1.0
+    primary_baseline_component: 0.8259
+    primary_baseline_component_sd: 0.0038
+    primary_incumbency_component: 0.1661
+    primary_incumbency_component_sd: 0.0773
+    primary_fundraising_component: 0.0081
+    primary_fundraising_component_sd: 0.0005
+    primary_expected_share: 1.0
+    primary_war: null
+    primary_war_sd: null
+    primary_war_factors:
+    - Equal share among candidates
+    - Incumbency (interacted with statewide tide and district lean)
+    - Campaign fundraising
 - year: 2024
   party: Republican
   is_special: false
@@ -179,12 +338,12 @@ primaries:
     is_incumbent: false
     incumbent_terms: 0
     fair_share: 1.0
-    primary_baseline_component: 1.0005
-    primary_baseline_component_sd: 0.0047
+    primary_baseline_component: 1.0027
+    primary_baseline_component_sd: 0.0046
     primary_incumbency_component: 0.0
     primary_incumbency_component_sd: 0.0
-    primary_fundraising_component: -0.0005
-    primary_fundraising_component_sd: 0.0
+    primary_fundraising_component: -0.0027
+    primary_fundraising_component_sd: 0.0002
     primary_expected_share: 1.0
     primary_war: null
     primary_war_sd: null
@@ -207,7 +366,7 @@ primaries:
     incumbent_terms: 0
     fair_share: 1.0
     primary_baseline_component: 1.0
-    primary_baseline_component_sd: 0.0047
+    primary_baseline_component_sd: 0.0046
     primary_incumbency_component: 0.0
     primary_incumbency_component_sd: 0.0
     primary_fundraising_component: null

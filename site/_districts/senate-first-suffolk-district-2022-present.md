@@ -5,14 +5,70 @@ district_id: D30
 district_name: First Suffolk District
 geo_slug: senate-first-suffolk-district-2022-present
 years:
+- 2026
 - 2024
 - 2022
-lean_dem_share: 0.7956
-lean_dem_share_structural: 0.8097
+lean_dem_share: 0.8188
+lean_dem_share_structural: 0.8127
 competitiveness: Safe
 competitiveness_label: Safe D
 party_favored: Democratic
 results_by_year:
+- year: 2026
+  lean_dem_share: 0.8188
+  competitiveness: Safe
+  competitiveness_label: Safe D
+  party_favored: Democratic
+  is_uncontested: true
+  turnout_ratio: 0.4449
+  candidates:
+  - name: Nicholas P. Collins
+    slug: nicholas-p-collins
+    party: Democratic
+    votes: 45827
+    winner: true
+    actual_two_party_share: 1.0
+    war: 0.1812
+    is_incumbent: true
+    incumbent_terms: 2
+    intercept_component: 0.4977
+    intercept_component_sd: 0.0484
+    lean_component: 0.2448
+    lean_component_sd: 0.0163
+    lean_standardized: 0.0755
+    lean_standardized_sd: 0.005
+    tide_component: -0.0035
+    tide_component_sd: 0.0069
+    tide_standardized: -0.0028
+    tide_standardized_sd: 0.0056
+    approval_component: 0.0255
+    approval_component_sd: 0.0039
+    approval_standardized: 0.0126
+    approval_standardized_sd: 0.0019
+    incumbency_adjustment: 0.0795
+    incumbency_adjustment_sd: 0.0123
+    incumbency_standardized: 0.0358
+    incumbency_standardized_sd: 0.0055
+    demographics_component: 0.0059
+    demographics_component_sd: 0.0368
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
+    fundraising_component: null
+    fundraising_component_sd: null
+    fundraising_standardized: null
+    fundraising_standardized_sd: null
+    demographics_tier: full
+    expected_share_resolved: 0.8498
+    war_resolved: null
+    war_resolved_sd: null
+    war_factors:
+    - District lean
+    - Statewide tide
+    - National presidential approval
+    - Incumbency
+    - District demographics (bachelor's degree %, Hispanic/Latino %, voting-age %,
+      income, median age, homeownership %, white %)
+  is_open_seat: false
 - year: 2024
   lean_dem_share: 0.7956
   competitiveness: Safe
@@ -30,34 +86,34 @@ results_by_year:
     war: 0.2044
     is_incumbent: true
     incumbent_terms: 1
-    intercept_component: 0.4996
-    intercept_component_sd: 0.0495
-    lean_component: 0.2458
+    intercept_component: 0.4977
+    intercept_component_sd: 0.0484
+    lean_component: 0.2448
     lean_component_sd: 0.0163
-    lean_standardized: 0.0768
-    lean_standardized_sd: 0.0051
-    tide_component: 0.0001
-    tide_component_sd: 0.0064
-    tide_standardized: 0.0001
-    tide_standardized_sd: 0.0057
-    approval_component: -0.0177
-    approval_component_sd: 0.0019
-    approval_standardized: 0.0184
+    lean_standardized: 0.0755
+    lean_standardized_sd: 0.005
+    tide_component: -0.0031
+    tide_component_sd: 0.0062
+    tide_standardized: -0.0028
+    tide_standardized_sd: 0.0056
+    approval_component: -0.0109
+    approval_component_sd: 0.0017
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
-    incumbency_adjustment: 0.0764
-    incumbency_adjustment_sd: 0.0129
-    incumbency_standardized: 0.0342
-    incumbency_standardized_sd: 0.0058
-    demographics_component: -0.0039
-    demographics_component_sd: 0.0449
-    demographics_standardized: -0.0012
-    demographics_standardized_sd: 0.008
+    incumbency_adjustment: 0.0795
+    incumbency_adjustment_sd: 0.0123
+    incumbency_standardized: 0.0358
+    incumbency_standardized_sd: 0.0055
+    demographics_component: 0.0059
+    demographics_component_sd: 0.0368
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: full
-    expected_share_resolved: 0.8004
+    expected_share_resolved: 0.8137
     war_resolved: null
     war_resolved_sd: null
     war_factors:
@@ -85,34 +141,34 @@ results_by_year:
     war: 0.1762
     is_incumbent: false
     incumbent_terms: 0
-    intercept_component: 0.5113
-    intercept_component_sd: 0.0495
-    lean_component: 0.2458
+    intercept_component: 0.5097
+    intercept_component_sd: 0.0483
+    lean_component: 0.2448
     lean_component_sd: 0.0163
-    lean_standardized: 0.0768
-    lean_standardized_sd: 0.0051
-    tide_component: 0.0002
-    tide_component_sd: 0.0073
-    tide_standardized: 0.0001
-    tide_standardized_sd: 0.0057
-    approval_component: -0.0197
-    approval_component_sd: 0.0021
-    approval_standardized: 0.0184
+    lean_standardized: 0.0755
+    lean_standardized_sd: 0.005
+    tide_component: -0.0036
+    tide_component_sd: 0.0071
+    tide_standardized: -0.0028
+    tide_standardized_sd: 0.0056
+    approval_component: -0.0121
+    approval_component_sd: 0.0019
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
     incumbency_adjustment: 0.0
     incumbency_adjustment_sd: 0.0
-    incumbency_standardized: 0.0342
-    incumbency_standardized_sd: 0.0058
-    demographics_component: -0.0039
-    demographics_component_sd: 0.0449
-    demographics_standardized: -0.0012
-    demographics_standardized_sd: 0.008
+    incumbency_standardized: 0.0358
+    incumbency_standardized_sd: 0.0055
+    demographics_component: 0.0059
+    demographics_component_sd: 0.0368
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: full
-    expected_share_resolved: 0.7337
+    expected_share_resolved: 0.7446
     war_resolved: null
     war_resolved_sd: null
     war_factors:
@@ -124,6 +180,76 @@ results_by_year:
       income, median age, homeownership %, white %)
   is_open_seat: null
 primaries:
+- year: 2026
+  party: Democratic
+  is_special: false
+  n_candidates: 3
+  is_contested: true
+  candidates:
+  - name: Nicholas P. Collins
+    slug: nicholas-p-collins
+    party: Democratic
+    votes: 11276
+    winner: true
+    actual_primary_share: 0.5399
+    is_incumbent: true
+    incumbent_terms: 2
+    fair_share: 0.3333
+    primary_baseline_component: 0.2564
+    primary_baseline_component_sd: 0.0037
+    primary_incumbency_component: 0.16
+    primary_incumbency_component_sd: 0.0977
+    primary_fundraising_component: 0.1059
+    primary_fundraising_component_sd: 0.0062
+    primary_expected_share: 0.5223
+    primary_war: 0.0176
+    primary_war_sd: 0.1636
+    primary_war_factors:
+    - Equal share among candidates
+    - Incumbency (interacted with statewide tide and district lean)
+    - Campaign fundraising
+  - name: Latoya Sherria Gayle
+    slug: latoya-sherria-gayle
+    party: Democratic
+    votes: 9105
+    winner: false
+    actual_primary_share: 0.4359
+    is_incumbent: false
+    incumbent_terms: 0
+    fair_share: 0.3333
+    primary_baseline_component: 0.2564
+    primary_baseline_component_sd: 0.0037
+    primary_incumbency_component: 0.0
+    primary_incumbency_component_sd: 0.0
+    primary_fundraising_component: 0.052
+    primary_fundraising_component_sd: 0.0031
+    primary_expected_share: 0.3084
+    primary_war: 0.1275
+    primary_war_sd: 0.1636
+    primary_war_factors:
+    - Equal share among candidates
+    - Campaign fundraising
+  - name: Juwan Khiry Skeens
+    slug: juwan-khiry-skeens
+    party: Democratic
+    votes: 506
+    winner: false
+    actual_primary_share: 0.0242
+    is_incumbent: false
+    incumbent_terms: 0
+    fair_share: 0.3333
+    primary_baseline_component: 0.2564
+    primary_baseline_component_sd: 0.0037
+    primary_incumbency_component: 0.0
+    primary_incumbency_component_sd: 0.0
+    primary_fundraising_component: -0.0872
+    primary_fundraising_component_sd: 0.0051
+    primary_expected_share: 0.1692
+    primary_war: -0.145
+    primary_war_sd: 0.1636
+    primary_war_factors:
+    - Equal share among candidates
+    - Campaign fundraising
 - year: 2024
   party: Democratic
   is_special: false
@@ -139,15 +265,15 @@ primaries:
     is_incumbent: true
     incumbent_terms: 1
     fair_share: 0.5
-    primary_baseline_component: 0.4093
+    primary_baseline_component: 0.4147
     primary_baseline_component_sd: 0.0039
-    primary_incumbency_component: 0.1777
-    primary_incumbency_component_sd: 0.1047
-    primary_fundraising_component: 0.0795
-    primary_fundraising_component_sd: 0.0047
-    primary_expected_share: 0.6664
-    primary_war: 0.1217
-    primary_war_sd: 0.1641
+    primary_incumbency_component: 0.1706
+    primary_incumbency_component_sd: 0.1022
+    primary_fundraising_component: 0.0782
+    primary_fundraising_component_sd: 0.0046
+    primary_expected_share: 0.6634
+    primary_war: 0.1247
+    primary_war_sd: 0.1636
     primary_war_factors:
     - Equal share among candidates
     - Incumbency (interacted with statewide tide and district lean)
@@ -161,15 +287,15 @@ primaries:
     is_incumbent: false
     incumbent_terms: 0
     fair_share: 0.5
-    primary_baseline_component: 0.4093
+    primary_baseline_component: 0.4147
     primary_baseline_component_sd: 0.0039
     primary_incumbency_component: 0.0
     primary_incumbency_component_sd: 0.0
-    primary_fundraising_component: -0.0758
-    primary_fundraising_component_sd: 0.0044
-    primary_expected_share: 0.3336
-    primary_war: -0.1217
-    primary_war_sd: 0.1641
+    primary_fundraising_component: -0.0781
+    primary_fundraising_component_sd: 0.0046
+    primary_expected_share: 0.3366
+    primary_war: -0.1247
+    primary_war_sd: 0.1636
     primary_war_factors:
     - Equal share among candidates
     - Campaign fundraising
@@ -188,12 +314,12 @@ primaries:
     is_incumbent: false
     incumbent_terms: 0
     fair_share: 1.0
-    primary_baseline_component: 0.9137
-    primary_baseline_component_sd: 0.0043
+    primary_baseline_component: 0.9161
+    primary_baseline_component_sd: 0.0042
     primary_incumbency_component: 0.0
     primary_incumbency_component_sd: 0.0
-    primary_fundraising_component: 0.0863
-    primary_fundraising_component_sd: 0.005
+    primary_fundraising_component: 0.0839
+    primary_fundraising_component_sd: 0.0049
     primary_expected_share: 1.0
     primary_war: null
     primary_war_sd: null

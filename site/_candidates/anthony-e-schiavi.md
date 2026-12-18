@@ -13,36 +13,36 @@ races:
   winner: false
   actual_two_party_share: 0.4306
   war: 0.0391
-  intercept_component: 0.4679
-  intercept_component_sd: 0.0308
+  intercept_component: 0.4686
+  intercept_component_sd: 0.0298
   lean_component: -0.0143
   lean_component_sd: 0.0006
-  lean_standardized: 0.0686
-  lean_standardized_sd: 0.0029
-  tide_component: 0.003
-  tide_component_sd: 0.0042
-  tide_standardized: -0.0023
+  lean_standardized: 0.0681
+  lean_standardized_sd: 0.003
+  tide_component: 0.0048
+  tide_component_sd: 0.0041
+  tide_standardized: -0.0039
   tide_standardized_sd: 0.0033
-  approval_component: -0.0059
+  approval_component: -0.0036
   approval_component_sd: 0.0006
-  approval_standardized: 0.0184
+  approval_standardized: 0.0126
   approval_standardized_sd: 0.0019
   incumbency_adjustment: 0.0
   incumbency_adjustment_sd: 0.0
-  incumbency_standardized: 0.0598
-  incumbency_standardized_sd: 0.0038
+  incumbency_standardized: 0.0602
+  incumbency_standardized_sd: 0.0036
   demographics_component: null
   demographics_component_sd: null
   demographics_standardized: null
   demographics_standardized_sd: null
-  fundraising_component: -0.0314
-  fundraising_component_sd: 0.0038
-  fundraising_standardized: 0.0444
-  fundraising_standardized_sd: 0.0038
+  fundraising_component: -0.0288
+  fundraising_component_sd: 0.0036
+  fundraising_standardized: 0.0413
+  fundraising_standardized_sd: 0.0035
   demographics_tier: null
-  expected_share_resolved: 0.4192
-  war_resolved: 0.0114
-  war_resolved_sd: 0.0725
+  expected_share_resolved: 0.4267
+  war_resolved: 0.0039
+  war_resolved_sd: 0.0726
   war_factors:
   - District lean
   - Statewide tide
@@ -66,15 +66,15 @@ races:
   actual_primary_share: 0.5261
   fair_share: 0.5
   n_candidates: 2
-  primary_baseline_component: 0.4295
+  primary_baseline_component: 0.4315
   primary_baseline_component_sd: 0.0041
   primary_incumbency_component: 0.0
   primary_incumbency_component_sd: 0.0
-  primary_fundraising_component: 0.0699
-  primary_fundraising_component_sd: 0.0041
+  primary_fundraising_component: 0.0679
+  primary_fundraising_component_sd: 0.004
   primary_expected_share: 0.4994
   primary_war: 0.0267
-  primary_war_sd: 0.1641
+  primary_war_sd: 0.1636
   primary_war_factors:
   - Equal share among candidates
   - Campaign fundraising

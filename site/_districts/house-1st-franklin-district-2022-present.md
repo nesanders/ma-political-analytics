@@ -5,14 +5,110 @@ district_id: '042'
 district_name: 1st Franklin District
 geo_slug: house-1st-franklin-district-2022-present
 years:
+- 2026
 - 2024
 - 2022
-lean_dem_share: 0.7224
-lean_dem_share_structural: 0.7308
+lean_dem_share: 0.7242
+lean_dem_share_structural: 0.7286
 competitiveness: Safe
 competitiveness_label: Safe D
 party_favored: Democratic
 results_by_year:
+- year: 2026
+  lean_dem_share: 0.7242
+  competitiveness: Safe
+  competitiveness_label: Safe D
+  party_favored: Democratic
+  is_uncontested: true
+  turnout_ratio: 0.7918
+  candidates:
+  - name: Lora L. Wondolowski
+    slug: lora-l-wondolowski
+    party: Democratic
+    votes: 15476
+    winner: true
+    actual_two_party_share: 1.0
+    war: 0.2758
+    is_incumbent: false
+    incumbent_terms: 0
+    intercept_component: 0.544
+    intercept_component_sd: 0.0485
+    lean_component: 0.1789
+    lean_component_sd: 0.0119
+    lean_standardized: 0.0755
+    lean_standardized_sd: 0.005
+    tide_component: -0.0035
+    tide_component_sd: 0.0069
+    tide_standardized: -0.0028
+    tide_standardized_sd: 0.0056
+    approval_component: 0.0255
+    approval_component_sd: 0.0039
+    approval_standardized: 0.0126
+    approval_standardized_sd: 0.0019
+    incumbency_adjustment: 0.0
+    incumbency_adjustment_sd: 0.0
+    incumbency_standardized: 0.0358
+    incumbency_standardized_sd: 0.0055
+    demographics_component: -0.003
+    demographics_component_sd: 0.0169
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
+    fundraising_component: null
+    fundraising_component_sd: null
+    fundraising_standardized: null
+    fundraising_standardized_sd: null
+    demographics_tier: full
+    expected_share_resolved: 0.7419
+    war_resolved: null
+    war_resolved_sd: null
+    war_factors:
+    - District lean
+    - Statewide tide
+    - National presidential approval
+    - Incumbency
+    - District demographics (bachelor's degree %, Hispanic/Latino %, voting-age %,
+      income, median age, homeownership %, white %)
+  - name: Amy E. Lavallee
+    slug: amy-e-lavallee
+    party: Other
+    votes: 5008
+    winner: false
+    actual_two_party_share: 0.3236
+    war: null
+    is_incumbent: false
+    incumbent_terms: 0
+    intercept_component: null
+    intercept_component_sd: null
+    lean_component: null
+    lean_component_sd: null
+    lean_standardized: null
+    lean_standardized_sd: null
+    tide_component: null
+    tide_component_sd: null
+    tide_standardized: null
+    tide_standardized_sd: null
+    approval_component: null
+    approval_component_sd: null
+    approval_standardized: null
+    approval_standardized_sd: null
+    incumbency_adjustment: null
+    incumbency_adjustment_sd: null
+    incumbency_standardized: null
+    incumbency_standardized_sd: null
+    demographics_component: null
+    demographics_component_sd: null
+    demographics_standardized: null
+    demographics_standardized_sd: null
+    fundraising_component: null
+    fundraising_component_sd: null
+    fundraising_standardized: null
+    fundraising_standardized_sd: null
+    demographics_tier: null
+    expected_share_resolved: null
+    war_resolved: null
+    war_resolved_sd: null
+    war_factors: null
+  is_open_seat: true
 - year: 2024
   lean_dem_share: 0.7224
   competitiveness: Safe
@@ -30,34 +126,34 @@ results_by_year:
     war: 0.2776
     is_incumbent: true
     incumbent_terms: 1
-    intercept_component: 0.4996
-    intercept_component_sd: 0.0495
-    lean_component: 0.1832
-    lean_component_sd: 0.0121
-    lean_standardized: 0.0768
-    lean_standardized_sd: 0.0051
-    tide_component: 0.0001
-    tide_component_sd: 0.0064
-    tide_standardized: 0.0001
-    tide_standardized_sd: 0.0057
-    approval_component: -0.0177
-    approval_component_sd: 0.0019
-    approval_standardized: 0.0184
+    intercept_component: 0.4977
+    intercept_component_sd: 0.0484
+    lean_component: 0.1789
+    lean_component_sd: 0.0119
+    lean_standardized: 0.0755
+    lean_standardized_sd: 0.005
+    tide_component: -0.0031
+    tide_component_sd: 0.0062
+    tide_standardized: -0.0028
+    tide_standardized_sd: 0.0056
+    approval_component: -0.0109
+    approval_component_sd: 0.0017
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
-    incumbency_adjustment: 0.0764
-    incumbency_adjustment_sd: 0.0129
-    incumbency_standardized: 0.0342
-    incumbency_standardized_sd: 0.0058
-    demographics_component: -0.0045
-    demographics_component_sd: 0.0195
-    demographics_standardized: -0.0012
-    demographics_standardized_sd: 0.008
+    incumbency_adjustment: 0.0795
+    incumbency_adjustment_sd: 0.0123
+    incumbency_standardized: 0.0358
+    incumbency_standardized_sd: 0.0055
+    demographics_component: -0.003
+    demographics_component_sd: 0.0169
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: full
-    expected_share_resolved: 0.7372
+    expected_share_resolved: 0.739
     war_resolved: null
     war_resolved_sd: null
     war_factors:
@@ -85,34 +181,34 @@ results_by_year:
     war: 0.2607
     is_incumbent: false
     incumbent_terms: 0
-    intercept_component: 0.5113
-    intercept_component_sd: 0.0495
-    lean_component: 0.1832
-    lean_component_sd: 0.0121
-    lean_standardized: 0.0768
-    lean_standardized_sd: 0.0051
-    tide_component: 0.0002
-    tide_component_sd: 0.0073
-    tide_standardized: 0.0001
-    tide_standardized_sd: 0.0057
-    approval_component: -0.0197
-    approval_component_sd: 0.0021
-    approval_standardized: 0.0184
+    intercept_component: 0.5097
+    intercept_component_sd: 0.0483
+    lean_component: 0.1789
+    lean_component_sd: 0.0119
+    lean_standardized: 0.0755
+    lean_standardized_sd: 0.005
+    tide_component: -0.0036
+    tide_component_sd: 0.0071
+    tide_standardized: -0.0028
+    tide_standardized_sd: 0.0056
+    approval_component: -0.0121
+    approval_component_sd: 0.0019
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
     incumbency_adjustment: 0.0
     incumbency_adjustment_sd: 0.0
-    incumbency_standardized: 0.0342
-    incumbency_standardized_sd: 0.0058
-    demographics_component: -0.0045
-    demographics_component_sd: 0.0195
-    demographics_standardized: -0.0012
-    demographics_standardized_sd: 0.008
+    incumbency_standardized: 0.0358
+    incumbency_standardized_sd: 0.0055
+    demographics_component: -0.003
+    demographics_component_sd: 0.0169
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: full
-    expected_share_resolved: 0.6705
+    expected_share_resolved: 0.6698
     war_resolved: null
     war_resolved_sd: null
     war_factors:
@@ -124,6 +220,54 @@ results_by_year:
       income, median age, homeownership %, white %)
   is_open_seat: null
 primaries:
+- year: 2026
+  party: Democratic
+  is_special: false
+  n_candidates: 2
+  is_contested: true
+  candidates:
+  - name: Lora L. Wondolowski
+    slug: lora-l-wondolowski
+    party: Democratic
+    votes: 4360
+    winner: true
+    actual_primary_share: 0.5055
+    is_incumbent: false
+    incumbent_terms: 0
+    fair_share: 0.5
+    primary_baseline_component: 0.473
+    primary_baseline_component_sd: 0.0045
+    primary_incumbency_component: 0.0
+    primary_incumbency_component_sd: 0.0
+    primary_fundraising_component: 0.0399
+    primary_fundraising_component_sd: 0.0024
+    primary_expected_share: 0.5129
+    primary_war: -0.0074
+    primary_war_sd: 0.1636
+    primary_war_factors:
+    - Equal share among candidates
+    - Campaign fundraising
+  - name: Corinne Ellen Coryat
+    slug: corinne-ellen-coryat
+    party: Democratic
+    votes: 4265
+    winner: false
+    actual_primary_share: 0.4945
+    is_incumbent: false
+    incumbent_terms: 0
+    fair_share: 0.5
+    primary_baseline_component: 0.473
+    primary_baseline_component_sd: 0.0045
+    primary_incumbency_component: 0.0
+    primary_incumbency_component_sd: 0.0
+    primary_fundraising_component: 0.014
+    primary_fundraising_component_sd: 0.0008
+    primary_expected_share: 0.4871
+    primary_war: 0.0074
+    primary_war_sd: 0.1636
+    primary_war_factors:
+    - Equal share among candidates
+    - Campaign fundraising
 - year: 2024
   party: Democratic
   is_special: false
@@ -139,12 +283,12 @@ primaries:
     is_incumbent: true
     incumbent_terms: 1
     fair_share: 1.0
-    primary_baseline_component: 0.8164
+    primary_baseline_component: 0.8239
     primary_baseline_component_sd: 0.0038
-    primary_incumbency_component: 0.1615
-    primary_incumbency_component_sd: 0.0987
-    primary_fundraising_component: 0.0221
-    primary_fundraising_component_sd: 0.0013
+    primary_incumbency_component: 0.1557
+    primary_incumbency_component_sd: 0.0957
+    primary_fundraising_component: 0.0204
+    primary_fundraising_component_sd: 0.0012
     primary_expected_share: 1.0
     primary_war: null
     primary_war_sd: null
@@ -167,12 +311,12 @@ primaries:
     is_incumbent: false
     incumbent_terms: 0
     fair_share: 1.0
-    primary_baseline_component: 0.9848
-    primary_baseline_component_sd: 0.0046
+    primary_baseline_component: 0.987
+    primary_baseline_component_sd: 0.0045
     primary_incumbency_component: 0.0
     primary_incumbency_component_sd: 0.0
-    primary_fundraising_component: 0.0152
-    primary_fundraising_component_sd: 0.0009
+    primary_fundraising_component: 0.013
+    primary_fundraising_component_sd: 0.0008
     primary_expected_share: 1.0
     primary_war: null
     primary_war_sd: null

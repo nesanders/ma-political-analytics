@@ -256,7 +256,12 @@ def compute_war(
     # rediscover.
     r["is_uncontested"] = r["dem_votes"].isna() | r["rep_votes"].isna()
 
-    r["actual_two_party_share"] = r["votes"] / two_party_votes
+    # Null, not inf, when a race has no Democrat *and* no Republican at all
+    # — no two-party vote exists to take a share of. First seen live in
+    # 2026 (2nd Franklin: an unenrolled incumbent, unopposed), where the
+    # old plain division wrote `.inf` into the site's YAML and broke the
+    # Jekyll build (jsonify refuses Infinity).
+    r["actual_two_party_share"] = r["votes"] / two_party_votes.where(two_party_votes > 0)
     r["district_lean_dem_share"] = r["district_name"].map(lean_by_name)
 
     # Turnout, two-party-only (matching the rest of this module's framing):
@@ -290,8 +295,8 @@ def compute_primary_results(
     races only). Unlike compute_war, this needs no statewide baseline race
     at all — a primary's own vote totals are the only input — so it can run
     for a year before that year's Governor/President baseline has even been
-    fetched, a real, live gap: this project's 2026 primary data currently
-    predates that year's own baseline (see generate_site_data.py's own
+    fetched — a real situation this project hit (2026's primaries were on
+    PD43+ months before its general and Governor baseline were; see generate_site_data.py's own
     docstring for how the two-stage main() ordering that makes this
     possible works). Special-election primaries are included, same
     rationale as compute_war's own docstring.
@@ -360,8 +365,8 @@ def main(chamber, year, vintage, pd43_dir, baseline_dir, baseline_office, crossw
     # lines down, which primaries don't need at all (see
     # compute_primary_results' own docstring) and which can legitimately be
     # missing for a year whose primary has already happened but whose
-    # Governor/President baseline hasn't been fetched yet — this project's
-    # own 2026 data, right now. Kept distinct from compute_war's own
+    # Governor/President baseline hasn't been fetched yet (as 2026's was
+    # between its September primary and November general). Kept distinct from compute_war's own
     # name_match rather than shared, even though the two district rosters
     # are usually identical in practice: found live, matching against
     # overlap's roster instead of lean's changed compute_war's own sample

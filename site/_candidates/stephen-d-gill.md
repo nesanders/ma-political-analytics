@@ -14,12 +14,12 @@ races:
   actual_primary_share: 1.0
   fair_share: 1.0
   n_candidates: 1
-  primary_baseline_component: 1.1657
-  primary_baseline_component_sd: 0.0055
+  primary_baseline_component: 1.1673
+  primary_baseline_component_sd: 0.0054
   primary_incumbency_component: 0.0
   primary_incumbency_component_sd: 0.0
-  primary_fundraising_component: -0.1657
-  primary_fundraising_component_sd: 0.0097
+  primary_fundraising_component: -0.1673
+  primary_fundraising_component_sd: 0.0099
   primary_expected_share: 1.0
   primary_war: null
   primary_war_sd: null
@@ -90,15 +90,15 @@ races:
   actual_primary_share: 0.2262
   fair_share: 0.5
   n_candidates: 2
-  primary_baseline_component: 0.5599
-  primary_baseline_component_sd: 0.0054
+  primary_baseline_component: 0.5131
+  primary_baseline_component_sd: 0.0048
   primary_incumbency_component: 0.0
   primary_incumbency_component_sd: 0.0
-  primary_fundraising_component: -0.1197
-  primary_fundraising_component_sd: 0.007
-  primary_expected_share: 0.4401
-  primary_war: -0.2139
-  primary_war_sd: 0.1641
+  primary_fundraising_component: -0.1114
+  primary_fundraising_component_sd: 0.0066
+  primary_expected_share: 0.4018
+  primary_war: -0.1756
+  primary_war_sd: 0.1636
   primary_war_factors:
   - Equal share among candidates
   - Campaign fundraising
@@ -119,15 +119,15 @@ races:
   actual_primary_share: 0.1429
   fair_share: 0.5
   n_candidates: 2
-  primary_baseline_component: 0.5599
-  primary_baseline_component_sd: 0.0054
+  primary_baseline_component: 0.5131
+  primary_baseline_component_sd: 0.0048
   primary_incumbency_component: 0.0
   primary_incumbency_component_sd: 0.0
-  primary_fundraising_component: -0.1197
-  primary_fundraising_component_sd: 0.007
-  primary_expected_share: 0.4401
-  primary_war: -0.2972
-  primary_war_sd: 0.1641
+  primary_fundraising_component: -0.1114
+  primary_fundraising_component_sd: 0.0066
+  primary_expected_share: 0.4018
+  primary_war: -0.2589
+  primary_war_sd: 0.1636
   primary_war_factors:
   - Equal share among candidates
   - Campaign fundraising

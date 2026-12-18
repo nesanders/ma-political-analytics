@@ -13,34 +13,34 @@ races:
   winner: true
   actual_two_party_share: 1.0
   war: 0.3376
-  intercept_component: 0.4996
-  intercept_component_sd: 0.0495
-  lean_component: 0.1349
-  lean_component_sd: 0.0089
-  lean_standardized: 0.0768
-  lean_standardized_sd: 0.0051
-  tide_component: 0.0001
-  tide_component_sd: 0.0064
-  tide_standardized: 0.0001
-  tide_standardized_sd: 0.0057
-  approval_component: -0.0177
-  approval_component_sd: 0.0019
-  approval_standardized: 0.0184
+  intercept_component: 0.4977
+  intercept_component_sd: 0.0484
+  lean_component: 0.1352
+  lean_component_sd: 0.009
+  lean_standardized: 0.0755
+  lean_standardized_sd: 0.005
+  tide_component: -0.0031
+  tide_component_sd: 0.0062
+  tide_standardized: -0.0028
+  tide_standardized_sd: 0.0056
+  approval_component: -0.0109
+  approval_component_sd: 0.0017
+  approval_standardized: 0.0126
   approval_standardized_sd: 0.0019
-  incumbency_adjustment: 0.0764
-  incumbency_adjustment_sd: 0.0129
-  incumbency_standardized: 0.0342
-  incumbency_standardized_sd: 0.0058
-  demographics_component: -0.0022
-  demographics_component_sd: 0.0158
-  demographics_standardized: -0.0012
-  demographics_standardized_sd: 0.008
+  incumbency_adjustment: 0.0795
+  incumbency_adjustment_sd: 0.0123
+  incumbency_standardized: 0.0358
+  incumbency_standardized_sd: 0.0055
+  demographics_component: 0.0017
+  demographics_component_sd: 0.0134
+  demographics_standardized: -0.0008
+  demographics_standardized_sd: 0.0078
   fundraising_component: null
   fundraising_component_sd: null
   fundraising_standardized: null
   fundraising_standardized_sd: null
   demographics_tier: full
-  expected_share_resolved: 0.6912
+  expected_share_resolved: 0.7
   war_resolved: null
   war_resolved_sd: null
   war_factors:
@@ -67,12 +67,12 @@ races:
   actual_primary_share: 1.0
   fair_share: 1.0
   n_candidates: 1
-  primary_baseline_component: 0.8436
-  primary_baseline_component_sd: 0.004
-  primary_incumbency_component: 0.1575
-  primary_incumbency_component_sd: 0.0994
-  primary_fundraising_component: -0.0011
-  primary_fundraising_component_sd: 0.0001
+  primary_baseline_component: 0.8492
+  primary_baseline_component_sd: 0.0039
+  primary_incumbency_component: 0.1537
+  primary_incumbency_component_sd: 0.0963
+  primary_fundraising_component: -0.0029
+  primary_fundraising_component_sd: 0.0002
   primary_expected_share: 1.0
   primary_war: null
   primary_war_sd: null
@@ -96,36 +96,36 @@ races:
   winner: true
   actual_two_party_share: 0.6361
   war: -0.0413
-  intercept_component: 0.5113
-  intercept_component_sd: 0.0495
-  lean_component: 0.1349
-  lean_component_sd: 0.0089
-  lean_standardized: 0.0768
-  lean_standardized_sd: 0.0051
-  tide_component: 0.0002
-  tide_component_sd: 0.0073
-  tide_standardized: 0.0001
-  tide_standardized_sd: 0.0057
-  approval_component: -0.0197
-  approval_component_sd: 0.0021
-  approval_standardized: 0.0184
+  intercept_component: 0.5097
+  intercept_component_sd: 0.0483
+  lean_component: 0.1352
+  lean_component_sd: 0.009
+  lean_standardized: 0.0755
+  lean_standardized_sd: 0.005
+  tide_component: -0.0036
+  tide_component_sd: 0.0071
+  tide_standardized: -0.0028
+  tide_standardized_sd: 0.0056
+  approval_component: -0.0121
+  approval_component_sd: 0.0019
+  approval_standardized: 0.0126
   approval_standardized_sd: 0.0019
   incumbency_adjustment: 0.0
   incumbency_adjustment_sd: 0.0
-  incumbency_standardized: 0.0342
-  incumbency_standardized_sd: 0.0058
-  demographics_component: -0.0022
-  demographics_component_sd: 0.0158
-  demographics_standardized: -0.0012
-  demographics_standardized_sd: 0.008
+  incumbency_standardized: 0.0358
+  incumbency_standardized_sd: 0.0055
+  demographics_component: 0.0017
+  demographics_component_sd: 0.0134
+  demographics_standardized: -0.0008
+  demographics_standardized_sd: 0.0078
   fundraising_component: null
   fundraising_component_sd: null
   fundraising_standardized: null
   fundraising_standardized_sd: null
   demographics_tier: full
-  expected_share_resolved: 0.6245
-  war_resolved: 0.0116
-  war_resolved_sd: 0.0725
+  expected_share_resolved: 0.6308
+  war_resolved: 0.0053
+  war_resolved_sd: 0.0726
   war_factors:
   - District lean
   - Statewide tide
@@ -150,12 +150,12 @@ races:
   actual_primary_share: 1.0
   fair_share: 1.0
   n_candidates: 1
-  primary_baseline_component: 0.9484
-  primary_baseline_component_sd: 0.0045
+  primary_baseline_component: 0.9507
+  primary_baseline_component_sd: 0.0044
   primary_incumbency_component: 0.0
   primary_incumbency_component_sd: 0.0
-  primary_fundraising_component: 0.0516
-  primary_fundraising_component_sd: 0.003
+  primary_fundraising_component: 0.0493
+  primary_fundraising_component_sd: 0.0029
   primary_expected_share: 1.0
   primary_war: null
   primary_war_sd: null
@@ -178,24 +178,24 @@ races:
   winner: true
   actual_two_party_share: 1.0
   war: 0.3045
-  intercept_component: 0.4996
-  intercept_component_sd: 0.0495
-  lean_component: 0.0396
+  intercept_component: 0.4977
+  intercept_component_sd: 0.0484
+  lean_component: 0.0391
   lean_component_sd: 0.0026
-  lean_standardized: 0.0768
-  lean_standardized_sd: 0.0051
-  tide_component: 0.0002
-  tide_component_sd: 0.0084
-  tide_standardized: 0.0001
-  tide_standardized_sd: 0.0057
-  approval_component: 0.0079
-  approval_component_sd: 0.0008
-  approval_standardized: 0.0184
+  lean_standardized: 0.0755
+  lean_standardized_sd: 0.005
+  tide_component: -0.0041
+  tide_component_sd: 0.0082
+  tide_standardized: -0.0028
+  tide_standardized_sd: 0.0056
+  approval_component: 0.0049
+  approval_component_sd: 0.0007
+  approval_standardized: 0.0126
   approval_standardized_sd: 0.0019
-  incumbency_adjustment: 0.0764
-  incumbency_adjustment_sd: 0.0129
-  incumbency_standardized: 0.0342
-  incumbency_standardized_sd: 0.0058
+  incumbency_adjustment: 0.0795
+  incumbency_adjustment_sd: 0.0123
+  incumbency_standardized: 0.0358
+  incumbency_standardized_sd: 0.0055
   demographics_component: null
   demographics_component_sd: null
   demographics_standardized: null
@@ -205,7 +205,7 @@ races:
   fundraising_standardized: null
   fundraising_standardized_sd: null
   demographics_tier: null
-  expected_share_resolved: 0.6237
+  expected_share_resolved: 0.6169
   war_resolved: null
   war_resolved_sd: null
   war_factors:
@@ -230,12 +230,12 @@ races:
   actual_primary_share: 1.0
   fair_share: 1.0
   n_candidates: 1
-  primary_baseline_component: 0.8265
-  primary_baseline_component_sd: 0.0039
-  primary_incumbency_component: 0.1309
-  primary_incumbency_component_sd: 0.0948
-  primary_fundraising_component: 0.0426
-  primary_fundraising_component_sd: 0.0025
+  primary_baseline_component: 0.8292
+  primary_baseline_component_sd: 0.0038
+  primary_incumbency_component: 0.1301
+  primary_incumbency_component_sd: 0.0917
+  primary_fundraising_component: 0.0407
+  primary_fundraising_component_sd: 0.0024
   primary_expected_share: 1.0
   primary_war: null
   primary_war_sd: null
@@ -259,36 +259,36 @@ races:
   winner: true
   actual_two_party_share: 0.6703
   war: 0.3471
-  intercept_component: 0.4996
-  intercept_component_sd: 0.0495
-  lean_component: 0.0396
+  intercept_component: 0.4977
+  intercept_component_sd: 0.0484
+  lean_component: 0.0391
   lean_component_sd: 0.0026
-  lean_standardized: 0.0768
-  lean_standardized_sd: 0.0051
-  tide_component: -0.0002
-  tide_component_sd: 0.0082
-  tide_standardized: 0.0001
-  tide_standardized_sd: 0.0057
-  approval_component: 0.0197
-  approval_component_sd: 0.0021
-  approval_standardized: 0.0184
+  lean_standardized: 0.0755
+  lean_standardized_sd: 0.005
+  tide_component: 0.0041
+  tide_component_sd: 0.008
+  tide_standardized: -0.0028
+  tide_standardized_sd: 0.0056
+  approval_component: 0.0121
+  approval_component_sd: 0.0019
+  approval_standardized: 0.0126
   approval_standardized_sd: 0.0019
-  incumbency_adjustment: 0.0764
-  incumbency_adjustment_sd: 0.0129
-  incumbency_standardized: 0.0342
-  incumbency_standardized_sd: 0.0058
+  incumbency_adjustment: 0.0795
+  incumbency_adjustment_sd: 0.0123
+  incumbency_standardized: 0.0358
+  incumbency_standardized_sd: 0.0055
   demographics_component: null
   demographics_component_sd: null
   demographics_standardized: null
   demographics_standardized_sd: null
-  fundraising_component: 0.0442
-  fundraising_component_sd: 0.0039
-  fundraising_standardized: 0.0444
-  fundraising_standardized_sd: 0.0038
+  fundraising_component: 0.0405
+  fundraising_component_sd: 0.0037
+  fundraising_standardized: 0.0413
+  fundraising_standardized_sd: 0.0035
   demographics_tier: null
-  expected_share_resolved: 0.6794
-  war_resolved: -0.0091
-  war_resolved_sd: 0.0725
+  expected_share_resolved: 0.673
+  war_resolved: -0.0027
+  war_resolved_sd: 0.0726
   war_factors:
   - District lean
   - Statewide tide
@@ -312,15 +312,15 @@ races:
   actual_primary_share: 0.555
   fair_share: 0.5
   n_candidates: 2
-  primary_baseline_component: 0.3889
+  primary_baseline_component: 0.3894
   primary_baseline_component_sd: 0.0037
-  primary_incumbency_component: 0.1663
-  primary_incumbency_component_sd: 0.0784
-  primary_fundraising_component: 0.0559
-  primary_fundraising_component_sd: 0.0033
-  primary_expected_share: 0.6111
-  primary_war: -0.0561
-  primary_war_sd: 0.1641
+  primary_incumbency_component: 0.1673
+  primary_incumbency_component_sd: 0.0752
+  primary_fundraising_component: 0.0539
+  primary_fundraising_component_sd: 0.0032
+  primary_expected_share: 0.6106
+  primary_war: -0.0556
+  primary_war_sd: 0.1636
   primary_war_factors:
   - Equal share among candidates
   - Incumbency (interacted with statewide tide and district lean)
@@ -341,24 +341,24 @@ races:
   winner: true
   actual_two_party_share: 0.6915
   war: 0.0376
-  intercept_component: 0.4996
-  intercept_component_sd: 0.0495
-  lean_component: 0.0396
+  intercept_component: 0.4977
+  intercept_component_sd: 0.0484
+  lean_component: 0.0391
   lean_component_sd: 0.0026
-  lean_standardized: 0.0768
-  lean_standardized_sd: 0.0051
-  tide_component: 0.0002
-  tide_component_sd: 0.0072
-  tide_standardized: 0.0001
-  tide_standardized_sd: 0.0057
-  approval_component: 0.0059
+  lean_standardized: 0.0755
+  lean_standardized_sd: 0.005
+  tide_component: -0.0035
+  tide_component_sd: 0.007
+  tide_standardized: -0.0028
+  tide_standardized_sd: 0.0056
+  approval_component: 0.0036
   approval_component_sd: 0.0006
-  approval_standardized: 0.0184
+  approval_standardized: 0.0126
   approval_standardized_sd: 0.0019
-  incumbency_adjustment: 0.0764
-  incumbency_adjustment_sd: 0.0129
-  incumbency_standardized: 0.0342
-  incumbency_standardized_sd: 0.0058
+  incumbency_adjustment: 0.0795
+  incumbency_adjustment_sd: 0.0123
+  incumbency_standardized: 0.0358
+  incumbency_standardized_sd: 0.0055
   demographics_component: null
   demographics_component_sd: null
   demographics_standardized: null
@@ -368,9 +368,9 @@ races:
   fundraising_standardized: null
   fundraising_standardized_sd: null
   demographics_tier: null
-  expected_share_resolved: 0.6217
-  war_resolved: 0.0698
-  war_resolved_sd: 0.0725
+  expected_share_resolved: 0.6163
+  war_resolved: 0.0752
+  war_resolved_sd: 0.0726
   war_factors:
   - District lean
   - Statewide tide
@@ -393,12 +393,12 @@ races:
   actual_primary_share: 1.0
   fair_share: 1.0
   n_candidates: 1
-  primary_baseline_component: 0.8273
-  primary_baseline_component_sd: 0.0039
-  primary_incumbency_component: 0.1341
-  primary_incumbency_component_sd: 0.0937
-  primary_fundraising_component: 0.0386
-  primary_fundraising_component_sd: 0.0023
+  primary_baseline_component: 0.83
+  primary_baseline_component_sd: 0.0038
+  primary_incumbency_component: 0.1334
+  primary_incumbency_component_sd: 0.0906
+  primary_fundraising_component: 0.0366
+  primary_fundraising_component_sd: 0.0022
   primary_expected_share: 1.0
   primary_war: null
   primary_war_sd: null
@@ -422,24 +422,24 @@ races:
   winner: true
   actual_two_party_share: 0.5684
   war: 0.0884
-  intercept_component: 0.5445
-  intercept_component_sd: 0.0496
-  lean_component: 0.0396
+  intercept_component: 0.544
+  intercept_component_sd: 0.0485
+  lean_component: 0.0391
   lean_component_sd: 0.0026
-  lean_standardized: 0.0768
-  lean_standardized_sd: 0.0051
-  tide_component: -0.0
+  lean_standardized: 0.0755
+  lean_standardized_sd: 0.005
+  tide_component: 0.0002
   tide_component_sd: 0.0005
-  tide_standardized: 0.0001
-  tide_standardized_sd: 0.0057
-  approval_component: -0.0158
-  approval_component_sd: 0.0017
-  approval_standardized: 0.0184
+  tide_standardized: -0.0028
+  tide_standardized_sd: 0.0056
+  approval_component: -0.0097
+  approval_component_sd: 0.0015
+  approval_standardized: 0.0126
   approval_standardized_sd: 0.0019
   incumbency_adjustment: 0.0
   incumbency_adjustment_sd: 0.0
-  incumbency_standardized: 0.0342
-  incumbency_standardized_sd: 0.0058
+  incumbency_standardized: 0.0358
+  incumbency_standardized_sd: 0.0055
   demographics_component: null
   demographics_component_sd: null
   demographics_standardized: null
@@ -449,9 +449,9 @@ races:
   fundraising_standardized: null
   fundraising_standardized_sd: null
   demographics_tier: null
-  expected_share_resolved: 0.5684
-  war_resolved: 0.0
-  war_resolved_sd: 0.0725
+  expected_share_resolved: 0.5735
+  war_resolved: -0.0051
+  war_resolved_sd: 0.0726
   war_factors:
   - District lean
   - Statewide tide
@@ -474,12 +474,12 @@ races:
   actual_primary_share: 1.0
   fair_share: 1.0
   n_candidates: 1
-  primary_baseline_component: 0.91
-  primary_baseline_component_sd: 0.0043
+  primary_baseline_component: 0.9123
+  primary_baseline_component_sd: 0.0042
   primary_incumbency_component: 0.0
   primary_incumbency_component_sd: 0.0
-  primary_fundraising_component: 0.09
-  primary_fundraising_component_sd: 0.0053
+  primary_fundraising_component: 0.0877
+  primary_fundraising_component_sd: 0.0052
   primary_expected_share: 1.0
   primary_war: null
   primary_war_sd: null
@@ -503,15 +503,15 @@ races:
   actual_primary_share: 0.4311
   fair_share: 0.3333
   n_candidates: 3
-  primary_baseline_component: 0.2737
+  primary_baseline_component: 0.2755
   primary_baseline_component_sd: 0.004
   primary_incumbency_component: 0.0
   primary_incumbency_component_sd: 0.0
-  primary_fundraising_component: 0.0849
-  primary_fundraising_component_sd: 0.005
-  primary_expected_share: 0.3586
-  primary_war: 0.0725
-  primary_war_sd: 0.1641
+  primary_fundraising_component: 0.0832
+  primary_fundraising_component_sd: 0.0049
+  primary_expected_share: 0.3587
+  primary_war: 0.0724
+  primary_war_sd: 0.1636
   primary_war_factors:
   - Equal share among candidates
   - Campaign fundraising
@@ -531,36 +531,36 @@ races:
   winner: true
   actual_two_party_share: 0.5984
   war: 0.0473
-  intercept_component: 0.5113
-  intercept_component_sd: 0.0495
-  lean_component: 0.0094
+  intercept_component: 0.5097
+  intercept_component_sd: 0.0483
+  lean_component: 0.0092
   lean_component_sd: 0.0006
-  lean_standardized: 0.0768
-  lean_standardized_sd: 0.0051
-  tide_component: 0.0001
-  tide_component_sd: 0.0058
-  tide_standardized: 0.0001
-  tide_standardized_sd: 0.0057
-  approval_component: 0.0039
+  lean_standardized: 0.0755
+  lean_standardized_sd: 0.005
+  tide_component: -0.0029
+  tide_component_sd: 0.0056
+  tide_standardized: -0.0028
+  tide_standardized_sd: 0.0056
+  approval_component: 0.0024
   approval_component_sd: 0.0004
-  approval_standardized: 0.0184
+  approval_standardized: 0.0126
   approval_standardized_sd: 0.0019
   incumbency_adjustment: 0.0
   incumbency_adjustment_sd: 0.0
-  incumbency_standardized: 0.0342
-  incumbency_standardized_sd: 0.0058
+  incumbency_standardized: 0.0358
+  incumbency_standardized_sd: 0.0055
   demographics_component: null
   demographics_component_sd: null
   demographics_standardized: null
   demographics_standardized_sd: null
-  fundraising_component: 0.0407
-  fundraising_component_sd: 0.0031
-  fundraising_standardized: 0.0444
-  fundraising_standardized_sd: 0.0038
+  fundraising_component: 0.0373
+  fundraising_component_sd: 0.0029
+  fundraising_standardized: 0.0413
+  fundraising_standardized_sd: 0.0035
   demographics_tier: null
-  expected_share_resolved: 0.5655
-  war_resolved: 0.0329
-  war_resolved_sd: 0.0725
+  expected_share_resolved: 0.5559
+  war_resolved: 0.0425
+  war_resolved_sd: 0.0726
   war_factors:
   - District lean
   - Statewide tide
@@ -584,15 +584,15 @@ races:
   actual_primary_share: 0.7119
   fair_share: 0.5
   n_candidates: 2
-  primary_baseline_component: 0.4645
-  primary_baseline_component_sd: 0.0045
+  primary_baseline_component: 0.4666
+  primary_baseline_component_sd: 0.0044
   primary_incumbency_component: 0.0
   primary_incumbency_component_sd: 0.0
-  primary_fundraising_component: 0.0452
-  primary_fundraising_component_sd: 0.0026
+  primary_fundraising_component: 0.0431
+  primary_fundraising_component_sd: 0.0025
   primary_expected_share: 0.5097
   primary_war: 0.2022
-  primary_war_sd: 0.1641
+  primary_war_sd: 0.1636
   primary_war_factors:
   - Equal share among candidates
   - Campaign fundraising
@@ -612,36 +612,36 @@ races:
   winner: true
   actual_two_party_share: 0.5971
   war: 0.1295
-  intercept_component: 0.4996
-  intercept_component_sd: 0.0495
-  lean_component: 0.016
-  lean_component_sd: 0.0011
-  lean_standardized: 0.0768
-  lean_standardized_sd: 0.0051
-  tide_component: 0.0
+  intercept_component: 0.4977
+  intercept_component_sd: 0.0484
+  lean_component: 0.0157
+  lean_component_sd: 0.001
+  lean_standardized: 0.0755
+  lean_standardized_sd: 0.005
+  tide_component: -0.0009
   tide_component_sd: 0.0017
-  tide_standardized: 0.0001
-  tide_standardized_sd: 0.0057
-  approval_component: -0.0098
-  approval_component_sd: 0.001
-  approval_standardized: 0.0184
+  tide_standardized: -0.0028
+  tide_standardized_sd: 0.0056
+  approval_component: -0.0061
+  approval_component_sd: 0.0009
+  approval_standardized: 0.0126
   approval_standardized_sd: 0.0019
-  incumbency_adjustment: 0.0764
-  incumbency_adjustment_sd: 0.0129
-  incumbency_standardized: 0.0342
-  incumbency_standardized_sd: 0.0058
+  incumbency_adjustment: 0.0795
+  incumbency_adjustment_sd: 0.0123
+  incumbency_standardized: 0.0358
+  incumbency_standardized_sd: 0.0055
   demographics_component: null
   demographics_component_sd: null
   demographics_standardized: null
   demographics_standardized_sd: null
-  fundraising_component: 0.0385
-  fundraising_component_sd: 0.0027
-  fundraising_standardized: 0.0444
-  fundraising_standardized_sd: 0.0038
+  fundraising_component: 0.0353
+  fundraising_component_sd: 0.0026
+  fundraising_standardized: 0.0413
+  fundraising_standardized_sd: 0.0035
   demographics_tier: null
-  expected_share_resolved: 0.6207
-  war_resolved: -0.0236
-  war_resolved_sd: 0.0725
+  expected_share_resolved: 0.6213
+  war_resolved: -0.0242
+  war_resolved_sd: 0.0726
   war_factors:
   - District lean
   - Statewide tide
@@ -665,12 +665,12 @@ races:
   actual_primary_share: 1.0
   fair_share: 1.0
   n_candidates: 1
-  primary_baseline_component: 0.824
-  primary_baseline_component_sd: 0.0039
-  primary_incumbency_component: 0.1427
-  primary_incumbency_component_sd: 0.0873
-  primary_fundraising_component: 0.0332
-  primary_fundraising_component_sd: 0.0019
+  primary_baseline_component: 0.8253
+  primary_baseline_component_sd: 0.0038
+  primary_incumbency_component: 0.1435
+  primary_incumbency_component_sd: 0.0841
+  primary_fundraising_component: 0.0313
+  primary_fundraising_component_sd: 0.0018
   primary_expected_share: 1.0
   primary_war: null
   primary_war_sd: null
@@ -694,36 +694,36 @@ races:
   winner: true
   actual_two_party_share: 0.6784
   war: 0.0955
-  intercept_component: 0.5445
-  intercept_component_sd: 0.0496
-  lean_component: 0.016
-  lean_component_sd: 0.0011
-  lean_standardized: 0.0768
-  lean_standardized_sd: 0.0051
-  tide_component: 0.0001
-  tide_component_sd: 0.0065
-  tide_standardized: 0.0001
-  tide_standardized_sd: 0.0057
-  approval_component: 0.0492
-  approval_component_sd: 0.0052
-  approval_standardized: 0.0184
+  intercept_component: 0.544
+  intercept_component_sd: 0.0485
+  lean_component: 0.0157
+  lean_component_sd: 0.001
+  lean_standardized: 0.0755
+  lean_standardized_sd: 0.005
+  tide_component: -0.0032
+  tide_component_sd: 0.0063
+  tide_standardized: -0.0028
+  tide_standardized_sd: 0.0056
+  approval_component: 0.0304
+  approval_component_sd: 0.0046
+  approval_standardized: 0.0126
   approval_standardized_sd: 0.0019
   incumbency_adjustment: 0.0
   incumbency_adjustment_sd: 0.0
-  incumbency_standardized: 0.0342
-  incumbency_standardized_sd: 0.0058
+  incumbency_standardized: 0.0358
+  incumbency_standardized_sd: 0.0055
   demographics_component: null
   demographics_component_sd: null
   demographics_standardized: null
   demographics_standardized_sd: null
-  fundraising_component: 0.0554
-  fundraising_component_sd: 0.0043
-  fundraising_standardized: 0.0444
-  fundraising_standardized_sd: 0.0038
+  fundraising_component: 0.0508
+  fundraising_component_sd: 0.004
+  fundraising_standardized: 0.0413
+  fundraising_standardized_sd: 0.0035
   demographics_tier: null
-  expected_share_resolved: 0.6653
-  war_resolved: 0.0131
-  war_resolved_sd: 0.0725
+  expected_share_resolved: 0.6377
+  war_resolved: 0.0407
+  war_resolved_sd: 0.0726
   war_factors:
   - District lean
   - Statewide tide
@@ -747,15 +747,15 @@ races:
   actual_primary_share: 0.6642
   fair_share: 0.5
   n_candidates: 2
-  primary_baseline_component: 0.4619
+  primary_baseline_component: 0.464
   primary_baseline_component_sd: 0.0044
   primary_incumbency_component: 0.0
   primary_incumbency_component_sd: 0.0
-  primary_fundraising_component: 0.0612
-  primary_fundraising_component_sd: 0.0036
+  primary_fundraising_component: 0.059
+  primary_fundraising_component_sd: 0.0035
   primary_expected_share: 0.5231
   primary_war: 0.1411
-  primary_war_sd: 0.1641
+  primary_war_sd: 0.1636
   primary_war_factors:
   - Equal share among candidates
   - Campaign fundraising

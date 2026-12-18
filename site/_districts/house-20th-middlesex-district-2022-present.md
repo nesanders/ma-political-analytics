@@ -5,14 +5,118 @@ district_id: 078
 district_name: 20th Middlesex District
 geo_slug: house-20th-middlesex-district-2022-present
 years:
+- 2026
 - 2024
 - 2022
-lean_dem_share: 0.5453
-lean_dem_share_structural: 0.5494
+lean_dem_share: 0.5415
+lean_dem_share_structural: 0.5468
 competitiveness: Lean
 competitiveness_label: Lean D
 party_favored: Democratic
 results_by_year:
+- year: 2026
+  lean_dem_share: 0.5415
+  competitiveness: Lean
+  competitiveness_label: Lean D
+  party_favored: Democratic
+  is_uncontested: false
+  turnout_ratio: 0.8764
+  candidates:
+  - name: Joseph Markey
+    slug: joseph-markey
+    party: Democratic
+    votes: 12121
+    winner: true
+    actual_two_party_share: 0.5567
+    war: 0.0152
+    is_incumbent: false
+    incumbent_terms: 0
+    intercept_component: 0.544
+    intercept_component_sd: 0.0485
+    lean_component: 0.0366
+    lean_component_sd: 0.0024
+    lean_standardized: 0.0755
+    lean_standardized_sd: 0.005
+    tide_component: -0.0035
+    tide_component_sd: 0.0069
+    tide_standardized: -0.0028
+    tide_standardized_sd: 0.0056
+    approval_component: 0.0255
+    approval_component_sd: 0.0039
+    approval_standardized: 0.0126
+    approval_standardized_sd: 0.0019
+    incumbency_adjustment: 0.0
+    incumbency_adjustment_sd: 0.0
+    incumbency_standardized: 0.0358
+    incumbency_standardized_sd: 0.0055
+    demographics_component: -0.0007
+    demographics_component_sd: 0.0217
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
+    fundraising_component: 0.0151
+    fundraising_component_sd: 0.0028
+    fundraising_standardized: 0.0413
+    fundraising_standardized_sd: 0.0035
+    demographics_tier: full
+    expected_share_resolved: 0.617
+    war_resolved: -0.0603
+    war_resolved_sd: 0.0726
+    war_factors:
+    - District lean
+    - Statewide tide
+    - National presidential approval
+    - Incumbency
+    - District demographics (bachelor's degree %, Hispanic/Latino %, voting-age %,
+      income, median age, homeownership %, white %)
+    - Campaign fundraising (relative share and absolute total)
+  - name: Trevor David Currier
+    slug: trevor-david-currier
+    party: Republican
+    votes: 9650
+    winner: false
+    actual_two_party_share: 0.4433
+    war: -0.0152
+    is_incumbent: false
+    incumbent_terms: 0
+    intercept_component: 0.4686
+    intercept_component_sd: 0.0298
+    lean_component: -0.033
+    lean_component_sd: 0.0014
+    lean_standardized: 0.0681
+    lean_standardized_sd: 0.003
+    tide_component: 0.0048
+    tide_component_sd: 0.0041
+    tide_standardized: -0.0039
+    tide_standardized_sd: 0.0033
+    approval_component: -0.0255
+    approval_component_sd: 0.0039
+    approval_standardized: 0.0126
+    approval_standardized_sd: 0.0019
+    incumbency_adjustment: 0.0
+    incumbency_adjustment_sd: 0.0
+    incumbency_standardized: 0.0602
+    incumbency_standardized_sd: 0.0036
+    demographics_component: -0.0007
+    demographics_component_sd: 0.0217
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
+    fundraising_component: -0.0147
+    fundraising_component_sd: 0.0022
+    fundraising_standardized: 0.0413
+    fundraising_standardized_sd: 0.0035
+    demographics_tier: full
+    expected_share_resolved: 0.3995
+    war_resolved: 0.0438
+    war_resolved_sd: 0.0726
+    war_factors:
+    - District lean
+    - Statewide tide
+    - National presidential approval
+    - Incumbency
+    - District demographics (bachelor's degree %, Hispanic/Latino %, voting-age %,
+      income, median age, homeownership %, white %)
+    - Campaign fundraising (relative share and absolute total)
+  is_open_seat: true
 - year: 2024
   lean_dem_share: 0.5453
   competitiveness: Lean
@@ -30,34 +134,34 @@ results_by_year:
     war: 0.5453
     is_incumbent: true
     incumbent_terms: 1
-    intercept_component: 0.423
-    intercept_component_sd: 0.0305
-    lean_component: -0.035
-    lean_component_sd: 0.0015
-    lean_standardized: 0.0686
-    lean_standardized_sd: 0.0029
-    tide_component: 0.0026
-    tide_component_sd: 0.0037
-    tide_standardized: -0.0023
+    intercept_component: 0.4223
+    intercept_component_sd: 0.0295
+    lean_component: -0.033
+    lean_component_sd: 0.0014
+    lean_standardized: 0.0681
+    lean_standardized_sd: 0.003
+    tide_component: 0.0043
+    tide_component_sd: 0.0036
+    tide_standardized: -0.0039
     tide_standardized_sd: 0.0033
-    approval_component: 0.0177
-    approval_component_sd: 0.0019
-    approval_standardized: 0.0184
+    approval_component: 0.0109
+    approval_component_sd: 0.0017
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
-    incumbency_adjustment: 0.1337
-    incumbency_adjustment_sd: 0.0085
-    incumbency_standardized: 0.0598
-    incumbency_standardized_sd: 0.0038
-    demographics_component: 0.0008
-    demographics_component_sd: 0.0254
-    demographics_standardized: -0.0012
-    demographics_standardized_sd: 0.008
+    incumbency_adjustment: 0.1338
+    incumbency_adjustment_sd: 0.0081
+    incumbency_standardized: 0.0602
+    incumbency_standardized_sd: 0.0036
+    demographics_component: -0.0007
+    demographics_component_sd: 0.0217
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: full
-    expected_share_resolved: 0.5428
+    expected_share_resolved: 0.5376
     war_resolved: null
     war_resolved_sd: null
     war_factors:
@@ -85,34 +189,34 @@ results_by_year:
     war: 0.5535
     is_incumbent: false
     incumbent_terms: 0
-    intercept_component: 0.4347
-    intercept_component_sd: 0.0305
-    lean_component: -0.035
-    lean_component_sd: 0.0015
-    lean_standardized: 0.0686
-    lean_standardized_sd: 0.0029
-    tide_component: 0.003
+    intercept_component: 0.4343
+    intercept_component_sd: 0.0295
+    lean_component: -0.033
+    lean_component_sd: 0.0014
+    lean_standardized: 0.0681
+    lean_standardized_sd: 0.003
+    tide_component: 0.0049
     tide_component_sd: 0.0042
-    tide_standardized: -0.0023
+    tide_standardized: -0.0039
     tide_standardized_sd: 0.0033
-    approval_component: 0.0197
-    approval_component_sd: 0.0021
-    approval_standardized: 0.0184
+    approval_component: 0.0121
+    approval_component_sd: 0.0019
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
     incumbency_adjustment: 0.0
     incumbency_adjustment_sd: 0.0
-    incumbency_standardized: 0.0598
-    incumbency_standardized_sd: 0.0038
-    demographics_component: 0.0008
-    demographics_component_sd: 0.0254
-    demographics_standardized: -0.0012
-    demographics_standardized_sd: 0.008
+    incumbency_standardized: 0.0602
+    incumbency_standardized_sd: 0.0036
+    demographics_component: -0.0007
+    demographics_component_sd: 0.0217
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: full
-    expected_share_resolved: 0.4231
+    expected_share_resolved: 0.4176
     war_resolved: null
     war_resolved_sd: null
     war_factors:
@@ -124,6 +228,60 @@ results_by_year:
       income, median age, homeownership %, white %)
   is_open_seat: null
 primaries:
+- year: 2026
+  party: Democratic
+  is_special: false
+  n_candidates: 1
+  is_contested: false
+  candidates:
+  - name: Joseph Markey
+    slug: joseph-markey
+    party: Democratic
+    votes: 5279
+    winner: true
+    actual_primary_share: 1.0
+    is_incumbent: false
+    incumbent_terms: 0
+    fair_share: 1.0
+    primary_baseline_component: 0.937
+    primary_baseline_component_sd: 0.0043
+    primary_incumbency_component: 0.0
+    primary_incumbency_component_sd: 0.0
+    primary_fundraising_component: 0.063
+    primary_fundraising_component_sd: 0.0037
+    primary_expected_share: 1.0
+    primary_war: null
+    primary_war_sd: null
+    primary_war_factors:
+    - Equal share among candidates
+    - Campaign fundraising
+- year: 2026
+  party: Republican
+  is_special: false
+  n_candidates: 1
+  is_contested: false
+  candidates:
+  - name: Trevor David Currier
+    slug: trevor-david-currier
+    party: Republican
+    votes: 2244
+    winner: true
+    actual_primary_share: 1.0
+    is_incumbent: false
+    incumbent_terms: 0
+    fair_share: 1.0
+    primary_baseline_component: 0.9491
+    primary_baseline_component_sd: 0.0044
+    primary_incumbency_component: 0.0
+    primary_incumbency_component_sd: 0.0
+    primary_fundraising_component: 0.0509
+    primary_fundraising_component_sd: 0.003
+    primary_expected_share: 1.0
+    primary_war: null
+    primary_war_sd: null
+    primary_war_factors:
+    - Equal share among candidates
+    - Campaign fundraising
 - year: 2024
   party: Republican
   is_special: false
@@ -139,12 +297,12 @@ primaries:
     is_incumbent: true
     incumbent_terms: 1
     fair_share: 1.0
-    primary_baseline_component: 0.8087
-    primary_baseline_component_sd: 0.0038
-    primary_incumbency_component: 0.1497
-    primary_incumbency_component_sd: 0.0773
-    primary_fundraising_component: 0.0416
-    primary_fundraising_component_sd: 0.0024
+    primary_baseline_component: 0.8071
+    primary_baseline_component_sd: 0.0037
+    primary_incumbency_component: 0.1534
+    primary_incumbency_component_sd: 0.0741
+    primary_fundraising_component: 0.0395
+    primary_fundraising_component_sd: 0.0023
     primary_expected_share: 1.0
     primary_war: null
     primary_war_sd: null
@@ -167,12 +325,12 @@ primaries:
     is_incumbent: false
     incumbent_terms: 0
     fair_share: 1.0
-    primary_baseline_component: 0.9449
+    primary_baseline_component: 0.9472
     primary_baseline_component_sd: 0.0044
     primary_incumbency_component: 0.0
     primary_incumbency_component_sd: 0.0
-    primary_fundraising_component: 0.0551
-    primary_fundraising_component_sd: 0.0032
+    primary_fundraising_component: 0.0528
+    primary_fundraising_component_sd: 0.0031
     primary_expected_share: 1.0
     primary_war: null
     primary_war_sd: null

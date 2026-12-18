@@ -6,23 +6,23 @@ districts:
   district_name: 6th Norfolk District
   url: /seat/house-6th-norfolk-district/
   pct_of_town: 1.0
-  lean_dem_share: 0.6113
+  lean_dem_share: 0.6151
   competitiveness_label: Safe D
-  current_rep: William C. Galvin
+  current_rep: Lisa R. Lopez
   current_rep_party: Democratic
 - chamber: senate
   district_name: Bristol and Norfolk District
   url: /seat/senate-bristol-and-norfolk-district/
   pct_of_town: 1.0
-  lean_dem_share: 0.581
+  lean_dem_share: 0.5954
   competitiveness_label: Likely D
-  current_rep: Paul R. Feeney
+  current_rep: Paul Richard Feeney
   current_rep_party: Democratic
 - chamber: us-house
   district_name: 8th Congressional District
   url: /seat/us-house-8th-congressional-district/
   pct_of_town: 1.0
-  lean_dem_share: 0.6714
+  lean_dem_share: 0.6855
   competitiveness_label: Safe D
   current_rep: Stephen F. Lynch
   current_rep_party: Democratic

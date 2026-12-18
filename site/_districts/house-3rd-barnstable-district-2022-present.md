@@ -5,14 +5,118 @@ district_id: '003'
 district_name: 3rd Barnstable District
 geo_slug: house-3rd-barnstable-district-2022-present
 years:
+- 2026
 - 2024
 - 2022
-lean_dem_share: 0.5933
-lean_dem_share_structural: 0.5932
+lean_dem_share: 0.5887
+lean_dem_share_structural: 0.5917
 competitiveness: Likely
 competitiveness_label: Likely D
 party_favored: Democratic
 results_by_year:
+- year: 2026
+  lean_dem_share: 0.5887
+  competitiveness: Likely
+  competitiveness_label: Likely D
+  party_favored: Democratic
+  is_uncontested: false
+  turnout_ratio: 0.9934
+  candidates:
+  - name: Jack Peter Richardson
+    slug: jack-peter-richardson
+    party: Democratic
+    votes: 12540
+    winner: true
+    actual_two_party_share: 0.518
+    war: -0.0707
+    is_incumbent: false
+    incumbent_terms: 0
+    intercept_component: 0.4977
+    intercept_component_sd: 0.0484
+    lean_component: 0.0718
+    lean_component_sd: 0.0048
+    lean_standardized: 0.0755
+    lean_standardized_sd: 0.005
+    tide_component: -0.0035
+    tide_component_sd: 0.0069
+    tide_standardized: -0.0028
+    tide_standardized_sd: 0.0056
+    approval_component: 0.0255
+    approval_component_sd: 0.0039
+    approval_standardized: 0.0126
+    approval_standardized_sd: 0.0019
+    incumbency_adjustment: 0.0
+    incumbency_adjustment_sd: 0.0
+    incumbency_standardized: 0.0358
+    incumbency_standardized_sd: 0.0055
+    demographics_component: 0.0001
+    demographics_component_sd: 0.0237
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
+    fundraising_component: 0.045
+    fundraising_component_sd: 0.0037
+    fundraising_standardized: 0.0413
+    fundraising_standardized_sd: 0.0035
+    demographics_tier: full
+    expected_share_resolved: 0.6366
+    war_resolved: -0.1186
+    war_resolved_sd: 0.0726
+    war_factors:
+    - District lean
+    - Statewide tide
+    - National presidential approval
+    - Incumbency
+    - District demographics (bachelor's degree %, Hispanic/Latino %, voting-age %,
+      income, median age, homeownership %, white %)
+    - Campaign fundraising (relative share and absolute total)
+  - name: David T. Vieira
+    slug: david-t-vieira
+    party: Republican
+    votes: 11667
+    winner: false
+    actual_two_party_share: 0.482
+    war: 0.0707
+    is_incumbent: true
+    incumbent_terms: 2
+    intercept_component: 0.4223
+    intercept_component_sd: 0.0295
+    lean_component: -0.0647
+    lean_component_sd: 0.0028
+    lean_standardized: 0.0681
+    lean_standardized_sd: 0.003
+    tide_component: 0.0048
+    tide_component_sd: 0.0041
+    tide_standardized: -0.0039
+    tide_standardized_sd: 0.0033
+    approval_component: -0.0255
+    approval_component_sd: 0.0039
+    approval_standardized: 0.0126
+    approval_standardized_sd: 0.0019
+    incumbency_adjustment: 0.1338
+    incumbency_adjustment_sd: 0.0081
+    incumbency_standardized: 0.0602
+    incumbency_standardized_sd: 0.0036
+    demographics_component: 0.0001
+    demographics_component_sd: 0.0237
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
+    fundraising_component: -0.0448
+    fundraising_component_sd: 0.0029
+    fundraising_standardized: 0.0413
+    fundraising_standardized_sd: 0.0035
+    demographics_tier: full
+    expected_share_resolved: 0.426
+    war_resolved: 0.056
+    war_resolved_sd: 0.0726
+    war_factors:
+    - District lean
+    - Statewide tide
+    - National presidential approval
+    - Incumbency
+    - District demographics (bachelor's degree %, Hispanic/Latino %, voting-age %,
+      income, median age, homeownership %, white %)
+    - Campaign fundraising (relative share and absolute total)
+  is_open_seat: false
 - year: 2024
   lean_dem_share: 0.5933
   competitiveness: Likely
@@ -30,36 +134,36 @@ results_by_year:
     war: 0.1536
     is_incumbent: true
     incumbent_terms: 1
-    intercept_component: 0.423
-    intercept_component_sd: 0.0305
-    lean_component: -0.0661
+    intercept_component: 0.4223
+    intercept_component_sd: 0.0295
+    lean_component: -0.0647
     lean_component_sd: 0.0028
-    lean_standardized: 0.0686
-    lean_standardized_sd: 0.0029
-    tide_component: 0.0026
-    tide_component_sd: 0.0037
-    tide_standardized: -0.0023
+    lean_standardized: 0.0681
+    lean_standardized_sd: 0.003
+    tide_component: 0.0043
+    tide_component_sd: 0.0036
+    tide_standardized: -0.0039
     tide_standardized_sd: 0.0033
-    approval_component: 0.0177
-    approval_component_sd: 0.0019
-    approval_standardized: 0.0184
+    approval_component: 0.0109
+    approval_component_sd: 0.0017
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
-    incumbency_adjustment: 0.1337
-    incumbency_adjustment_sd: 0.0085
-    incumbency_standardized: 0.0598
-    incumbency_standardized_sd: 0.0038
-    demographics_component: -0.0014
-    demographics_component_sd: 0.0268
-    demographics_standardized: -0.0012
-    demographics_standardized_sd: 0.008
+    incumbency_adjustment: 0.1338
+    incumbency_adjustment_sd: 0.0081
+    incumbency_standardized: 0.0602
+    incumbency_standardized_sd: 0.0036
+    demographics_component: 0.0001
+    demographics_component_sd: 0.0237
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: full
-    expected_share_resolved: 0.5095
-    war_resolved: 0.0508
-    war_resolved_sd: 0.0725
+    expected_share_resolved: 0.5067
+    war_resolved: 0.0536
+    war_resolved_sd: 0.0726
     war_factors:
     - District lean
     - Statewide tide
@@ -76,36 +180,36 @@ results_by_year:
     war: -0.1536
     is_incumbent: false
     incumbent_terms: 0
-    intercept_component: 0.4996
-    intercept_component_sd: 0.0495
-    lean_component: 0.074
-    lean_component_sd: 0.0049
-    lean_standardized: 0.0768
-    lean_standardized_sd: 0.0051
-    tide_component: 0.0001
-    tide_component_sd: 0.0064
-    tide_standardized: 0.0001
-    tide_standardized_sd: 0.0057
-    approval_component: -0.0177
-    approval_component_sd: 0.0019
-    approval_standardized: 0.0184
+    intercept_component: 0.4977
+    intercept_component_sd: 0.0484
+    lean_component: 0.0718
+    lean_component_sd: 0.0048
+    lean_standardized: 0.0755
+    lean_standardized_sd: 0.005
+    tide_component: -0.0031
+    tide_component_sd: 0.0062
+    tide_standardized: -0.0028
+    tide_standardized_sd: 0.0056
+    approval_component: -0.0109
+    approval_component_sd: 0.0017
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
     incumbency_adjustment: 0.0
     incumbency_adjustment_sd: 0.0
-    incumbency_standardized: 0.0342
-    incumbency_standardized_sd: 0.0058
-    demographics_component: -0.0014
-    demographics_component_sd: 0.0268
-    demographics_standardized: -0.0012
-    demographics_standardized_sd: 0.008
+    incumbency_standardized: 0.0358
+    incumbency_standardized_sd: 0.0055
+    demographics_component: 0.0001
+    demographics_component_sd: 0.0237
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: full
-    expected_share_resolved: 0.5547
-    war_resolved: -0.115
-    war_resolved_sd: 0.0725
+    expected_share_resolved: 0.5555
+    war_resolved: -0.1158
+    war_resolved_sd: 0.0726
     war_factors:
     - District lean
     - Statewide tide
@@ -131,36 +235,36 @@ results_by_year:
     war: 0.1473
     is_incumbent: false
     incumbent_terms: 0
-    intercept_component: 0.4347
-    intercept_component_sd: 0.0305
-    lean_component: -0.0661
+    intercept_component: 0.4343
+    intercept_component_sd: 0.0295
+    lean_component: -0.0647
     lean_component_sd: 0.0028
-    lean_standardized: 0.0686
-    lean_standardized_sd: 0.0029
-    tide_component: 0.003
+    lean_standardized: 0.0681
+    lean_standardized_sd: 0.003
+    tide_component: 0.0049
     tide_component_sd: 0.0042
-    tide_standardized: -0.0023
+    tide_standardized: -0.0039
     tide_standardized_sd: 0.0033
-    approval_component: 0.0197
-    approval_component_sd: 0.0021
-    approval_standardized: 0.0184
+    approval_component: 0.0121
+    approval_component_sd: 0.0019
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
     incumbency_adjustment: 0.0
     incumbency_adjustment_sd: 0.0
-    incumbency_standardized: 0.0598
-    incumbency_standardized_sd: 0.0038
-    demographics_component: -0.0014
-    demographics_component_sd: 0.0268
-    demographics_standardized: -0.0012
-    demographics_standardized_sd: 0.008
+    incumbency_standardized: 0.0602
+    incumbency_standardized_sd: 0.0036
+    demographics_component: 0.0001
+    demographics_component_sd: 0.0237
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: full
-    expected_share_resolved: 0.3899
-    war_resolved: 0.1643
-    war_resolved_sd: 0.0725
+    expected_share_resolved: 0.3868
+    war_resolved: 0.1674
+    war_resolved_sd: 0.0726
     war_factors:
     - District lean
     - Statewide tide
@@ -177,36 +281,36 @@ results_by_year:
     war: -0.1473
     is_incumbent: false
     incumbent_terms: 0
-    intercept_component: 0.5113
-    intercept_component_sd: 0.0495
-    lean_component: 0.074
-    lean_component_sd: 0.0049
-    lean_standardized: 0.0768
-    lean_standardized_sd: 0.0051
-    tide_component: 0.0002
-    tide_component_sd: 0.0073
-    tide_standardized: 0.0001
-    tide_standardized_sd: 0.0057
-    approval_component: -0.0197
-    approval_component_sd: 0.0021
-    approval_standardized: 0.0184
+    intercept_component: 0.5097
+    intercept_component_sd: 0.0483
+    lean_component: 0.0718
+    lean_component_sd: 0.0048
+    lean_standardized: 0.0755
+    lean_standardized_sd: 0.005
+    tide_component: -0.0036
+    tide_component_sd: 0.0071
+    tide_standardized: -0.0028
+    tide_standardized_sd: 0.0056
+    approval_component: -0.0121
+    approval_component_sd: 0.0019
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
     incumbency_adjustment: 0.0
     incumbency_adjustment_sd: 0.0
-    incumbency_standardized: 0.0342
-    incumbency_standardized_sd: 0.0058
-    demographics_component: -0.0014
-    demographics_component_sd: 0.0268
-    demographics_standardized: -0.0012
-    demographics_standardized_sd: 0.008
+    incumbency_standardized: 0.0358
+    incumbency_standardized_sd: 0.0055
+    demographics_component: 0.0001
+    demographics_component_sd: 0.0237
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: full
-    expected_share_resolved: 0.5644
-    war_resolved: -0.1186
-    war_resolved_sd: 0.0725
+    expected_share_resolved: 0.5659
+    war_resolved: -0.1201
+    war_resolved_sd: 0.0726
     war_factors:
     - District lean
     - Statewide tide
@@ -216,6 +320,61 @@ results_by_year:
       income, median age, homeownership %, white %)
   is_open_seat: null
 primaries:
+- year: 2026
+  party: Democratic
+  is_special: false
+  n_candidates: 1
+  is_contested: false
+  candidates:
+  - name: Jack Peter Richardson
+    slug: jack-peter-richardson
+    party: Democratic
+    votes: 6993
+    winner: true
+    actual_primary_share: 1.0
+    is_incumbent: false
+    incumbent_terms: 0
+    fair_share: 1.0
+    primary_baseline_component: 0.9417
+    primary_baseline_component_sd: 0.0043
+    primary_incumbency_component: 0.0
+    primary_incumbency_component_sd: 0.0
+    primary_fundraising_component: 0.0583
+    primary_fundraising_component_sd: 0.0034
+    primary_expected_share: 1.0
+    primary_war: null
+    primary_war_sd: null
+    primary_war_factors:
+    - Equal share among candidates
+    - Campaign fundraising
+- year: 2026
+  party: Republican
+  is_special: false
+  n_candidates: 1
+  is_contested: false
+  candidates:
+  - name: David T. Vieira
+    slug: david-t-vieira
+    party: Republican
+    votes: 2882
+    winner: true
+    actual_primary_share: 1.0
+    is_incumbent: true
+    incumbent_terms: 2
+    fair_share: 1.0
+    primary_baseline_component: 0.8312
+    primary_baseline_component_sd: 0.0038
+    primary_incumbency_component: 0.1547
+    primary_incumbency_component_sd: 0.0744
+    primary_fundraising_component: 0.0141
+    primary_fundraising_component_sd: 0.0008
+    primary_expected_share: 1.0
+    primary_war: null
+    primary_war_sd: null
+    primary_war_factors:
+    - Equal share among candidates
+    - Incumbency (interacted with statewide tide and district lean)
+    - Campaign fundraising
 - year: 2024
   party: Democratic
   is_special: false
@@ -232,7 +391,7 @@ primaries:
     incumbent_terms: 0
     fair_share: 1.0
     primary_baseline_component: 1.0
-    primary_baseline_component_sd: 0.0047
+    primary_baseline_component_sd: 0.0046
     primary_incumbency_component: 0.0
     primary_incumbency_component_sd: 0.0
     primary_fundraising_component: null
@@ -257,12 +416,12 @@ primaries:
     is_incumbent: true
     incumbent_terms: 1
     fair_share: 1.0
-    primary_baseline_component: 0.8245
-    primary_baseline_component_sd: 0.0039
-    primary_incumbency_component: 0.146
-    primary_incumbency_component_sd: 0.0774
-    primary_fundraising_component: 0.0295
-    primary_fundraising_component_sd: 0.0017
+    primary_baseline_component: 0.8217
+    primary_baseline_component_sd: 0.0038
+    primary_incumbency_component: 0.1509
+    primary_incumbency_component_sd: 0.074
+    primary_fundraising_component: 0.0274
+    primary_fundraising_component_sd: 0.0016
     primary_expected_share: 1.0
     primary_war: null
     primary_war_sd: null
@@ -286,7 +445,7 @@ primaries:
     incumbent_terms: 0
     fair_share: 1.0
     primary_baseline_component: 1.0
-    primary_baseline_component_sd: 0.0047
+    primary_baseline_component_sd: 0.0046
     primary_incumbency_component: 0.0
     primary_incumbency_component_sd: 0.0
     primary_fundraising_component: null
@@ -311,11 +470,11 @@ primaries:
     is_incumbent: false
     incumbent_terms: 0
     fair_share: 1.0
-    primary_baseline_component: 0.9989
-    primary_baseline_component_sd: 0.0047
+    primary_baseline_component: 1.0011
+    primary_baseline_component_sd: 0.0046
     primary_incumbency_component: 0.0
     primary_incumbency_component_sd: 0.0
-    primary_fundraising_component: 0.0011
+    primary_fundraising_component: -0.0011
     primary_fundraising_component_sd: 0.0001
     primary_expected_share: 1.0
     primary_war: null

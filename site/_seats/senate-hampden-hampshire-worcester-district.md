@@ -5,14 +5,69 @@ district_id: D04
 district_name: Hampden-Hampshire-Worcester District
 geo_slug: senate-hampden-hampshire-worcester-district-2022-present
 years:
+- 2026
 - 2024
 - 2022
-lean_dem_share: 0.5494
-lean_dem_share_structural: 0.5542
-competitiveness: Lean
-competitiveness_label: Lean D
+lean_dem_share: 0.5565
+lean_dem_share_structural: 0.555
+competitiveness: Likely
+competitiveness_label: Likely D
 party_favored: Democratic
 results_by_year:
+- year: 2026
+  lean_dem_share: 0.5565
+  competitiveness: Likely
+  competitiveness_label: Likely D
+  party_favored: Democratic
+  is_uncontested: true
+  turnout_ratio: 0.7096
+  candidates:
+  - name: Jacob R. Oliveira
+    slug: jacob-r-oliveira
+    party: Democratic
+    votes: 53216
+    winner: true
+    actual_two_party_share: 1.0
+    war: 0.4435
+    is_incumbent: true
+    incumbent_terms: 2
+    intercept_component: 0.4977
+    intercept_component_sd: 0.0484
+    lean_component: 0.043
+    lean_component_sd: 0.0029
+    lean_standardized: 0.0755
+    lean_standardized_sd: 0.005
+    tide_component: -0.0035
+    tide_component_sd: 0.0069
+    tide_standardized: -0.0028
+    tide_standardized_sd: 0.0056
+    approval_component: 0.0255
+    approval_component_sd: 0.0039
+    approval_standardized: 0.0126
+    approval_standardized_sd: 0.0019
+    incumbency_adjustment: 0.0795
+    incumbency_adjustment_sd: 0.0123
+    incumbency_standardized: 0.0358
+    incumbency_standardized_sd: 0.0055
+    demographics_component: -0.0011
+    demographics_component_sd: 0.0032
+    demographics_standardized: 0.0009
+    demographics_standardized_sd: 0.0027
+    fundraising_component: null
+    fundraising_component_sd: null
+    fundraising_standardized: null
+    fundraising_standardized_sd: null
+    demographics_tier: core
+    expected_share_resolved: 0.6412
+    war_resolved: null
+    war_resolved_sd: null
+    war_factors:
+    - District lean
+    - Statewide tide
+    - National presidential approval
+    - Incumbency
+    - District demographics (bachelor's degree %)
+  is_open_seat: false
 - year: 2024
   lean_dem_share: 0.5494
   competitiveness: Lean
@@ -30,34 +85,34 @@ results_by_year:
     war: 0.4506
     is_incumbent: true
     incumbent_terms: 1
-    intercept_component: 0.4996
-    intercept_component_sd: 0.0495
+    intercept_component: 0.4977
+    intercept_component_sd: 0.0484
     lean_component: 0.043
-    lean_component_sd: 0.0028
-    lean_standardized: 0.0768
-    lean_standardized_sd: 0.0051
-    tide_component: 0.0001
-    tide_component_sd: 0.0064
-    tide_standardized: 0.0001
-    tide_standardized_sd: 0.0057
-    approval_component: -0.0177
-    approval_component_sd: 0.0019
-    approval_standardized: 0.0184
+    lean_component_sd: 0.0029
+    lean_standardized: 0.0755
+    lean_standardized_sd: 0.005
+    tide_component: -0.0031
+    tide_component_sd: 0.0062
+    tide_standardized: -0.0028
+    tide_standardized_sd: 0.0056
+    approval_component: -0.0109
+    approval_component_sd: 0.0017
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
-    incumbency_adjustment: 0.0764
-    incumbency_adjustment_sd: 0.0129
-    incumbency_standardized: 0.0342
-    incumbency_standardized_sd: 0.0058
-    demographics_component: 0.0001
-    demographics_component_sd: 0.0043
-    demographics_standardized: -0.0001
-    demographics_standardized_sd: 0.0025
+    incumbency_adjustment: 0.0795
+    incumbency_adjustment_sd: 0.0123
+    incumbency_standardized: 0.0358
+    incumbency_standardized_sd: 0.0055
+    demographics_component: -0.0011
+    demographics_component_sd: 0.0032
+    demographics_standardized: 0.0009
+    demographics_standardized_sd: 0.0027
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: core
-    expected_share_resolved: 0.6016
+    expected_share_resolved: 0.6051
     war_resolved: null
     war_resolved_sd: null
     war_factors:
@@ -84,36 +139,36 @@ results_by_year:
     war: 0.0041
     is_incumbent: false
     incumbent_terms: 0
-    intercept_component: 0.5113
-    intercept_component_sd: 0.0495
+    intercept_component: 0.5097
+    intercept_component_sd: 0.0483
     lean_component: 0.043
-    lean_component_sd: 0.0028
-    lean_standardized: 0.0768
-    lean_standardized_sd: 0.0051
-    tide_component: 0.0002
-    tide_component_sd: 0.0073
-    tide_standardized: 0.0001
-    tide_standardized_sd: 0.0057
-    approval_component: -0.0197
-    approval_component_sd: 0.0021
-    approval_standardized: 0.0184
+    lean_component_sd: 0.0029
+    lean_standardized: 0.0755
+    lean_standardized_sd: 0.005
+    tide_component: -0.0036
+    tide_component_sd: 0.0071
+    tide_standardized: -0.0028
+    tide_standardized_sd: 0.0056
+    approval_component: -0.0121
+    approval_component_sd: 0.0019
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
     incumbency_adjustment: 0.0
     incumbency_adjustment_sd: 0.0
-    incumbency_standardized: 0.0342
-    incumbency_standardized_sd: 0.0058
-    demographics_component: 0.0001
-    demographics_component_sd: 0.0043
-    demographics_standardized: -0.0001
-    demographics_standardized_sd: 0.0025
+    incumbency_standardized: 0.0358
+    incumbency_standardized_sd: 0.0055
+    demographics_component: -0.0011
+    demographics_component_sd: 0.0032
+    demographics_standardized: 0.0009
+    demographics_standardized_sd: 0.0027
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: core
-    expected_share_resolved: 0.5349
-    war_resolved: 0.0282
-    war_resolved_sd: 0.0725
+    expected_share_resolved: 0.5359
+    war_resolved: 0.0272
+    war_resolved_sd: 0.0726
     war_factors:
     - District lean
     - Statewide tide
@@ -129,36 +184,36 @@ results_by_year:
     war: -0.0041
     is_incumbent: false
     incumbent_terms: 0
-    intercept_component: 0.4347
-    intercept_component_sd: 0.0305
-    lean_component: -0.0384
+    intercept_component: 0.4343
+    intercept_component_sd: 0.0295
+    lean_component: -0.0388
     lean_component_sd: 0.0017
-    lean_standardized: 0.0686
-    lean_standardized_sd: 0.0029
-    tide_component: 0.003
+    lean_standardized: 0.0681
+    lean_standardized_sd: 0.003
+    tide_component: 0.0049
     tide_component_sd: 0.0042
-    tide_standardized: -0.0023
+    tide_standardized: -0.0039
     tide_standardized_sd: 0.0033
-    approval_component: 0.0197
-    approval_component_sd: 0.0021
-    approval_standardized: 0.0184
+    approval_component: 0.0121
+    approval_component_sd: 0.0019
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
     incumbency_adjustment: 0.0
     incumbency_adjustment_sd: 0.0
-    incumbency_standardized: 0.0598
-    incumbency_standardized_sd: 0.0038
-    demographics_component: 0.0001
-    demographics_component_sd: 0.0043
-    demographics_standardized: -0.0001
-    demographics_standardized_sd: 0.0025
+    incumbency_standardized: 0.0602
+    incumbency_standardized_sd: 0.0036
+    demographics_component: -0.0011
+    demographics_component_sd: 0.0032
+    demographics_standardized: 0.0009
+    demographics_standardized_sd: 0.0027
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: core
-    expected_share_resolved: 0.419
-    war_resolved: 0.0179
-    war_resolved_sd: 0.0725
+    expected_share_resolved: 0.4115
+    war_resolved: 0.0254
+    war_resolved_sd: 0.0726
     war_factors:
     - District lean
     - Statewide tide
@@ -167,6 +222,33 @@ results_by_year:
     - District demographics (bachelor's degree %)
   is_open_seat: null
 primaries:
+- year: 2026
+  party: Democratic
+  is_special: false
+  n_candidates: 1
+  is_contested: false
+  candidates:
+  - name: Jacob R. Oliveira
+    slug: jacob-r-oliveira
+    party: Democratic
+    votes: 21217
+    winner: true
+    actual_primary_share: 1.0
+    is_incumbent: true
+    incumbent_terms: 2
+    fair_share: 1.0
+    primary_baseline_component: 0.8608
+    primary_baseline_component_sd: 0.004
+    primary_incumbency_component: 0.1392
+    primary_incumbency_component_sd: 0.094
+    primary_fundraising_component: null
+    primary_fundraising_component_sd: null
+    primary_expected_share: 1.0
+    primary_war: null
+    primary_war_sd: null
+    primary_war_factors:
+    - Equal share among candidates
+    - Incumbency (interacted with statewide tide and district lean)
 - year: 2024
   party: Democratic
   is_special: false
@@ -182,10 +264,10 @@ primaries:
     is_incumbent: true
     incumbent_terms: 1
     fair_share: 1.0
-    primary_baseline_component: 0.8581
+    primary_baseline_component: 0.859
     primary_baseline_component_sd: 0.004
-    primary_incumbency_component: 0.1419
-    primary_incumbency_component_sd: 0.0965
+    primary_incumbency_component: 0.141
+    primary_incumbency_component_sd: 0.0931
     primary_fundraising_component: null
     primary_fundraising_component_sd: null
     primary_expected_share: 1.0
@@ -210,14 +292,14 @@ primaries:
     incumbent_terms: 0
     fair_share: 0.5
     primary_baseline_component: 0.5
-    primary_baseline_component_sd: 0.0048
+    primary_baseline_component_sd: 0.0047
     primary_incumbency_component: 0.0
     primary_incumbency_component_sd: 0.0
     primary_fundraising_component: null
     primary_fundraising_component_sd: null
     primary_expected_share: 0.5
     primary_war: 0.1497
-    primary_war_sd: 0.1641
+    primary_war_sd: 0.1636
     primary_war_factors:
     - Equal share among candidates
   - name: Sydney R. Levin-Epstein
@@ -230,14 +312,14 @@ primaries:
     incumbent_terms: 0
     fair_share: 0.5
     primary_baseline_component: 0.5
-    primary_baseline_component_sd: 0.0048
+    primary_baseline_component_sd: 0.0047
     primary_incumbency_component: 0.0
     primary_incumbency_component_sd: 0.0
     primary_fundraising_component: null
     primary_fundraising_component_sd: null
     primary_expected_share: 0.5
     primary_war: -0.1497
-    primary_war_sd: 0.1641
+    primary_war_sd: 0.1636
     primary_war_factors:
     - Equal share among candidates
 - year: 2022
@@ -256,7 +338,7 @@ primaries:
     incumbent_terms: 0
     fair_share: 1.0
     primary_baseline_component: 1.0
-    primary_baseline_component_sd: 0.0047
+    primary_baseline_component_sd: 0.0046
     primary_incumbency_component: 0.0
     primary_incumbency_component_sd: 0.0
     primary_fundraising_component: null

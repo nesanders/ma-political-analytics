@@ -6,7 +6,7 @@ districts:
   district_name: 3rd Middlesex District
   url: /seat/house-3rd-middlesex-district/
   pct_of_town: 1.0
-  lean_dem_share: 0.6804
+  lean_dem_share: 0.6878
   competitiveness_label: Safe D
   current_rep: Kate Hogan
   current_rep_party: Democratic
@@ -14,7 +14,7 @@ districts:
   district_name: First Worcester District
   url: /seat/senate-first-worcester-district/
   pct_of_town: 1.0
-  lean_dem_share: 0.6403
+  lean_dem_share: 0.6708
   competitiveness_label: Safe D
   current_rep: Robyn K. Kennedy
   current_rep_party: Democratic
@@ -22,8 +22,8 @@ districts:
   district_name: 3rd Congressional District
   url: /seat/us-house-3rd-congressional-district/
   pct_of_town: 1.0
-  lean_dem_share: 0.5957
-  competitiveness_label: Likely D
+  lean_dem_share: 0.6317
+  competitiveness_label: Safe D
   current_rep: Lori Loureiro Trahan
   current_rep_party: Democratic
 title: Bolton

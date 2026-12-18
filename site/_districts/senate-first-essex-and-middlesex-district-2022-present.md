@@ -5,14 +5,70 @@ district_id: D21
 district_name: First Essex and Middlesex District
 geo_slug: senate-first-essex-and-middlesex-district-2022-present
 years:
+- 2026
 - 2024
 - 2022
-lean_dem_share: 0.6157
-lean_dem_share_structural: 0.6184
+lean_dem_share: 0.608
+lean_dem_share_structural: 0.6149
 competitiveness: Safe
 competitiveness_label: Safe D
 party_favored: Democratic
 results_by_year:
+- year: 2026
+  lean_dem_share: 0.608
+  competitiveness: Safe
+  competitiveness_label: Safe D
+  party_favored: Democratic
+  is_uncontested: true
+  turnout_ratio: 0.7196
+  candidates:
+  - name: Bruce E. Tarr
+    slug: bruce-e-tarr
+    party: Republican
+    votes: 68502
+    winner: true
+    actual_two_party_share: 1.0
+    war: 0.608
+    is_incumbent: true
+    incumbent_terms: 2
+    intercept_component: 0.4223
+    intercept_component_sd: 0.0295
+    lean_component: -0.0811
+    lean_component_sd: 0.0035
+    lean_standardized: 0.0681
+    lean_standardized_sd: 0.003
+    tide_component: 0.0048
+    tide_component_sd: 0.0041
+    tide_standardized: -0.0039
+    tide_standardized_sd: 0.0033
+    approval_component: -0.0255
+    approval_component_sd: 0.0039
+    approval_standardized: 0.0126
+    approval_standardized_sd: 0.0019
+    incumbency_adjustment: 0.1338
+    incumbency_adjustment_sd: 0.0081
+    incumbency_standardized: 0.0602
+    incumbency_standardized_sd: 0.0036
+    demographics_component: -0.0019
+    demographics_component_sd: 0.0147
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
+    fundraising_component: null
+    fundraising_component_sd: null
+    fundraising_standardized: null
+    fundraising_standardized_sd: null
+    demographics_tier: full
+    expected_share_resolved: 0.4524
+    war_resolved: null
+    war_resolved_sd: null
+    war_factors:
+    - District lean
+    - Statewide tide
+    - National presidential approval
+    - Incumbency
+    - District demographics (bachelor's degree %, Hispanic/Latino %, voting-age %,
+      income, median age, homeownership %, white %)
+  is_open_seat: false
 - year: 2024
   lean_dem_share: 0.6157
   competitiveness: Safe
@@ -30,34 +86,34 @@ results_by_year:
     war: 0.6157
     is_incumbent: true
     incumbent_terms: 1
-    intercept_component: 0.423
-    intercept_component_sd: 0.0305
-    lean_component: -0.084
-    lean_component_sd: 0.0036
-    lean_standardized: 0.0686
-    lean_standardized_sd: 0.0029
-    tide_component: 0.0026
-    tide_component_sd: 0.0037
-    tide_standardized: -0.0023
+    intercept_component: 0.4223
+    intercept_component_sd: 0.0295
+    lean_component: -0.0811
+    lean_component_sd: 0.0035
+    lean_standardized: 0.0681
+    lean_standardized_sd: 0.003
+    tide_component: 0.0043
+    tide_component_sd: 0.0036
+    tide_standardized: -0.0039
     tide_standardized_sd: 0.0033
-    approval_component: 0.0177
-    approval_component_sd: 0.0019
-    approval_standardized: 0.0184
+    approval_component: 0.0109
+    approval_component_sd: 0.0017
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
-    incumbency_adjustment: 0.1337
-    incumbency_adjustment_sd: 0.0085
-    incumbency_standardized: 0.0598
-    incumbency_standardized_sd: 0.0038
-    demographics_component: -0.0037
-    demographics_component_sd: 0.0167
-    demographics_standardized: -0.0012
-    demographics_standardized_sd: 0.008
+    incumbency_adjustment: 0.1338
+    incumbency_adjustment_sd: 0.0081
+    incumbency_standardized: 0.0602
+    incumbency_standardized_sd: 0.0036
+    demographics_component: -0.0019
+    demographics_component_sd: 0.0147
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: full
-    expected_share_resolved: 0.4893
+    expected_share_resolved: 0.4883
     war_resolved: null
     war_resolved_sd: null
     war_factors:
@@ -85,34 +141,34 @@ results_by_year:
     war: 0.6211
     is_incumbent: false
     incumbent_terms: 0
-    intercept_component: 0.4347
-    intercept_component_sd: 0.0305
-    lean_component: -0.084
-    lean_component_sd: 0.0036
-    lean_standardized: 0.0686
-    lean_standardized_sd: 0.0029
-    tide_component: 0.003
+    intercept_component: 0.4343
+    intercept_component_sd: 0.0295
+    lean_component: -0.0811
+    lean_component_sd: 0.0035
+    lean_standardized: 0.0681
+    lean_standardized_sd: 0.003
+    tide_component: 0.0049
     tide_component_sd: 0.0042
-    tide_standardized: -0.0023
+    tide_standardized: -0.0039
     tide_standardized_sd: 0.0033
-    approval_component: 0.0197
-    approval_component_sd: 0.0021
-    approval_standardized: 0.0184
+    approval_component: 0.0121
+    approval_component_sd: 0.0019
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
     incumbency_adjustment: 0.0
     incumbency_adjustment_sd: 0.0
-    incumbency_standardized: 0.0598
-    incumbency_standardized_sd: 0.0038
-    demographics_component: -0.0037
-    demographics_component_sd: 0.0167
-    demographics_standardized: -0.0012
-    demographics_standardized_sd: 0.008
+    incumbency_standardized: 0.0602
+    incumbency_standardized_sd: 0.0036
+    demographics_component: -0.0019
+    demographics_component_sd: 0.0147
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: full
-    expected_share_resolved: 0.3696
+    expected_share_resolved: 0.3684
     war_resolved: null
     war_resolved_sd: null
     war_factors:
@@ -164,6 +220,34 @@ results_by_year:
     war_factors: null
   is_open_seat: null
 primaries:
+- year: 2026
+  party: Republican
+  is_special: false
+  n_candidates: 1
+  is_contested: false
+  candidates:
+  - name: Bruce E. Tarr
+    slug: bruce-e-tarr
+    party: Republican
+    votes: 9995
+    winner: true
+    actual_primary_share: 1.0
+    is_incumbent: true
+    incumbent_terms: 2
+    fair_share: 1.0
+    primary_baseline_component: 0.814
+    primary_baseline_component_sd: 0.0037
+    primary_incumbency_component: 0.1488
+    primary_incumbency_component_sd: 0.0722
+    primary_fundraising_component: 0.0373
+    primary_fundraising_component_sd: 0.0022
+    primary_expected_share: 1.0
+    primary_war: null
+    primary_war_sd: null
+    primary_war_factors:
+    - Equal share among candidates
+    - Incumbency (interacted with statewide tide and district lean)
+    - Campaign fundraising
 - year: 2024
   party: Republican
   is_special: false
@@ -179,12 +263,12 @@ primaries:
     is_incumbent: true
     incumbent_terms: 1
     fair_share: 1.0
-    primary_baseline_component: 0.8093
-    primary_baseline_component_sd: 0.0038
-    primary_incumbency_component: 0.1396
-    primary_incumbency_component_sd: 0.0752
-    primary_fundraising_component: 0.0512
-    primary_fundraising_component_sd: 0.003
+    primary_baseline_component: 0.8058
+    primary_baseline_component_sd: 0.0037
+    primary_incumbency_component: 0.1453
+    primary_incumbency_component_sd: 0.072
+    primary_fundraising_component: 0.0489
+    primary_fundraising_component_sd: 0.0029
     primary_expected_share: 1.0
     primary_war: null
     primary_war_sd: null
@@ -207,12 +291,12 @@ primaries:
     is_incumbent: false
     incumbent_terms: 0
     fair_share: 1.0
-    primary_baseline_component: 0.9383
-    primary_baseline_component_sd: 0.0044
+    primary_baseline_component: 0.9406
+    primary_baseline_component_sd: 0.0043
     primary_incumbency_component: 0.0
     primary_incumbency_component_sd: 0.0
-    primary_fundraising_component: 0.0617
-    primary_fundraising_component_sd: 0.0036
+    primary_fundraising_component: 0.0594
+    primary_fundraising_component_sd: 0.0035
     primary_expected_share: 1.0
     primary_war: null
     primary_war_sd: null

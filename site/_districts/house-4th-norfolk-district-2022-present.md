@@ -5,14 +5,70 @@ district_id: 099
 district_name: 4th Norfolk District
 geo_slug: house-4th-norfolk-district-2022-present
 years:
+- 2026
 - 2024
 - 2022
-lean_dem_share: 0.5659
-lean_dem_share_structural: 0.5752
+lean_dem_share: 0.58
+lean_dem_share_structural: 0.5768
 competitiveness: Likely
 competitiveness_label: Likely D
 party_favored: Democratic
 results_by_year:
+- year: 2026
+  lean_dem_share: 0.58
+  competitiveness: Likely
+  competitiveness_label: Likely D
+  party_favored: Democratic
+  is_uncontested: true
+  turnout_ratio: 0.7718
+  candidates:
+  - name: James Michael Murphy
+    slug: james-michael-murphy
+    party: Democratic
+    votes: 13225
+    winner: true
+    actual_two_party_share: 1.0
+    war: 0.42
+    is_incumbent: true
+    incumbent_terms: 2
+    intercept_component: 0.4977
+    intercept_component_sd: 0.0484
+    lean_component: 0.0601
+    lean_component_sd: 0.004
+    lean_standardized: 0.0755
+    lean_standardized_sd: 0.005
+    tide_component: -0.0035
+    tide_component_sd: 0.0069
+    tide_standardized: -0.0028
+    tide_standardized_sd: 0.0056
+    approval_component: 0.0255
+    approval_component_sd: 0.0039
+    approval_standardized: 0.0126
+    approval_standardized_sd: 0.0019
+    incumbency_adjustment: 0.0795
+    incumbency_adjustment_sd: 0.0123
+    incumbency_standardized: 0.0358
+    incumbency_standardized_sd: 0.0055
+    demographics_component: -0.0011
+    demographics_component_sd: 0.0088
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
+    fundraising_component: null
+    fundraising_component_sd: null
+    fundraising_standardized: null
+    fundraising_standardized_sd: null
+    demographics_tier: full
+    expected_share_resolved: 0.6581
+    war_resolved: null
+    war_resolved_sd: null
+    war_factors:
+    - District lean
+    - Statewide tide
+    - National presidential approval
+    - Incumbency
+    - District demographics (bachelor's degree %, Hispanic/Latino %, voting-age %,
+      income, median age, homeownership %, white %)
+  is_open_seat: false
 - year: 2024
   lean_dem_share: 0.5659
   competitiveness: Likely
@@ -30,34 +86,34 @@ results_by_year:
     war: 0.4341
     is_incumbent: true
     incumbent_terms: 1
-    intercept_component: 0.4996
-    intercept_component_sd: 0.0495
-    lean_component: 0.0597
-    lean_component_sd: 0.0039
-    lean_standardized: 0.0768
-    lean_standardized_sd: 0.0051
-    tide_component: 0.0001
-    tide_component_sd: 0.0064
-    tide_standardized: 0.0001
-    tide_standardized_sd: 0.0057
-    approval_component: -0.0177
-    approval_component_sd: 0.0019
-    approval_standardized: 0.0184
+    intercept_component: 0.4977
+    intercept_component_sd: 0.0484
+    lean_component: 0.0601
+    lean_component_sd: 0.004
+    lean_standardized: 0.0755
+    lean_standardized_sd: 0.005
+    tide_component: -0.0031
+    tide_component_sd: 0.0062
+    tide_standardized: -0.0028
+    tide_standardized_sd: 0.0056
+    approval_component: -0.0109
+    approval_component_sd: 0.0017
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
-    incumbency_adjustment: 0.0764
-    incumbency_adjustment_sd: 0.0129
-    incumbency_standardized: 0.0342
-    incumbency_standardized_sd: 0.0058
-    demographics_component: -0.0031
-    demographics_component_sd: 0.0106
-    demographics_standardized: -0.0012
-    demographics_standardized_sd: 0.008
+    incumbency_adjustment: 0.0795
+    incumbency_adjustment_sd: 0.0123
+    incumbency_standardized: 0.0358
+    incumbency_standardized_sd: 0.0055
+    demographics_component: -0.0011
+    demographics_component_sd: 0.0088
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: full
-    expected_share_resolved: 0.6151
+    expected_share_resolved: 0.6221
     war_resolved: null
     war_resolved_sd: null
     war_factors:
@@ -85,36 +141,36 @@ results_by_year:
     war: 0.0552
     is_incumbent: false
     incumbent_terms: 0
-    intercept_component: 0.5113
-    intercept_component_sd: 0.0495
-    lean_component: 0.0597
-    lean_component_sd: 0.0039
-    lean_standardized: 0.0768
-    lean_standardized_sd: 0.0051
-    tide_component: 0.0002
-    tide_component_sd: 0.0073
-    tide_standardized: 0.0001
-    tide_standardized_sd: 0.0057
-    approval_component: -0.0197
-    approval_component_sd: 0.0021
-    approval_standardized: 0.0184
+    intercept_component: 0.5097
+    intercept_component_sd: 0.0483
+    lean_component: 0.0601
+    lean_component_sd: 0.004
+    lean_standardized: 0.0755
+    lean_standardized_sd: 0.005
+    tide_component: -0.0036
+    tide_component_sd: 0.0071
+    tide_standardized: -0.0028
+    tide_standardized_sd: 0.0056
+    approval_component: -0.0121
+    approval_component_sd: 0.0019
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
     incumbency_adjustment: 0.0
     incumbency_adjustment_sd: 0.0
-    incumbency_standardized: 0.0342
-    incumbency_standardized_sd: 0.0058
-    demographics_component: -0.0031
-    demographics_component_sd: 0.0106
-    demographics_standardized: -0.0012
-    demographics_standardized_sd: 0.008
-    fundraising_component: 0.0888
-    fundraising_component_sd: 0.0061
-    fundraising_standardized: 0.0444
-    fundraising_standardized_sd: 0.0038
+    incumbency_standardized: 0.0358
+    incumbency_standardized_sd: 0.0055
+    demographics_component: -0.0011
+    demographics_component_sd: 0.0088
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
+    fundraising_component: 0.0814
+    fundraising_component_sd: 0.0057
+    fundraising_standardized: 0.0413
+    fundraising_standardized_sd: 0.0035
     demographics_tier: full
-    expected_share_resolved: 0.6372
-    war_resolved: 0.0024
-    war_resolved_sd: 0.0725
+    expected_share_resolved: 0.6343
+    war_resolved: 0.0053
+    war_resolved_sd: 0.0726
     war_factors:
     - District lean
     - Statewide tide
@@ -132,36 +188,36 @@ results_by_year:
     war: -0.0552
     is_incumbent: false
     incumbent_terms: 0
-    intercept_component: 0.4347
-    intercept_component_sd: 0.0305
-    lean_component: -0.0533
-    lean_component_sd: 0.0023
-    lean_standardized: 0.0686
-    lean_standardized_sd: 0.0029
-    tide_component: 0.003
+    intercept_component: 0.4343
+    intercept_component_sd: 0.0295
+    lean_component: -0.0542
+    lean_component_sd: 0.0024
+    lean_standardized: 0.0681
+    lean_standardized_sd: 0.003
+    tide_component: 0.0049
     tide_component_sd: 0.0042
-    tide_standardized: -0.0023
+    tide_standardized: -0.0039
     tide_standardized_sd: 0.0033
-    approval_component: 0.0197
-    approval_component_sd: 0.0021
-    approval_standardized: 0.0184
+    approval_component: 0.0121
+    approval_component_sd: 0.0019
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
     incumbency_adjustment: 0.0
     incumbency_adjustment_sd: 0.0
-    incumbency_standardized: 0.0598
-    incumbency_standardized_sd: 0.0038
-    demographics_component: -0.0031
-    demographics_component_sd: 0.0106
-    demographics_standardized: -0.0012
-    demographics_standardized_sd: 0.008
-    fundraising_component: -0.089
-    fundraising_component_sd: 0.0069
-    fundraising_standardized: 0.0444
-    fundraising_standardized_sd: 0.0038
+    incumbency_standardized: 0.0602
+    incumbency_standardized_sd: 0.0036
+    demographics_component: -0.0011
+    demographics_component_sd: 0.0088
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
+    fundraising_component: -0.0816
+    fundraising_component_sd: 0.0065
+    fundraising_standardized: 0.0413
+    fundraising_standardized_sd: 0.0035
     demographics_tier: full
-    expected_share_resolved: 0.312
-    war_resolved: 0.0484
-    war_resolved_sd: 0.0725
+    expected_share_resolved: 0.3145
+    war_resolved: 0.0459
+    war_resolved_sd: 0.0726
     war_factors:
     - District lean
     - Statewide tide
@@ -172,6 +228,34 @@ results_by_year:
     - Campaign fundraising (relative share and absolute total)
   is_open_seat: null
 primaries:
+- year: 2026
+  party: Democratic
+  is_special: false
+  n_candidates: 1
+  is_contested: false
+  candidates:
+  - name: James Michael Murphy
+    slug: james-michael-murphy
+    party: Democratic
+    votes: 4572
+    winner: true
+    actual_primary_share: 1.0
+    is_incumbent: true
+    incumbent_terms: 2
+    fair_share: 1.0
+    primary_baseline_component: 0.8154
+    primary_baseline_component_sd: 0.0038
+    primary_incumbency_component: 0.1344
+    primary_incumbency_component_sd: 0.0898
+    primary_fundraising_component: 0.0502
+    primary_fundraising_component_sd: 0.003
+    primary_expected_share: 1.0
+    primary_war: null
+    primary_war_sd: null
+    primary_war_factors:
+    - Equal share among candidates
+    - Incumbency (interacted with statewide tide and district lean)
+    - Campaign fundraising
 - year: 2024
   party: Democratic
   is_special: false
@@ -187,12 +271,12 @@ primaries:
     is_incumbent: true
     incumbent_terms: 1
     fair_share: 1.0
-    primary_baseline_component: 0.811
-    primary_baseline_component_sd: 0.0038
-    primary_incumbency_component: 0.1373
-    primary_incumbency_component_sd: 0.0919
-    primary_fundraising_component: 0.0517
-    primary_fundraising_component_sd: 0.003
+    primary_baseline_component: 0.814
+    primary_baseline_component_sd: 0.0037
+    primary_incumbency_component: 0.1362
+    primary_incumbency_component_sd: 0.0889
+    primary_fundraising_component: 0.0498
+    primary_fundraising_component_sd: 0.0029
     primary_expected_share: 1.0
     primary_war: null
     primary_war_sd: null
@@ -215,12 +299,12 @@ primaries:
     is_incumbent: false
     incumbent_terms: 0
     fair_share: 1.0
-    primary_baseline_component: 0.9406
-    primary_baseline_component_sd: 0.0044
+    primary_baseline_component: 0.9429
+    primary_baseline_component_sd: 0.0043
     primary_incumbency_component: 0.0
     primary_incumbency_component_sd: 0.0
-    primary_fundraising_component: 0.0594
-    primary_fundraising_component_sd: 0.0035
+    primary_fundraising_component: 0.0571
+    primary_fundraising_component_sd: 0.0034
     primary_expected_share: 1.0
     primary_war: null
     primary_war_sd: null
@@ -242,12 +326,12 @@ primaries:
     is_incumbent: false
     incumbent_terms: 0
     fair_share: 1.0
-    primary_baseline_component: 1.0722
-    primary_baseline_component_sd: 0.005
+    primary_baseline_component: 1.0742
+    primary_baseline_component_sd: 0.0049
     primary_incumbency_component: 0.0
     primary_incumbency_component_sd: 0.0
-    primary_fundraising_component: -0.0722
-    primary_fundraising_component_sd: 0.0042
+    primary_fundraising_component: -0.0742
+    primary_fundraising_component_sd: 0.0044
     primary_expected_share: 1.0
     primary_war: null
     primary_war_sd: null

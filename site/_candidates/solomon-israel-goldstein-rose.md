@@ -60,24 +60,24 @@ races:
   winner: true
   actual_two_party_share: 1.0
   war: 0.1376
-  intercept_component: 0.5445
-  intercept_component_sd: 0.0496
-  lean_component: 0.2308
-  lean_component_sd: 0.0153
-  lean_standardized: 0.0768
-  lean_standardized_sd: 0.0051
-  tide_component: 0.0002
-  tide_component_sd: 0.0072
-  tide_standardized: 0.0001
-  tide_standardized_sd: 0.0057
-  approval_component: 0.0059
+  intercept_component: 0.544
+  intercept_component_sd: 0.0485
+  lean_component: 0.2276
+  lean_component_sd: 0.0151
+  lean_standardized: 0.0755
+  lean_standardized_sd: 0.005
+  tide_component: -0.0035
+  tide_component_sd: 0.007
+  tide_standardized: -0.0028
+  tide_standardized_sd: 0.0056
+  approval_component: 0.0036
   approval_component_sd: 0.0006
-  approval_standardized: 0.0184
+  approval_standardized: 0.0126
   approval_standardized_sd: 0.0019
   incumbency_adjustment: 0.0
   incumbency_adjustment_sd: 0.0
-  incumbency_standardized: 0.0342
-  incumbency_standardized_sd: 0.0058
+  incumbency_standardized: 0.0358
+  incumbency_standardized_sd: 0.0055
   demographics_component: null
   demographics_component_sd: null
   demographics_standardized: null
@@ -87,7 +87,7 @@ races:
   fundraising_standardized: null
   fundraising_standardized_sd: null
   demographics_tier: null
-  expected_share_resolved: 0.7814
+  expected_share_resolved: 0.7717
   war_resolved: null
   war_resolved_sd: null
   war_factors:
@@ -112,15 +112,15 @@ races:
   actual_primary_share: 0.3421
   fair_share: 0.1667
   n_candidates: 6
-  primary_baseline_component: 0.1789
-  primary_baseline_component_sd: 0.0057
+  primary_baseline_component: 0.1812
+  primary_baseline_component_sd: 0.0056
   primary_incumbency_component: 0.0
   primary_incumbency_component_sd: 0.0
-  primary_fundraising_component: 0.0239
-  primary_fundraising_component_sd: 0.0014
-  primary_expected_share: 0.2028
-  primary_war: 0.1393
-  primary_war_sd: 0.1641
+  primary_fundraising_component: 0.0215
+  primary_fundraising_component_sd: 0.0013
+  primary_expected_share: 0.2027
+  primary_war: 0.1394
+  primary_war_sd: 0.1636
   primary_war_factors:
   - Equal share among candidates
   - Campaign fundraising

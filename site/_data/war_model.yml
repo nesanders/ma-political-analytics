@@ -1,14 +1,14 @@
-n: 1494
-r_squared: 0.7871
-posterior_sigma_mean: 0.0725
+n: 1586
+r_squared: 0.7821
+posterior_sigma_mean: 0.0726
 coefficients:
   intercept:
     prior_mean: 0.5
     prior_sd: 0.2
-    posterior_mean: -0.0083
-    posterior_sd: 0.0197
-    ci_95_low: -0.0475
-    ci_95_high: 0.0305
+    posterior_mean: 0.0373
+    posterior_sd: 0.0187
+    ci_95_low: 0.0009
+    ci_95_high: 0.0738
     predictor_sd: null
     standardized_mean: null
     standardized_sd: null
@@ -17,232 +17,232 @@ coefficients:
   is_dem:
     prior_mean: 0.0
     prior_sd: 0.1
-    posterior_mean: 0.0237
-    posterior_sd: 0.0257
-    ci_95_low: -0.0276
-    ci_95_high: 0.0752
+    posterior_mean: 0.0324
+    posterior_sd: 0.0256
+    ci_95_low: -0.0172
+    ci_95_high: 0.0819
     predictor_sd: 0.5
-    standardized_mean: 0.0119
+    standardized_mean: 0.0162
     standardized_sd: 0.0128
-    standardized_ci_95_low: -0.0138
-    standardized_ci_95_high: 0.0376
+    standardized_ci_95_low: -0.0086
+    standardized_ci_95_high: 0.041
   own_lean:
     prior_mean: 1.0
     prior_sd: 0.4
-    posterior_mean: 0.7092
-    posterior_sd: 0.0305
-    ci_95_low: 0.6493
-    ci_95_high: 0.7687
-    predictor_sd: 0.0967
-    standardized_mean: 0.0686
-    standardized_sd: 0.0029
-    standardized_ci_95_low: 0.0628
-    standardized_ci_95_high: 0.0743
+    posterior_mean: 0.7056
+    posterior_sd: 0.0308
+    ci_95_low: 0.6451
+    ci_95_high: 0.7646
+    predictor_sd: 0.0965
+    standardized_mean: 0.0681
+    standardized_sd: 0.003
+    standardized_ci_95_low: 0.0623
+    standardized_ci_95_high: 0.0738
   own_lean_x_dem:
     prior_mean: 0.0
     prior_sd: 0.2
-    posterior_mean: 0.0846
-    posterior_sd: 0.0427
-    ci_95_low: -0.0001
-    ci_95_high: 0.166
-    predictor_sd: 0.274
-    standardized_mean: 0.0232
-    standardized_sd: 0.0117
-    standardized_ci_95_low: -0.0
-    standardized_ci_95_high: 0.0455
+    posterior_mean: 0.0771
+    posterior_sd: 0.0419
+    ci_95_low: -0.0057
+    ci_95_high: 0.159
+    predictor_sd: 0.2745
+    standardized_mean: 0.0212
+    standardized_sd: 0.0115
+    standardized_ci_95_low: -0.0016
+    standardized_ci_95_high: 0.0437
   own_tide:
     prior_mean: 0.0
     prior_sd: 0.4
-    posterior_mean: -0.0202
-    posterior_sd: 0.0284
-    ci_95_low: -0.0752
-    ci_95_high: 0.0345
-    predictor_sd: 0.1158
-    standardized_mean: -0.0023
+    posterior_mean: -0.0331
+    posterior_sd: 0.0281
+    ci_95_low: -0.0894
+    ci_95_high: 0.0216
+    predictor_sd: 0.1177
+    standardized_mean: -0.0039
     standardized_sd: 0.0033
-    standardized_ci_95_low: -0.0087
-    standardized_ci_95_high: 0.004
+    standardized_ci_95_low: -0.0105
+    standardized_ci_95_high: 0.0025
   own_tide_x_dem:
     prior_mean: 0.0
     prior_sd: 0.2
-    posterior_mean: 0.0213
-    posterior_sd: 0.04
-    ci_95_low: -0.058
-    ci_95_high: 0.0996
-    predictor_sd: 0.2918
-    standardized_mean: 0.0062
-    standardized_sd: 0.0117
-    standardized_ci_95_low: -0.0169
-    standardized_ci_95_high: 0.0291
+    posterior_mean: 0.0089
+    posterior_sd: 0.0386
+    ci_95_low: -0.0683
+    ci_95_high: 0.0822
+    predictor_sd: 0.2938
+    standardized_mean: 0.0026
+    standardized_sd: 0.0114
+    standardized_ci_95_low: -0.0201
+    standardized_ci_95_high: 0.0242
   national_approval:
     prior_mean: 0.0
     prior_sd: 0.4
-    posterior_mean: 0.1969
-    posterior_sd: 0.0208
-    ci_95_low: 0.1553
-    ci_95_high: 0.2371
-    predictor_sd: 0.0935
-    standardized_mean: 0.0184
+    posterior_mean: 0.1215
+    posterior_sd: 0.0186
+    ci_95_low: 0.0848
+    ci_95_high: 0.1582
+    predictor_sd: 0.1039
+    standardized_mean: 0.0126
     standardized_sd: 0.0019
-    standardized_ci_95_low: 0.0145
-    standardized_ci_95_high: 0.0222
+    standardized_ci_95_low: 0.0088
+    standardized_ci_95_high: 0.0164
   incumbent:
     prior_mean: 0.05
     prior_sd: 0.08
-    posterior_mean: 0.1337
-    posterior_sd: 0.0085
-    ci_95_low: 0.1171
-    ci_95_high: 0.1502
-    predictor_sd: 0.4472
-    standardized_mean: 0.0598
-    standardized_sd: 0.0038
-    standardized_ci_95_low: 0.0524
-    standardized_ci_95_high: 0.0672
+    posterior_mean: 0.1338
+    posterior_sd: 0.0081
+    ci_95_low: 0.1175
+    ci_95_high: 0.1495
+    predictor_sd: 0.4499
+    standardized_mean: 0.0602
+    standardized_sd: 0.0036
+    standardized_ci_95_low: 0.0529
+    standardized_ci_95_high: 0.0673
   incumbent_x_dem:
     prior_mean: 0.0
     prior_sd: 0.04
-    posterior_mean: -0.0573
-    posterior_sd: 0.0097
-    ci_95_low: -0.0763
-    ci_95_high: -0.0383
-    predictor_sd: 0.407
-    standardized_mean: -0.0233
-    standardized_sd: 0.0039
-    standardized_ci_95_low: -0.031
-    standardized_ci_95_high: -0.0156
+    posterior_mean: -0.0543
+    posterior_sd: 0.0093
+    ci_95_low: -0.072
+    ci_95_high: -0.0361
+    predictor_sd: 0.4068
+    standardized_mean: -0.0221
+    standardized_sd: 0.0038
+    standardized_ci_95_low: -0.0293
+    standardized_ci_95_high: -0.0147
   open_seat:
     prior_mean: 0.0
     prior_sd: 0.1
-    posterior_mean: 0.0449
-    posterior_sd: 0.0056
-    ci_95_low: 0.0341
-    ci_95_high: 0.0562
-    predictor_sd: 0.379
-    standardized_mean: 0.017
+    posterior_mean: 0.0463
+    posterior_sd: 0.0054
+    ci_95_low: 0.0358
+    ci_95_high: 0.0573
+    predictor_sd: 0.3828
+    standardized_mean: 0.0177
     standardized_sd: 0.0021
-    standardized_ci_95_low: 0.0129
-    standardized_ci_95_high: 0.0213
+    standardized_ci_95_low: 0.0137
+    standardized_ci_95_high: 0.0219
   bachelors_pct:
     prior_mean: 0.0
     prior_sd: 0.3
-    posterior_mean: -0.0049
-    posterior_sd: 0.1828
-    ci_95_low: -0.3604
-    ci_95_high: 0.3524
-    predictor_sd: 0.0137
-    standardized_mean: -0.0001
-    standardized_sd: 0.0025
-    standardized_ci_95_low: -0.0049
-    standardized_ci_95_high: 0.0048
+    posterior_mean: 0.0529
+    posterior_sd: 0.1578
+    ci_95_low: -0.257
+    ci_95_high: 0.358
+    predictor_sd: 0.0169
+    standardized_mean: 0.0009
+    standardized_sd: 0.0027
+    standardized_ci_95_low: -0.0043
+    standardized_ci_95_high: 0.006
   hispanic_pct:
     prior_mean: 0.0
     prior_sd: 0.3
-    posterior_mean: 0.0057
-    posterior_sd: 0.0928
-    ci_95_low: -0.1741
-    ci_95_high: 0.1831
-    predictor_sd: 0.0244
-    standardized_mean: 0.0001
-    standardized_sd: 0.0023
-    standardized_ci_95_low: -0.0043
+    posterior_mean: 0.0077
+    posterior_sd: 0.0756
+    ci_95_low: -0.1425
+    ci_95_high: 0.1546
+    predictor_sd: 0.0294
+    standardized_mean: 0.0002
+    standardized_sd: 0.0022
+    standardized_ci_95_low: -0.0042
     standardized_ci_95_high: 0.0045
   voting_age_pct:
     prior_mean: 0.0
     prior_sd: 0.3
-    posterior_mean: -0.058
-    posterior_sd: 0.2103
-    ci_95_low: -0.4764
-    ci_95_high: 0.3389
-    predictor_sd: 0.0098
-    standardized_mean: -0.0006
+    posterior_mean: -0.0466
+    posterior_sd: 0.1903
+    ci_95_low: -0.4044
+    ci_95_high: 0.338
+    predictor_sd: 0.0111
+    standardized_mean: -0.0005
     standardized_sd: 0.0021
-    standardized_ci_95_low: -0.0047
-    standardized_ci_95_high: 0.0033
+    standardized_ci_95_low: -0.0045
+    standardized_ci_95_high: 0.0037
   income_10k:
     prior_mean: 0.0
     prior_sd: 0.02
     posterior_mean: -0.001
-    posterior_sd: 0.0035
-    ci_95_low: -0.0077
-    ci_95_high: 0.0057
-    predictor_sd: 0.9949
-    standardized_mean: -0.001
-    standardized_sd: 0.0034
-    standardized_ci_95_low: -0.0076
-    standardized_ci_95_high: 0.0056
+    posterior_sd: 0.0031
+    ci_95_low: -0.007
+    ci_95_high: 0.0051
+    predictor_sd: 1.1479
+    standardized_mean: -0.0011
+    standardized_sd: 0.0035
+    standardized_ci_95_low: -0.008
+    standardized_ci_95_high: 0.0058
   median_age_10:
     prior_mean: 0.0
     prior_sd: 0.03
-    posterior_mean: -0.0019
-    posterior_sd: 0.0166
-    ci_95_low: -0.0348
-    ci_95_high: 0.0302
-    predictor_sd: 0.1667
-    standardized_mean: -0.0003
+    posterior_mean: 0.0006
+    posterior_sd: 0.0152
+    ci_95_low: -0.0301
+    ci_95_high: 0.0293
+    predictor_sd: 0.185
+    standardized_mean: 0.0001
     standardized_sd: 0.0028
-    standardized_ci_95_low: -0.0058
-    standardized_ci_95_high: 0.005
+    standardized_ci_95_low: -0.0056
+    standardized_ci_95_high: 0.0054
   homeownership_pct:
     prior_mean: 0.0
     prior_sd: 0.3
-    posterior_mean: 0.0397
-    posterior_sd: 0.0932
-    ci_95_low: -0.1371
-    ci_95_high: 0.2295
-    predictor_sd: 0.0447
-    standardized_mean: 0.0018
-    standardized_sd: 0.0042
-    standardized_ci_95_low: -0.0061
-    standardized_ci_95_high: 0.0103
+    posterior_mean: 0.0237
+    posterior_sd: 0.0714
+    ci_95_low: -0.1201
+    ci_95_high: 0.1654
+    predictor_sd: 0.0531
+    standardized_mean: 0.0013
+    standardized_sd: 0.0038
+    standardized_ci_95_low: -0.0064
+    standardized_ci_95_high: 0.0088
   white_pct:
     prior_mean: 0.0
     prior_sd: 0.3
-    posterior_mean: -0.0239
-    posterior_sd: 0.077
-    ci_95_low: -0.1736
-    ci_95_high: 0.1268
-    predictor_sd: 0.0446
-    standardized_mean: -0.0011
-    standardized_sd: 0.0034
-    standardized_ci_95_low: -0.0077
-    standardized_ci_95_high: 0.0057
+    posterior_mean: -0.0343
+    posterior_sd: 0.0653
+    ci_95_low: -0.1647
+    ci_95_high: 0.0929
+    predictor_sd: 0.0492
+    standardized_mean: -0.0017
+    standardized_sd: 0.0032
+    standardized_ci_95_low: -0.0081
+    standardized_ci_95_high: 0.0046
   fundraising_share:
     prior_mean: 0.0
     prior_sd: 0.3
-    posterior_mean: 0.1914
-    posterior_sd: 0.012
-    ci_95_low: 0.1671
-    ci_95_high: 0.2143
-    predictor_sd: 0.2306
-    standardized_mean: 0.0441
-    standardized_sd: 0.0028
-    standardized_ci_95_low: 0.0385
-    standardized_ci_95_high: 0.0494
+    posterior_mean: 0.1754
+    posterior_sd: 0.0113
+    ci_95_low: 0.1533
+    ci_95_high: 0.1973
+    predictor_sd: 0.2338
+    standardized_mean: 0.041
+    standardized_sd: 0.0026
+    standardized_ci_95_low: 0.0358
+    standardized_ci_95_high: 0.0461
   log_raised:
     prior_mean: 0.0
     prior_sd: 0.02
     posterior_mean: 0.0002
-    posterior_sd: 0.002
-    ci_95_low: -0.0038
-    ci_95_high: 0.0042
-    predictor_sd: 1.2437
+    posterior_sd: 0.0019
+    ci_95_low: -0.0037
+    ci_95_high: 0.0039
+    predictor_sd: 1.2422
     standardized_mean: 0.0003
-    standardized_sd: 0.0025
-    standardized_ci_95_low: -0.0047
-    standardized_ci_95_high: 0.0053
+    standardized_sd: 0.0024
+    standardized_ci_95_low: -0.0045
+    standardized_ci_95_high: 0.0048
 reference_values:
-  bachelors_pct: 0.18531502641926934
-  hispanic_pct: 0.07787495517878548
-  voting_age_pct: 0.8046325970011208
-  income_10k: 10.689434
-  median_age_10: 4.348
-  homeownership_pct: 0.731074471345075
-  white_pct: 0.7938045209426073
+  bachelors_pct: 0.18203254040516229
+  hispanic_pct: 0.07933296103331788
+  voting_age_pct: 0.8028833986871505
+  income_10k: 10.614117808219179
+  median_age_10: 4.341712328767122
+  homeownership_pct: 0.7310373473503666
+  white_pct: 0.7986078445410637
   fundraising_share: 0.5
-  log_raised: 10.002422672335122
-  open_seat: 0.25985663082437277
-n_incumbent: 413
-n_non_incumbent: 1081
-n_open_seat: 1116
-n_demographics: 200
-n_finance: 1112
+  log_raised: 10.030056375505826
+  open_seat: 0.2599337748344371
+n_incumbent: 447
+n_non_incumbent: 1139
+n_open_seat: 1208
+n_demographics: 292
+n_finance: 1208

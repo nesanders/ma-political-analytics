@@ -14,15 +14,15 @@ races:
   actual_primary_share: 0.1578
   fair_share: 0.5
   n_candidates: 2
-  primary_baseline_component: 0.8484
-  primary_baseline_component_sd: 0.0082
+  primary_baseline_component: 0.8512
+  primary_baseline_component_sd: 0.008
   primary_incumbency_component: 0.0
   primary_incumbency_component_sd: 0.0
-  primary_fundraising_component: -0.6731
-  primary_fundraising_component_sd: 0.0394
-  primary_expected_share: 0.1753
-  primary_war: -0.0175
-  primary_war_sd: 0.1641
+  primary_fundraising_component: -0.6751
+  primary_fundraising_component_sd: 0.0398
+  primary_expected_share: 0.1762
+  primary_war: -0.0184
+  primary_war_sd: 0.1636
   primary_war_factors:
   - Equal share among candidates
   - Campaign fundraising
@@ -43,15 +43,15 @@ races:
   actual_primary_share: 0.1404
   fair_share: 0.5
   n_candidates: 2
-  primary_baseline_component: 0.8264
-  primary_baseline_component_sd: 0.0079
+  primary_baseline_component: 0.8292
+  primary_baseline_component_sd: 0.0078
   primary_incumbency_component: 0.0
   primary_incumbency_component_sd: 0.0
-  primary_fundraising_component: -0.6556
-  primary_fundraising_component_sd: 0.0384
-  primary_expected_share: 0.1708
-  primary_war: -0.0304
-  primary_war_sd: 0.1641
+  primary_fundraising_component: -0.6576
+  primary_fundraising_component_sd: 0.0388
+  primary_expected_share: 0.1716
+  primary_war: -0.0312
+  primary_war_sd: 0.1636
   primary_war_factors:
   - Equal share among candidates
   - Campaign fundraising

@@ -2,7 +2,7 @@ name: PD43+ backfill fetch
 
 # Fetches election results from PD43+ (electionstats.state.ma.us) for
 # House, Senate, and the statewide Governor/President baseline races,
-# 2002-2024 — see pipeline/README.md and pipeline/ma_politics/fetch/pd43.py.
+# 2002-2026 — see pipeline/README.md and pipeline/ma_politics/fetch/pd43.py.
 # This used to run as a long-lived background process in an interactive
 # Claude Code session, which kept dying whenever that sandbox's container
 # was recycled during idle periods. A GitHub-hosted runner doesn't have
@@ -76,14 +76,14 @@ jobs:
           find data/raw -type f
 
       - name: Fetch House
-        run: python -m ma_politics.fetch.pd43 --chamber house --year-from 2002 --year-to 2024 -v
+        run: python -m ma_politics.fetch.pd43 --chamber house --year-from 2002 --year-to 2026 -v
 
       - name: Save progress (House)
         if: always()
         uses: ./.github/actions/save-pd43-progress
 
       - name: Fetch Senate
-        run: python -m ma_politics.fetch.pd43 --chamber senate --year-from 2002 --year-to 2024 -v
+        run: python -m ma_politics.fetch.pd43 --chamber senate --year-from 2002 --year-to 2026 -v
 
       - name: Save progress (Senate)
         if: always()
@@ -94,7 +94,7 @@ jobs:
           python -c "
           from pathlib import Path
           from ma_politics.fetch.pd43 import fetch_years
-          fetch_years('governor', 2002, 2024, Path('data/raw/pd43_statewide'))
+          fetch_years('governor', 2002, 2026, Path('data/raw/pd43_statewide'))
           "
 
       - name: Save progress (Governor)
@@ -106,7 +106,7 @@ jobs:
           python -c "
           from pathlib import Path
           from ma_politics.fetch.pd43 import fetch_years
-          fetch_years('president', 2002, 2024, Path('data/raw/pd43_statewide'))
+          fetch_years('president', 2002, 2026, Path('data/raw/pd43_statewide'))
           "
 
       - name: Save progress (President)

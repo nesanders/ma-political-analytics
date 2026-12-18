@@ -1,464 +1,504 @@
 - actual: 0.6324
-  expected: 0.6907
+  expected: 0.69
   party: Democratic
   year: 2010
 - actual: 0.3676
-  expected: 0.3165
+  expected: 0.3177
   party: Republican
   year: 2010
 - actual: 0.7293
-  expected: 0.7789
+  expected: 0.7401
   party: Democratic
   year: 2008
 - actual: 0.2707
-  expected: 0.2371
+  expected: 0.276
   party: Republican
   year: 2008
 - actual: 0.676
-  expected: 0.6498
+  expected: 0.6528
   party: Democratic
   year: 2002
 - actual: 0.324
-  expected: 0.3389
+  expected: 0.3298
   party: Republican
   year: 2002
 - actual: 0.5737
-  expected: 0.6469
+  expected: 0.6513
   party: Democratic
   year: 2010
 - actual: 0.4263
-  expected: 0.3519
+  expected: 0.3487
   party: Republican
   year: 2010
 - actual: 0.5904
-  expected: 0.6366
+  expected: 0.6423
   party: Democratic
   year: 2010
 - actual: 0.4096
-  expected: 0.3602
+  expected: 0.356
   party: Republican
   year: 2010
 - actual: 0.7054
-  expected: 0.6613
+  expected: 0.6564
   party: Democratic
   year: 2004
 - actual: 0.2946
-  expected: 0.344
+  expected: 0.3499
   party: Republican
   year: 2004
 - actual: 0.5542
-  expected: 0.6891
+  expected: 0.6885
   party: Democratic
   year: 2010
 - actual: 0.4458
-  expected: 0.3178
+  expected: 0.3189
   party: Republican
   year: 2010
 - actual: 0.7288
-  expected: 0.7773
+  expected: 0.7386
   party: Democratic
   year: 2008
 - actual: 0.2712
-  expected: 0.2385
+  expected: 0.2772
   party: Republican
   year: 2008
 - actual: 0.5649
-  expected: 0.6277
+  expected: 0.6344
   party: Democratic
   year: 2010
 - actual: 0.4351
-  expected: 0.3674
+  expected: 0.3622
   party: Republican
   year: 2010
 - actual: 0.6706
-  expected: 0.6524
+  expected: 0.6485
   party: Democratic
   year: 2004
 - actual: 0.3294
-  expected: 0.3512
+  expected: 0.3562
   party: Republican
   year: 2004
 - actual: 0.6387
-  expected: 0.5868
+  expected: 0.5972
   party: Democratic
   year: 2002
 - actual: 0.3613
-  expected: 0.3899
+  expected: 0.3744
   party: Republican
   year: 2002
 - actual: 0.5694
-  expected: 0.6233
+  expected: 0.6305
   party: Democratic
   year: 2010
 - actual: 0.4306
-  expected: 0.371
+  expected: 0.3654
   party: Republican
   year: 2010
 - actual: 0.7046
-  expected: 0.7114
+  expected: 0.6806
   party: Democratic
   year: 2008
 - actual: 0.2954
-  expected: 0.2917
+  expected: 0.3237
   party: Republican
   year: 2008
 - actual: 0.6972
-  expected: 0.6745
+  expected: 0.6597
   party: Democratic
   year: 2006
 - actual: 0.3028
-  expected: 0.3268
+  expected: 0.3429
   party: Republican
   year: 2006
 - actual: 0.6997
-  expected: 0.6479
+  expected: 0.6446
   party: Democratic
   year: 2004
 - actual: 0.3003
-  expected: 0.3548
+  expected: 0.3593
   party: Republican
   year: 2004
 - actual: 0.6834
-  expected: 0.5823
+  expected: 0.5933
   party: Democratic
   year: 2002
 - actual: 0.3166
-  expected: 0.3935
+  expected: 0.3775
   party: Republican
   year: 2002
 - actual: 0.6648
-  expected: 0.6809
+  expected: 0.6813
   party: Democratic
   year: 2010
 - actual: 0.3352
-  expected: 0.3244
+  expected: 0.3246
   party: Republican
   year: 2010
 - actual: 0.7575
-  expected: 0.7691
+  expected: 0.7315
   party: Democratic
   year: 2008
 - actual: 0.2425
-  expected: 0.245
+  expected: 0.2829
   party: Republican
   year: 2008
 - actual: 0.7704
-  expected: 0.7056
+  expected: 0.6954
   party: Democratic
   year: 2004
 - actual: 0.2296
-  expected: 0.3082
+  expected: 0.3186
   party: Republican
   year: 2004
 - actual: 0.7237
-  expected: 0.6597
+  expected: 0.6626
   party: Democratic
   year: 2010
 - actual: 0.2763
-  expected: 0.3416
+  expected: 0.3397
   party: Republican
   year: 2010
 - actual: 0.7824
-  expected: 0.7109
+  expected: 0.6917
   party: Democratic
   year: 2006
 - actual: 0.2176
-  expected: 0.2973
+  expected: 0.3172
   party: Republican
   year: 2006
 - actual: 0.5251
-  expected: 0.6126
+  expected: 0.6153
   party: Democratic
   year: 2010
 - actual: 0.4749
-  expected: 0.3948
+  expected: 0.3903
   party: Republican
   year: 2010
 - actual: 0.6866
-  expected: 0.6653
+  expected: 0.6516
   party: Democratic
   year: 2006
 - actual: 0.3134
-  expected: 0.3342
+  expected: 0.3494
   party: Republican
   year: 2006
 - actual: 0.659
-  expected: 0.6387
+  expected: 0.6365
   party: Democratic
   year: 2004
 - actual: 0.341
-  expected: 0.3622
+  expected: 0.3658
   party: Republican
   year: 2004
 - actual: 0.6924
-  expected: 0.5732
+  expected: 0.5852
   party: Democratic
   year: 2002
 - actual: 0.3076
-  expected: 0.4009
+  expected: 0.384
   party: Republican
   year: 2002
 - actual: 0.6539
-  expected: 0.6581
+  expected: 0.6511
   party: Democratic
   year: 2020
 - actual: 0.3461
-  expected: 0.3491
+  expected: 0.357
   party: Republican
   year: 2020
 - actual: 0.672
-  expected: 0.6547
+  expected: 0.6488
   party: Democratic
   year: 2018
 - actual: 0.328
-  expected: 0.3214
+  expected: 0.3298
   party: Republican
   year: 2018
 - actual: 0.6495
-  expected: 0.6505
+  expected: 0.6393
   party: Democratic
   year: 2018
 - actual: 0.3505
-  expected: 0.3398
+  expected: 0.3501
   party: Republican
   year: 2018
 - actual: 0.6877
-  expected: 0.6512
+  expected: 0.6463
   party: Democratic
   year: 2016
 - actual: 0.3123
-  expected: 0.3532
+  expected: 0.3592
   party: Republican
   year: 2016
 - actual: 0.6302
-  expected: 0.6117
+  expected: 0.6237
   party: Democratic
   year: 2014
 - actual: 0.3698
-  expected: 0.3783
+  expected: 0.3681
   party: Republican
   year: 2014
 - actual: 0.6598
-  expected: 0.6314
+  expected: 0.6211
   party: Democratic
   year: 2012
 - actual: 0.3402
-  expected: 0.3575
+  expected: 0.3621
   party: Republican
   year: 2012
 - actual: 0.6101
-  expected: 0.659
+  expected: 0.6461
   party: Democratic
   year: 2020
 - actual: 0.3899
-  expected: 0.3634
+  expected: 0.3737
   party: Republican
   year: 2020
 - actual: 0.7016
-  expected: 0.6563
+  expected: 0.6508
   party: Democratic
   year: 2016
 - actual: 0.2984
-  expected: 0.3491
+  expected: 0.3556
   party: Republican
   year: 2016
 - actual: 0.6301
-  expected: 0.6365
+  expected: 0.6256
   party: Democratic
   year: 2012
 - actual: 0.3699
-  expected: 0.3533
+  expected: 0.3585
   party: Republican
   year: 2012
 - actual: 0.7439
-  expected: 0.7261
+  expected: 0.711
   party: Democratic
   year: 2020
 - actual: 0.2561
-  expected: 0.294
+  expected: 0.309
   party: Republican
   year: 2020
 - actual: 0.7594
-  expected: 0.7227
+  expected: 0.7087
   party: Democratic
   year: 2018
 - actual: 0.2406
-  expected: 0.2663
+  expected: 0.2817
   party: Republican
   year: 2018
 - actual: 0.7564
-  expected: 0.7021
+  expected: 0.6834
   party: Democratic
   year: 2012
 - actual: 0.2436
-  expected: 0.3002
+  expected: 0.3122
   party: Republican
   year: 2012
 - actual: 0.6552
-  expected: 0.6399
+  expected: 0.635
   party: Democratic
   year: 2020
 - actual: 0.3448
-  expected: 0.3638
+  expected: 0.3699
   party: Republican
   year: 2020
 - actual: 0.675
-  expected: 0.6365
+  expected: 0.6327
   party: Democratic
   year: 2018
 - actual: 0.325
-  expected: 0.3361
+  expected: 0.3426
   party: Republican
   year: 2018
 - actual: 0.572
-  expected: 0.5947
+  expected: 0.603
   party: Democratic
   year: 2014
 - actual: 0.428
-  expected: 0.4071
+  expected: 0.3975
   party: Republican
   year: 2014
 - actual: 0.5061
-  expected: 0.6159
+  expected: 0.6074
   party: Democratic
   year: 2012
 - actual: 0.4939
-  expected: 0.37
+  expected: 0.3731
   party: Republican
   year: 2012
 - actual: 0.7251
-  expected: 0.6705
+  expected: 0.6633
   party: Democratic
   year: 2016
 - actual: 0.2749
-  expected: 0.3375
+  expected: 0.3455
   party: Republican
   year: 2016
 - actual: 0.7625
-  expected: 0.6508
+  expected: 0.6382
   party: Democratic
   year: 2012
 - actual: 0.2375
-  expected: 0.3418
+  expected: 0.3484
   party: Republican
   year: 2012
 - actual: 0.6279
-  expected: 0.633
+  expected: 0.6289
   party: Democratic
   year: 2020
 - actual: 0.3721
-  expected: 0.3694
+  expected: 0.3748
   party: Republican
   year: 2020
 - actual: 0.594
-  expected: 0.6281
+  expected: 0.6196
   party: Democratic
   year: 2018
 - actual: 0.406
-  expected: 0.358
+  expected: 0.3659
   party: Republican
   year: 2018
 - actual: 0.6237
-  expected: 0.6288
+  expected: 0.6265
   party: Democratic
   year: 2016
 - actual: 0.3763
-  expected: 0.3713
+  expected: 0.375
   party: Republican
   year: 2016
 - actual: 0.5498
-  expected: 0.5879
+  expected: 0.5969
   party: Democratic
   year: 2014
 - actual: 0.4502
-  expected: 0.4127
+  expected: 0.4023
   party: Republican
   year: 2014
 - actual: 0.6461
-  expected: 0.609
+  expected: 0.6014
   party: Democratic
   year: 2012
 - actual: 0.3539
-  expected: 0.3756
+  expected: 0.3779
   party: Republican
   year: 2012
 - actual: 0.6157
-  expected: 0.6423
+  expected: 0.6421
   party: Democratic
   year: 2022
 - actual: 0.3843
-  expected: 0.3574
+  expected: 0.3514
   party: Republican
   year: 2022
 - actual: 0.6627
-  expected: 0.678
+  expected: 0.6736
   party: Democratic
   year: 2022
 - actual: 0.3373
-  expected: 0.3285
+  expected: 0.3262
   party: Republican
   year: 2022
+- actual: 0.6909
+  expected: 0.7342
+  party: Democratic
+  year: 2026
+- actual: 0.3091
+  expected: 0.2831
+  party: Republican
+  year: 2026
 - actual: 0.6356
-  expected: 0.6624
+  expected: 0.6633
   party: Democratic
   year: 2022
 - actual: 0.3644
-  expected: 0.3411
+  expected: 0.3344
   party: Republican
   year: 2022
+- actual: 0.6678
+  expected: 0.7336
+  party: Democratic
+  year: 2026
+- actual: 0.3322
+  expected: 0.2835
+  party: Republican
+  year: 2026
 - actual: 0.7405
-  expected: 0.754
+  expected: 0.7412
   party: Democratic
   year: 2022
 - actual: 0.2595
-  expected: 0.267
+  expected: 0.272
   party: Republican
   year: 2022
+- actual: 0.6348
+  expected: 0.7274
+  party: Democratic
+  year: 2026
+- actual: 0.3652
+  expected: 0.3012
+  party: Republican
+  year: 2026
 - actual: 0.6414
-  expected: 0.668
+  expected: 0.6636
   party: Democratic
   year: 2022
 - actual: 0.3586
-  expected: 0.3366
+  expected: 0.3342
   party: Republican
   year: 2022
 - actual: 0.8484
-  expected: 0.8094
+  expected: 0.7914
   party: Democratic
   year: 2022
 - actual: 0.1516
-  expected: 0.2222
+  expected: 0.2318
   party: Republican
   year: 2022
+- actual: 0.7261
+  expected: 0.7743
+  party: Democratic
+  year: 2026
+- actual: 0.2739
+  expected: 0.2509
+  party: Republican
+  year: 2026
 - actual: 0.7058
-  expected: 0.729
+  expected: 0.7269
   party: Democratic
   year: 2024
 - actual: 0.2942
-  expected: 0.2952
+  expected: 0.2969
   party: Republican
   year: 2024
 - actual: 0.6982
-  expected: 0.712
+  expected: 0.7034
   party: Democratic
   year: 2022
 - actual: 0.3018
-  expected: 0.301
+  expected: 0.3023
   party: Republican
   year: 2022
+- actual: 0.6097
+  expected: 0.6996
+  party: Democratic
+  year: 2026
+- actual: 0.3903
+  expected: 0.3108
+  party: Republican
+  year: 2026
 - actual: 0.5652
-  expected: 0.6481
+  expected: 0.6522
   party: Democratic
   year: 2024
 - actual: 0.4348
-  expected: 0.3606
+  expected: 0.3568
   party: Republican
   year: 2024
 - actual: 0.592
-  expected: 0.6311
+  expected: 0.6287
   party: Democratic
   year: 2022
 - actual: 0.408
-  expected: 0.3664
+  expected: 0.3622
   party: Republican
   year: 2022

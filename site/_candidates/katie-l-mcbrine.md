@@ -13,41 +13,42 @@ races:
   winner: false
   actual_two_party_share: 0.4648
   war: 0.2234
-  intercept_component: 0.4996
-  intercept_component_sd: 0.0495
-  lean_component: -0.0277
+  intercept_component: 0.4977
+  intercept_component_sd: 0.0484
+  lean_component: -0.0273
   lean_component_sd: 0.0018
-  lean_standardized: 0.0768
-  lean_standardized_sd: 0.0051
-  tide_component: -0.0002
-  tide_component_sd: 0.0082
-  tide_standardized: 0.0001
-  tide_standardized_sd: 0.0057
-  approval_component: 0.0197
-  approval_component_sd: 0.0021
-  approval_standardized: 0.0184
+  lean_standardized: 0.0755
+  lean_standardized_sd: 0.005
+  tide_component: 0.0041
+  tide_component_sd: 0.008
+  tide_standardized: -0.0028
+  tide_standardized_sd: 0.0056
+  approval_component: 0.0121
+  approval_component_sd: 0.0019
+  approval_standardized: 0.0126
   approval_standardized_sd: 0.0019
   incumbency_adjustment: 0.0
   incumbency_adjustment_sd: 0.0
-  incumbency_standardized: 0.0342
-  incumbency_standardized_sd: 0.0058
+  incumbency_standardized: 0.0358
+  incumbency_standardized_sd: 0.0055
   demographics_component: null
   demographics_component_sd: null
   demographics_standardized: null
   demographics_standardized_sd: null
-  fundraising_component: null
-  fundraising_component_sd: null
-  fundraising_standardized: null
-  fundraising_standardized_sd: null
+  fundraising_component: -0.0169
+  fundraising_component_sd: 0.0024
+  fundraising_standardized: 0.0413
+  fundraising_standardized_sd: 0.0035
   demographics_tier: null
-  expected_share_resolved: 0.4914
-  war_resolved: -0.0266
-  war_resolved_sd: 0.0725
+  expected_share_resolved: 0.4696
+  war_resolved: -0.0048
+  war_resolved_sd: 0.0726
   war_factors:
   - District lean
   - Statewide tide
   - National presidential approval
   - Incumbency
+  - Campaign fundraising (relative share and absolute total)
   is_uncontested: false
   is_incumbent: false
   incumbent_terms: 0
@@ -65,12 +66,12 @@ races:
   actual_primary_share: 1.0
   fair_share: 1.0
   n_candidates: 1
-  primary_baseline_component: 0.9433
+  primary_baseline_component: 0.9456
   primary_baseline_component_sd: 0.0044
   primary_incumbency_component: 0.0
   primary_incumbency_component_sd: 0.0
-  primary_fundraising_component: 0.0567
-  primary_fundraising_component_sd: 0.0033
+  primary_fundraising_component: 0.0544
+  primary_fundraising_component_sd: 0.0032
   primary_expected_share: 1.0
   primary_war: null
   primary_war_sd: null

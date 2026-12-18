@@ -5,14 +5,110 @@ district_id: '132'
 district_name: 10th Suffolk District
 geo_slug: house-10th-suffolk-district-2022-present
 years:
+- 2026
 - 2024
 - 2022
-lean_dem_share: 0.8037
-lean_dem_share_structural: 0.8167
+lean_dem_share: 0.8246
+lean_dem_share_structural: 0.8194
 competitiveness: Safe
 competitiveness_label: Safe D
 party_favored: Democratic
 results_by_year:
+- year: 2026
+  lean_dem_share: 0.8246
+  competitiveness: Safe
+  competitiveness_label: Safe D
+  party_favored: Democratic
+  is_uncontested: true
+  turnout_ratio: 1.0028
+  candidates:
+  - name: William MacGregor
+    slug: william-macgregor
+    party: Democratic
+    votes: 16735
+    winner: true
+    actual_two_party_share: 1.0
+    war: 0.1754
+    is_incumbent: true
+    incumbent_terms: 1
+    intercept_component: 0.4977
+    intercept_component_sd: 0.0484
+    lean_component: 0.25
+    lean_component_sd: 0.0166
+    lean_standardized: 0.0755
+    lean_standardized_sd: 0.005
+    tide_component: -0.0035
+    tide_component_sd: 0.0069
+    tide_standardized: -0.0028
+    tide_standardized_sd: 0.0056
+    approval_component: 0.0255
+    approval_component_sd: 0.0039
+    approval_standardized: 0.0126
+    approval_standardized_sd: 0.0019
+    incumbency_adjustment: 0.0795
+    incumbency_adjustment_sd: 0.0123
+    incumbency_standardized: 0.0358
+    incumbency_standardized_sd: 0.0055
+    demographics_component: 0.0005
+    demographics_component_sd: 0.0172
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
+    fundraising_component: null
+    fundraising_component_sd: null
+    fundraising_standardized: null
+    fundraising_standardized_sd: null
+    demographics_tier: full
+    expected_share_resolved: 0.8496
+    war_resolved: null
+    war_resolved_sd: null
+    war_factors:
+    - District lean
+    - Statewide tide
+    - National presidential approval
+    - Incumbency
+    - District demographics (bachelor's degree %, Hispanic/Latino %, voting-age %,
+      income, median age, homeownership %, white %)
+  - name: Devin Allen Kreinbring
+    slug: devin-allen-kreinbring
+    party: Other
+    votes: 1677
+    winner: false
+    actual_two_party_share: 0.1002
+    war: null
+    is_incumbent: false
+    incumbent_terms: 0
+    intercept_component: null
+    intercept_component_sd: null
+    lean_component: null
+    lean_component_sd: null
+    lean_standardized: null
+    lean_standardized_sd: null
+    tide_component: null
+    tide_component_sd: null
+    tide_standardized: null
+    tide_standardized_sd: null
+    approval_component: null
+    approval_component_sd: null
+    approval_standardized: null
+    approval_standardized_sd: null
+    incumbency_adjustment: null
+    incumbency_adjustment_sd: null
+    incumbency_standardized: null
+    incumbency_standardized_sd: null
+    demographics_component: null
+    demographics_component_sd: null
+    demographics_standardized: null
+    demographics_standardized_sd: null
+    fundraising_component: null
+    fundraising_component_sd: null
+    fundraising_standardized: null
+    fundraising_standardized_sd: null
+    demographics_tier: null
+    expected_share_resolved: null
+    war_resolved: null
+    war_resolved_sd: null
+    war_factors: null
+  is_open_seat: false
 - year: 2024
   lean_dem_share: 0.8037
   competitiveness: Safe
@@ -30,34 +126,34 @@ results_by_year:
     war: 0.1963
     is_incumbent: false
     incumbent_terms: 0
-    intercept_component: 0.5445
-    intercept_component_sd: 0.0496
-    lean_component: 0.2514
+    intercept_component: 0.544
+    intercept_component_sd: 0.0485
+    lean_component: 0.25
     lean_component_sd: 0.0166
-    lean_standardized: 0.0768
-    lean_standardized_sd: 0.0051
-    tide_component: 0.0001
-    tide_component_sd: 0.0064
-    tide_standardized: 0.0001
-    tide_standardized_sd: 0.0057
-    approval_component: -0.0177
-    approval_component_sd: 0.0019
-    approval_standardized: 0.0184
+    lean_standardized: 0.0755
+    lean_standardized_sd: 0.005
+    tide_component: -0.0031
+    tide_component_sd: 0.0062
+    tide_standardized: -0.0028
+    tide_standardized_sd: 0.0056
+    approval_component: -0.0109
+    approval_component_sd: 0.0017
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
     incumbency_adjustment: 0.0
     incumbency_adjustment_sd: 0.0
-    incumbency_standardized: 0.0342
-    incumbency_standardized_sd: 0.0058
-    demographics_component: -0.0043
-    demographics_component_sd: 0.0191
-    demographics_standardized: -0.0012
-    demographics_standardized_sd: 0.008
+    incumbency_standardized: 0.0358
+    incumbency_standardized_sd: 0.0055
+    demographics_component: 0.0005
+    demographics_component_sd: 0.0172
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: full
-    expected_share_resolved: 0.774
+    expected_share_resolved: 0.7804
     war_resolved: null
     war_resolved_sd: null
     war_factors:
@@ -85,34 +181,34 @@ results_by_year:
     war: 0.1702
     is_incumbent: false
     incumbent_terms: 0
-    intercept_component: 0.5113
-    intercept_component_sd: 0.0495
-    lean_component: 0.2514
+    intercept_component: 0.5097
+    intercept_component_sd: 0.0483
+    lean_component: 0.25
     lean_component_sd: 0.0166
-    lean_standardized: 0.0768
-    lean_standardized_sd: 0.0051
-    tide_component: 0.0002
-    tide_component_sd: 0.0073
-    tide_standardized: 0.0001
-    tide_standardized_sd: 0.0057
-    approval_component: -0.0197
-    approval_component_sd: 0.0021
-    approval_standardized: 0.0184
+    lean_standardized: 0.0755
+    lean_standardized_sd: 0.005
+    tide_component: -0.0036
+    tide_component_sd: 0.0071
+    tide_standardized: -0.0028
+    tide_standardized_sd: 0.0056
+    approval_component: -0.0121
+    approval_component_sd: 0.0019
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
     incumbency_adjustment: 0.0
     incumbency_adjustment_sd: 0.0
-    incumbency_standardized: 0.0342
-    incumbency_standardized_sd: 0.0058
-    demographics_component: -0.0043
-    demographics_component_sd: 0.0191
-    demographics_standardized: -0.0012
-    demographics_standardized_sd: 0.008
+    incumbency_standardized: 0.0358
+    incumbency_standardized_sd: 0.0055
+    demographics_component: 0.0005
+    demographics_component_sd: 0.0172
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: full
-    expected_share_resolved: 0.7388
+    expected_share_resolved: 0.7444
     war_resolved: null
     war_resolved_sd: null
     war_factors:
@@ -139,12 +235,12 @@ primaries:
     is_incumbent: false
     incumbent_terms: 0
     fair_share: 1.0
-    primary_baseline_component: 0.9496
-    primary_baseline_component_sd: 0.0045
+    primary_baseline_component: 0.9519
+    primary_baseline_component_sd: 0.0044
     primary_incumbency_component: 0.0
     primary_incumbency_component_sd: 0.0
-    primary_fundraising_component: 0.0504
-    primary_fundraising_component_sd: 0.003
+    primary_fundraising_component: 0.0481
+    primary_fundraising_component_sd: 0.0028
     primary_expected_share: 1.0
     primary_war: null
     primary_war_sd: null
@@ -166,12 +262,12 @@ primaries:
     is_incumbent: false
     incumbent_terms: 0
     fair_share: 1.0
-    primary_baseline_component: 0.9548
-    primary_baseline_component_sd: 0.0045
+    primary_baseline_component: 0.9571
+    primary_baseline_component_sd: 0.0044
     primary_incumbency_component: 0.0
     primary_incumbency_component_sd: 0.0
-    primary_fundraising_component: 0.0452
-    primary_fundraising_component_sd: 0.0026
+    primary_fundraising_component: 0.0429
+    primary_fundraising_component_sd: 0.0025
     primary_expected_share: 1.0
     primary_war: null
     primary_war_sd: null

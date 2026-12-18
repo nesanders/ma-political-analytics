@@ -318,7 +318,7 @@ def fetch_years(
     default="both",
 )
 @click.option("--year-from", type=int, default=2002)
-@click.option("--year-to", type=int, default=2024)
+@click.option("--year-to", type=int, default=2026)
 @click.option(
     "--out-dir",
     type=click.Path(path_type=Path),

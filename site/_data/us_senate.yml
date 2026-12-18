@@ -1,4 +1,31 @@
 generals:
+- year: 2026
+  is_special: false
+  candidates:
+  - name: Edward J. Markey
+    slug: edward-j-markey
+    party: Democratic
+    votes: 1718276
+    winner: true
+    vote_share: 0.6377
+  - name: John Deaton
+    slug: john-deaton
+    party: Republican
+    votes: 855969
+    winner: false
+    vote_share: 0.3177
+  - name: Shiva Ayyadurai
+    slug: shiva-ayyadurai
+    party: Independent
+    votes: 61085
+    winner: false
+    vote_share: 0.0227
+  - name: Joe Tache
+    slug: joe-tache
+    party: Other
+    votes: 59097
+    winner: false
+    vote_share: 0.0219
 - year: 2024
   is_special: false
   candidates:
@@ -192,6 +219,32 @@ generals:
     winner: false
     vote_share: 0.0124
 primaries:
+- year: 2026
+  party: Democratic
+  is_special: false
+  candidates:
+  - name: Edward J. Markey
+    slug: edward-j-markey
+    party: Democratic
+    votes: 580628
+    winner: true
+    primary_vote_share: 0.6489
+  - name: Seth W. Moulton
+    slug: seth-w-moulton
+    party: Democratic
+    votes: 314198
+    winner: false
+    primary_vote_share: 0.3511
+- year: 2026
+  party: Republican
+  is_special: false
+  candidates:
+  - name: John Deaton
+    slug: john-deaton
+    party: Republican
+    votes: 221950
+    winner: true
+    primary_vote_share: 1.0
 - year: 2024
   party: Democratic
   is_special: false

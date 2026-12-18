@@ -1550,8 +1550,8 @@ def fit_primary_war_model(
     own party is riding that cycle (own_tide) — that's what those two
     interaction terms exist to test, not to assert.
 
-    A primary race with no tide value for its year (this project's 2026
-    data right now — see discover_primary_years) is skipped entirely: the
+    A primary race with no tide value for its year (a cycle whose general
+    isn't posted yet — see discover_primary_years) is skipped entirely: the
     fit needs own_tide for every row, not just the ones with an incumbent,
     since dropping it would silently shrink the sample by exactly however
     many non-incumbent rows happen to fall in an undated year, which is a
@@ -1662,7 +1662,7 @@ def apply_primary_war(
     Skipped (falls back to the unnormalized raw values, same as before
     this rescaling existed) only when some candidate in the race has no
     raw prediction at all — an incumbent running in a year with no tide
-    data yet (2026, currently) — since a race missing one participant's
+    data yet (a cycle whose general isn't posted yet) — since a race missing one participant's
     prediction has nothing valid to rescale against."""
     coefs = fit["coefficients"]
     ref = fit["reference_values"]
@@ -2003,8 +2003,8 @@ def build_district_records(chamber: str, vintage: str, derived_dir: Path) -> lis
 
         # Primary results — a separate list, not folded into results_by_year
         # above, since a primary year doesn't always line up 1:1 with a
-        # general year (this project's own 2026 data has primaries with no
-        # same-year general yet — see discover_primary_years) and a single
+        # general year (a cycle's primaries can be on file before its general
+        # is — see discover_primary_years) and a single
         # (year, party) can itself hold two races, a regular primary and a
         # special one (grouped by election_id below, not just year+party,
         # for exactly that reason — see derived_metrics.compute_primary_

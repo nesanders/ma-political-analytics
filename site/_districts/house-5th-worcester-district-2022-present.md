@@ -5,14 +5,70 @@ district_id: '146'
 district_name: 5th Worcester District
 geo_slug: house-5th-worcester-district-2022-present
 years:
+- 2026
 - 2024
 - 2022
-lean_dem_share: 0.4492
-lean_dem_share_structural: 0.4557
+lean_dem_share: 0.4401
+lean_dem_share_structural: 0.4505
 competitiveness: Likely
 competitiveness_label: Likely R
 party_favored: Republican
 results_by_year:
+- year: 2026
+  lean_dem_share: 0.4401
+  competitiveness: Likely
+  competitiveness_label: Likely R
+  party_favored: Republican
+  is_uncontested: true
+  turnout_ratio: 0.7413
+  candidates:
+  - name: Donald Roger Berthiaume, Jr
+    slug: donald-roger-berthiaume-jr
+    party: Republican
+    votes: 15105
+    winner: true
+    actual_two_party_share: 1.0
+    war: 0.4401
+    is_incumbent: false
+    incumbent_terms: 0
+    intercept_component: 0.4686
+    intercept_component_sd: 0.0298
+    lean_component: 0.0349
+    lean_component_sd: 0.0015
+    lean_standardized: 0.0681
+    lean_standardized_sd: 0.003
+    tide_component: 0.0048
+    tide_component_sd: 0.0041
+    tide_standardized: -0.0039
+    tide_standardized_sd: 0.0033
+    approval_component: -0.0255
+    approval_component_sd: 0.0039
+    approval_standardized: 0.0126
+    approval_standardized_sd: 0.0019
+    incumbency_adjustment: 0.0
+    incumbency_adjustment_sd: 0.0
+    incumbency_standardized: 0.0602
+    incumbency_standardized_sd: 0.0036
+    demographics_component: -0.0028
+    demographics_component_sd: 0.0121
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
+    fundraising_component: null
+    fundraising_component_sd: null
+    fundraising_standardized: null
+    fundraising_standardized_sd: null
+    demographics_tier: full
+    expected_share_resolved: 0.48
+    war_resolved: null
+    war_resolved_sd: null
+    war_factors:
+    - District lean
+    - Statewide tide
+    - National presidential approval
+    - Incumbency
+    - District demographics (bachelor's degree %, Hispanic/Latino %, voting-age %,
+      income, median age, homeownership %, white %)
+  is_open_seat: true
 - year: 2024
   lean_dem_share: 0.4492
   competitiveness: Likely
@@ -30,34 +86,34 @@ results_by_year:
     war: 0.4492
     is_incumbent: true
     incumbent_terms: 1
-    intercept_component: 0.423
-    intercept_component_sd: 0.0305
-    lean_component: 0.0314
-    lean_component_sd: 0.0014
-    lean_standardized: 0.0686
-    lean_standardized_sd: 0.0029
-    tide_component: 0.0026
-    tide_component_sd: 0.0037
-    tide_standardized: -0.0023
+    intercept_component: 0.4223
+    intercept_component_sd: 0.0295
+    lean_component: 0.0349
+    lean_component_sd: 0.0015
+    lean_standardized: 0.0681
+    lean_standardized_sd: 0.003
+    tide_component: 0.0043
+    tide_component_sd: 0.0036
+    tide_standardized: -0.0039
     tide_standardized_sd: 0.0033
-    approval_component: 0.0177
-    approval_component_sd: 0.0019
-    approval_standardized: 0.0184
+    approval_component: 0.0109
+    approval_component_sd: 0.0017
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
-    incumbency_adjustment: 0.1337
-    incumbency_adjustment_sd: 0.0085
-    incumbency_standardized: 0.0598
-    incumbency_standardized_sd: 0.0038
-    demographics_component: 0.0007
-    demographics_component_sd: 0.0147
-    demographics_standardized: -0.0012
-    demographics_standardized_sd: 0.008
+    incumbency_adjustment: 0.1338
+    incumbency_adjustment_sd: 0.0081
+    incumbency_standardized: 0.0602
+    incumbency_standardized_sd: 0.0036
+    demographics_component: -0.0028
+    demographics_component_sd: 0.0121
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: full
-    expected_share_resolved: 0.6092
+    expected_share_resolved: 0.6034
     war_resolved: null
     war_resolved_sd: null
     war_factors:
@@ -85,34 +141,34 @@ results_by_year:
     war: 0.4623
     is_incumbent: false
     incumbent_terms: 0
-    intercept_component: 0.4347
-    intercept_component_sd: 0.0305
-    lean_component: 0.0314
-    lean_component_sd: 0.0014
-    lean_standardized: 0.0686
-    lean_standardized_sd: 0.0029
-    tide_component: 0.003
+    intercept_component: 0.4343
+    intercept_component_sd: 0.0295
+    lean_component: 0.0349
+    lean_component_sd: 0.0015
+    lean_standardized: 0.0681
+    lean_standardized_sd: 0.003
+    tide_component: 0.0049
     tide_component_sd: 0.0042
-    tide_standardized: -0.0023
+    tide_standardized: -0.0039
     tide_standardized_sd: 0.0033
-    approval_component: 0.0197
-    approval_component_sd: 0.0021
-    approval_standardized: 0.0184
+    approval_component: 0.0121
+    approval_component_sd: 0.0019
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
     incumbency_adjustment: 0.0
     incumbency_adjustment_sd: 0.0
-    incumbency_standardized: 0.0598
-    incumbency_standardized_sd: 0.0038
-    demographics_component: 0.0007
-    demographics_component_sd: 0.0147
-    demographics_standardized: -0.0012
-    demographics_standardized_sd: 0.008
+    incumbency_standardized: 0.0602
+    incumbency_standardized_sd: 0.0036
+    demographics_component: -0.0028
+    demographics_component_sd: 0.0121
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: full
-    expected_share_resolved: 0.4895
+    expected_share_resolved: 0.4835
     war_resolved: null
     war_resolved_sd: null
     war_factors:
@@ -124,6 +180,33 @@ results_by_year:
       income, median age, homeownership %, white %)
   is_open_seat: null
 primaries:
+- year: 2026
+  party: Republican
+  is_special: false
+  n_candidates: 1
+  is_contested: false
+  candidates:
+  - name: Donald Roger Berthiaume, Jr
+    slug: donald-roger-berthiaume-jr
+    party: Republican
+    votes: 2948
+    winner: true
+    actual_primary_share: 1.0
+    is_incumbent: false
+    incumbent_terms: 0
+    fair_share: 1.0
+    primary_baseline_component: 1.0033
+    primary_baseline_component_sd: 0.0046
+    primary_incumbency_component: 0.0
+    primary_incumbency_component_sd: 0.0
+    primary_fundraising_component: -0.0033
+    primary_fundraising_component_sd: 0.0002
+    primary_expected_share: 1.0
+    primary_war: null
+    primary_war_sd: null
+    primary_war_factors:
+    - Equal share among candidates
+    - Campaign fundraising
 - year: 2024
   party: Republican
   is_special: false
@@ -139,12 +222,12 @@ primaries:
     is_incumbent: true
     incumbent_terms: 1
     fair_share: 1.0
-    primary_baseline_component: 0.828
-    primary_baseline_component_sd: 0.0039
-    primary_incumbency_component: 0.1675
-    primary_incumbency_component_sd: 0.0825
-    primary_fundraising_component: 0.0045
-    primary_fundraising_component_sd: 0.0003
+    primary_baseline_component: 0.8284
+    primary_baseline_component_sd: 0.0038
+    primary_incumbency_component: 0.1689
+    primary_incumbency_component_sd: 0.0793
+    primary_fundraising_component: 0.0027
+    primary_fundraising_component_sd: 0.0002
     primary_expected_share: 1.0
     primary_war: null
     primary_war_sd: null
@@ -167,12 +250,12 @@ primaries:
     is_incumbent: false
     incumbent_terms: 0
     fair_share: 1.0
-    primary_baseline_component: 1.634
-    primary_baseline_component_sd: 0.0077
+    primary_baseline_component: 1.6327
+    primary_baseline_component_sd: 0.0075
     primary_incumbency_component: 0.0
     primary_incumbency_component_sd: 0.0
-    primary_fundraising_component: -0.634
-    primary_fundraising_component_sd: 0.0371
+    primary_fundraising_component: -0.6327
+    primary_fundraising_component_sd: 0.0373
     primary_expected_share: 1.0
     primary_war: null
     primary_war_sd: null
@@ -194,12 +277,12 @@ primaries:
     is_incumbent: false
     incumbent_terms: 0
     fair_share: 1.0
-    primary_baseline_component: 1.0083
+    primary_baseline_component: 1.0104
     primary_baseline_component_sd: 0.0047
     primary_incumbency_component: 0.0
     primary_incumbency_component_sd: 0.0
-    primary_fundraising_component: -0.0083
-    primary_fundraising_component_sd: 0.0005
+    primary_fundraising_component: -0.0104
+    primary_fundraising_component_sd: 0.0006
     primary_expected_share: 1.0
     primary_war: null
     primary_war_sd: null

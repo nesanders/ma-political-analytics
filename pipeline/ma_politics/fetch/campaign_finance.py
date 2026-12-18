@@ -153,7 +153,7 @@ def summarize_year(reports_df: pd.DataFrame, items_df: pd.DataFrame, year: int) 
 
 @click.command()
 @click.option("--year-from", type=int, default=2002)
-@click.option("--year-to", type=int, default=2024)
+@click.option("--year-to", type=int, default=2026)
 @click.option("--out-dir", type=click.Path(path_type=Path), default=Path("data/raw/ocpf"))
 @click.option("-v", "--verbose", is_flag=True)
 def main(year_from: int, year_to: int, out_dir: Path, verbose: bool):

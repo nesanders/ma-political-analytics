@@ -5,14 +5,70 @@ district_id: '051'
 district_name: 8th Hampden District
 geo_slug: house-8th-hampden-district-2022-present
 years:
+- 2026
 - 2024
 - 2022
-lean_dem_share: 0.529
-lean_dem_share_structural: 0.5422
+lean_dem_share: 0.5458
+lean_dem_share_structural: 0.5434
 competitiveness: Lean
 competitiveness_label: Lean D
 party_favored: Democratic
 results_by_year:
+- year: 2026
+  lean_dem_share: 0.5458
+  competitiveness: Lean
+  competitiveness_label: Lean D
+  party_favored: Democratic
+  is_uncontested: true
+  turnout_ratio: 0.722
+  candidates:
+  - name: Shirley B. Arriaga
+    slug: shirley-b-arriaga
+    party: Democratic
+    votes: 11186
+    winner: true
+    actual_two_party_share: 1.0
+    war: 0.4542
+    is_incumbent: true
+    incumbent_terms: 2
+    intercept_component: 0.4977
+    intercept_component_sd: 0.0484
+    lean_component: 0.034
+    lean_component_sd: 0.0023
+    lean_standardized: 0.0755
+    lean_standardized_sd: 0.005
+    tide_component: -0.0035
+    tide_component_sd: 0.0069
+    tide_standardized: -0.0028
+    tide_standardized_sd: 0.0056
+    approval_component: 0.0255
+    approval_component_sd: 0.0039
+    approval_standardized: 0.0126
+    approval_standardized_sd: 0.0019
+    incumbency_adjustment: 0.0795
+    incumbency_adjustment_sd: 0.0123
+    incumbency_standardized: 0.0358
+    incumbency_standardized_sd: 0.0055
+    demographics_component: 0.0024
+    demographics_component_sd: 0.0228
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
+    fundraising_component: null
+    fundraising_component_sd: null
+    fundraising_standardized: null
+    fundraising_standardized_sd: null
+    demographics_tier: full
+    expected_share_resolved: 0.6355
+    war_resolved: null
+    war_resolved_sd: null
+    war_factors:
+    - District lean
+    - Statewide tide
+    - National presidential approval
+    - Incumbency
+    - District demographics (bachelor's degree %, Hispanic/Latino %, voting-age %,
+      income, median age, homeownership %, white %)
+  is_open_seat: false
 - year: 2024
   lean_dem_share: 0.529
   competitiveness: Lean
@@ -30,34 +86,34 @@ results_by_year:
     war: 0.471
     is_incumbent: true
     incumbent_terms: 1
-    intercept_component: 0.4996
-    intercept_component_sd: 0.0495
-    lean_component: 0.0335
-    lean_component_sd: 0.0022
-    lean_standardized: 0.0768
-    lean_standardized_sd: 0.0051
-    tide_component: 0.0001
-    tide_component_sd: 0.0064
-    tide_standardized: 0.0001
-    tide_standardized_sd: 0.0057
-    approval_component: -0.0177
-    approval_component_sd: 0.0019
-    approval_standardized: 0.0184
+    intercept_component: 0.4977
+    intercept_component_sd: 0.0484
+    lean_component: 0.034
+    lean_component_sd: 0.0023
+    lean_standardized: 0.0755
+    lean_standardized_sd: 0.005
+    tide_component: -0.0031
+    tide_component_sd: 0.0062
+    tide_standardized: -0.0028
+    tide_standardized_sd: 0.0056
+    approval_component: -0.0109
+    approval_component_sd: 0.0017
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
-    incumbency_adjustment: 0.0764
-    incumbency_adjustment_sd: 0.0129
-    incumbency_standardized: 0.0342
-    incumbency_standardized_sd: 0.0058
-    demographics_component: 0.0034
-    demographics_component_sd: 0.0275
-    demographics_standardized: -0.0012
-    demographics_standardized_sd: 0.008
+    incumbency_adjustment: 0.0795
+    incumbency_adjustment_sd: 0.0123
+    incumbency_standardized: 0.0358
+    incumbency_standardized_sd: 0.0055
+    demographics_component: 0.0024
+    demographics_component_sd: 0.0228
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: full
-    expected_share_resolved: 0.5953
+    expected_share_resolved: 0.5995
     war_resolved: null
     war_resolved_sd: null
     war_factors:
@@ -85,34 +141,34 @@ results_by_year:
     war: 0.4446
     is_incumbent: false
     incumbent_terms: 0
-    intercept_component: 0.5113
-    intercept_component_sd: 0.0495
-    lean_component: 0.0335
-    lean_component_sd: 0.0022
-    lean_standardized: 0.0768
-    lean_standardized_sd: 0.0051
-    tide_component: 0.0002
-    tide_component_sd: 0.0073
-    tide_standardized: 0.0001
-    tide_standardized_sd: 0.0057
-    approval_component: -0.0197
-    approval_component_sd: 0.0021
-    approval_standardized: 0.0184
+    intercept_component: 0.5097
+    intercept_component_sd: 0.0483
+    lean_component: 0.034
+    lean_component_sd: 0.0023
+    lean_standardized: 0.0755
+    lean_standardized_sd: 0.005
+    tide_component: -0.0036
+    tide_component_sd: 0.0071
+    tide_standardized: -0.0028
+    tide_standardized_sd: 0.0056
+    approval_component: -0.0121
+    approval_component_sd: 0.0019
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
     incumbency_adjustment: 0.0
     incumbency_adjustment_sd: 0.0
-    incumbency_standardized: 0.0342
-    incumbency_standardized_sd: 0.0058
-    demographics_component: 0.0034
-    demographics_component_sd: 0.0275
-    demographics_standardized: -0.0012
-    demographics_standardized_sd: 0.008
+    incumbency_standardized: 0.0358
+    incumbency_standardized_sd: 0.0055
+    demographics_component: 0.0024
+    demographics_component_sd: 0.0228
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: full
-    expected_share_resolved: 0.5286
+    expected_share_resolved: 0.5303
     war_resolved: null
     war_resolved_sd: null
     war_factors:
@@ -164,6 +220,34 @@ results_by_year:
     war_factors: null
   is_open_seat: null
 primaries:
+- year: 2026
+  party: Democratic
+  is_special: false
+  n_candidates: 1
+  is_contested: false
+  candidates:
+  - name: Shirley B. Arriaga
+    slug: shirley-b-arriaga
+    party: Democratic
+    votes: 4024
+    winner: true
+    actual_primary_share: 1.0
+    is_incumbent: true
+    incumbent_terms: 2
+    fair_share: 1.0
+    primary_baseline_component: 0.8913
+    primary_baseline_component_sd: 0.0041
+    primary_incumbency_component: 0.1427
+    primary_incumbency_component_sd: 0.097
+    primary_fundraising_component: -0.0339
+    primary_fundraising_component_sd: 0.002
+    primary_expected_share: 1.0
+    primary_war: null
+    primary_war_sd: null
+    primary_war_factors:
+    - Equal share among candidates
+    - Incumbency (interacted with statewide tide and district lean)
+    - Campaign fundraising
 - year: 2024
   party: Democratic
   is_special: false
@@ -179,12 +263,12 @@ primaries:
     is_incumbent: true
     incumbent_terms: 1
     fair_share: 1.0
-    primary_baseline_component: 0.8885
-    primary_baseline_component_sd: 0.0042
-    primary_incumbency_component: 0.145
-    primary_incumbency_component_sd: 0.0995
-    primary_fundraising_component: -0.0335
-    primary_fundraising_component_sd: 0.002
+    primary_baseline_component: 0.8906
+    primary_baseline_component_sd: 0.0041
+    primary_incumbency_component: 0.1447
+    primary_incumbency_component_sd: 0.0961
+    primary_fundraising_component: -0.0353
+    primary_fundraising_component_sd: 0.0021
     primary_expected_share: 1.0
     primary_war: null
     primary_war_sd: null
@@ -207,15 +291,15 @@ primaries:
     is_incumbent: false
     incumbent_terms: 0
     fair_share: 0.5
-    primary_baseline_component: 0.4492
-    primary_baseline_component_sd: 0.0043
+    primary_baseline_component: 0.4512
+    primary_baseline_component_sd: 0.0042
     primary_incumbency_component: 0.0
     primary_incumbency_component_sd: 0.0
-    primary_fundraising_component: 0.0559
-    primary_fundraising_component_sd: 0.0033
+    primary_fundraising_component: 0.0539
+    primary_fundraising_component_sd: 0.0032
     primary_expected_share: 0.5051
     primary_war: 0.1323
-    primary_war_sd: 0.1641
+    primary_war_sd: 0.1636
     primary_war_factors:
     - Equal share among candidates
     - Campaign fundraising
@@ -228,15 +312,15 @@ primaries:
     is_incumbent: false
     incumbent_terms: 0
     fair_share: 0.5
-    primary_baseline_component: 0.4492
-    primary_baseline_component_sd: 0.0043
+    primary_baseline_component: 0.4512
+    primary_baseline_component_sd: 0.0042
     primary_incumbency_component: 0.0
     primary_incumbency_component_sd: 0.0
-    primary_fundraising_component: 0.0458
-    primary_fundraising_component_sd: 0.0027
+    primary_fundraising_component: 0.0437
+    primary_fundraising_component_sd: 0.0026
     primary_expected_share: 0.4949
     primary_war: -0.1323
-    primary_war_sd: 0.1641
+    primary_war_sd: 0.1636
     primary_war_factors:
     - Equal share among candidates
     - Campaign fundraising

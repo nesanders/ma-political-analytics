@@ -5,14 +5,70 @@ district_id: '021'
 district_name: 12th Bristol District
 geo_slug: house-12th-bristol-district-2022-present
 years:
+- 2026
 - 2024
 - 2022
-lean_dem_share: 0.4509
-lean_dem_share_structural: 0.4605
+lean_dem_share: 0.4589
+lean_dem_share_structural: 0.46
 competitiveness: Lean
 competitiveness_label: Lean R
 party_favored: Republican
 results_by_year:
+- year: 2026
+  lean_dem_share: 0.4589
+  competitiveness: Lean
+  competitiveness_label: Lean R
+  party_favored: Republican
+  is_uncontested: true
+  turnout_ratio: 0.7862
+  candidates:
+  - name: Norman J. Orrall
+    slug: norman-j-orrall
+    party: Republican
+    votes: 13625
+    winner: true
+    actual_two_party_share: 1.0
+    war: 0.4589
+    is_incumbent: true
+    incumbent_terms: 2
+    intercept_component: 0.4223
+    intercept_component_sd: 0.0295
+    lean_component: 0.0282
+    lean_component_sd: 0.0012
+    lean_standardized: 0.0681
+    lean_standardized_sd: 0.003
+    tide_component: 0.0048
+    tide_component_sd: 0.0041
+    tide_standardized: -0.0039
+    tide_standardized_sd: 0.0033
+    approval_component: -0.0255
+    approval_component_sd: 0.0039
+    approval_standardized: 0.0126
+    approval_standardized_sd: 0.0019
+    incumbency_adjustment: 0.1338
+    incumbency_adjustment_sd: 0.0081
+    incumbency_standardized: 0.0602
+    incumbency_standardized_sd: 0.0036
+    demographics_component: -0.0018
+    demographics_component_sd: 0.0092
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
+    fundraising_component: null
+    fundraising_component_sd: null
+    fundraising_standardized: null
+    fundraising_standardized_sd: null
+    demographics_tier: full
+    expected_share_resolved: 0.5618
+    war_resolved: null
+    war_resolved_sd: null
+    war_factors:
+    - District lean
+    - Statewide tide
+    - National presidential approval
+    - Incumbency
+    - District demographics (bachelor's degree %, Hispanic/Latino %, voting-age %,
+      income, median age, homeownership %, white %)
+  is_open_seat: false
 - year: 2024
   lean_dem_share: 0.4509
   competitiveness: Lean
@@ -30,34 +86,34 @@ results_by_year:
     war: 0.4509
     is_incumbent: true
     incumbent_terms: 1
-    intercept_component: 0.423
-    intercept_component_sd: 0.0305
-    lean_component: 0.028
+    intercept_component: 0.4223
+    intercept_component_sd: 0.0295
+    lean_component: 0.0282
     lean_component_sd: 0.0012
-    lean_standardized: 0.0686
-    lean_standardized_sd: 0.0029
-    tide_component: 0.0026
-    tide_component_sd: 0.0037
-    tide_standardized: -0.0023
+    lean_standardized: 0.0681
+    lean_standardized_sd: 0.003
+    tide_component: 0.0043
+    tide_component_sd: 0.0036
+    tide_standardized: -0.0039
     tide_standardized_sd: 0.0033
-    approval_component: 0.0177
-    approval_component_sd: 0.0019
-    approval_standardized: 0.0184
+    approval_component: 0.0109
+    approval_component_sd: 0.0017
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
-    incumbency_adjustment: 0.1337
-    incumbency_adjustment_sd: 0.0085
-    incumbency_standardized: 0.0598
-    incumbency_standardized_sd: 0.0038
-    demographics_component: 0.0019
-    demographics_component_sd: 0.0113
-    demographics_standardized: -0.0012
-    demographics_standardized_sd: 0.008
+    incumbency_adjustment: 0.1338
+    incumbency_adjustment_sd: 0.0081
+    incumbency_standardized: 0.0602
+    incumbency_standardized_sd: 0.0036
+    demographics_component: -0.0018
+    demographics_component_sd: 0.0092
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: full
-    expected_share_resolved: 0.6069
+    expected_share_resolved: 0.5977
     war_resolved: null
     war_resolved_sd: null
     war_factors:
@@ -85,34 +141,34 @@ results_by_year:
     war: 0.4701
     is_incumbent: false
     incumbent_terms: 0
-    intercept_component: 0.4347
-    intercept_component_sd: 0.0305
-    lean_component: 0.028
+    intercept_component: 0.4343
+    intercept_component_sd: 0.0295
+    lean_component: 0.0282
     lean_component_sd: 0.0012
-    lean_standardized: 0.0686
-    lean_standardized_sd: 0.0029
-    tide_component: 0.003
+    lean_standardized: 0.0681
+    lean_standardized_sd: 0.003
+    tide_component: 0.0049
     tide_component_sd: 0.0042
-    tide_standardized: -0.0023
+    tide_standardized: -0.0039
     tide_standardized_sd: 0.0033
-    approval_component: 0.0197
-    approval_component_sd: 0.0021
-    approval_standardized: 0.0184
+    approval_component: 0.0121
+    approval_component_sd: 0.0019
+    approval_standardized: 0.0126
     approval_standardized_sd: 0.0019
     incumbency_adjustment: 0.0
     incumbency_adjustment_sd: 0.0
-    incumbency_standardized: 0.0598
-    incumbency_standardized_sd: 0.0038
-    demographics_component: 0.0019
-    demographics_component_sd: 0.0113
-    demographics_standardized: -0.0012
-    demographics_standardized_sd: 0.008
+    incumbency_standardized: 0.0602
+    incumbency_standardized_sd: 0.0036
+    demographics_component: -0.0018
+    demographics_component_sd: 0.0092
+    demographics_standardized: -0.0008
+    demographics_standardized_sd: 0.0078
     fundraising_component: null
     fundraising_component_sd: null
     fundraising_standardized: null
     fundraising_standardized_sd: null
     demographics_tier: full
-    expected_share_resolved: 0.4872
+    expected_share_resolved: 0.4778
     war_resolved: null
     war_resolved_sd: null
     war_factors:
@@ -124,6 +180,34 @@ results_by_year:
       income, median age, homeownership %, white %)
   is_open_seat: null
 primaries:
+- year: 2026
+  party: Republican
+  is_special: false
+  n_candidates: 1
+  is_contested: false
+  candidates:
+  - name: Norman J. Orrall
+    slug: norman-j-orrall
+    party: Republican
+    votes: 2205
+    winner: true
+    actual_primary_share: 1.0
+    is_incumbent: true
+    incumbent_terms: 2
+    fair_share: 1.0
+    primary_baseline_component: 0.927
+    primary_baseline_component_sd: 0.0043
+    primary_incumbency_component: 0.19
+    primary_incumbency_component_sd: 0.0879
+    primary_fundraising_component: -0.117
+    primary_fundraising_component_sd: 0.0069
+    primary_expected_share: 1.0
+    primary_war: null
+    primary_war_sd: null
+    primary_war_factors:
+    - Equal share among candidates
+    - Incumbency (interacted with statewide tide and district lean)
+    - Campaign fundraising
 - year: 2024
   party: Republican
   is_special: false
@@ -139,12 +223,12 @@ primaries:
     is_incumbent: true
     incumbent_terms: 1
     fair_share: 1.0
-    primary_baseline_component: 0.912
-    primary_baseline_component_sd: 0.0043
-    primary_incumbency_component: 0.1837
-    primary_incumbency_component_sd: 0.0907
-    primary_fundraising_component: -0.0957
-    primary_fundraising_component_sd: 0.0056
+    primary_baseline_component: 0.9123
+    primary_baseline_component_sd: 0.0042
+    primary_incumbency_component: 0.1847
+    primary_incumbency_component_sd: 0.087
+    primary_fundraising_component: -0.0971
+    primary_fundraising_component_sd: 0.0057
     primary_expected_share: 1.0
     primary_war: null
     primary_war_sd: null
@@ -167,12 +251,12 @@ primaries:
     is_incumbent: false
     incumbent_terms: 0
     fair_share: 1.0
-    primary_baseline_component: 1.634
-    primary_baseline_component_sd: 0.0077
+    primary_baseline_component: 1.6327
+    primary_baseline_component_sd: 0.0075
     primary_incumbency_component: 0.0
     primary_incumbency_component_sd: 0.0
-    primary_fundraising_component: -0.634
-    primary_fundraising_component_sd: 0.0371
+    primary_fundraising_component: -0.6327
+    primary_fundraising_component_sd: 0.0373
     primary_expected_share: 1.0
     primary_war: null
     primary_war_sd: null
@@ -194,12 +278,12 @@ primaries:
     is_incumbent: false
     incumbent_terms: 0
     fair_share: 1.0
-    primary_baseline_component: 1.1606
-    primary_baseline_component_sd: 0.0055
+    primary_baseline_component: 1.1622
+    primary_baseline_component_sd: 0.0053
     primary_incumbency_component: 0.0
     primary_incumbency_component_sd: 0.0
-    primary_fundraising_component: -0.1606
-    primary_fundraising_component_sd: 0.0094
+    primary_fundraising_component: -0.1622
+    primary_fundraising_component_sd: 0.0096
     primary_expected_share: 1.0
     primary_war: null
     primary_war_sd: null

@@ -4,6 +4,88 @@ name: Kelly A. Dooner
 party: Republican
 races:
 - chamber: senate
+  year: 2026
+  vintage: 2022-present
+  district_name: Third Bristol and Plymouth District
+  district_url: /district/senate-third-bristol-and-plymouth-district-2022-present/
+  party: Republican
+  votes: 51497
+  winner: true
+  actual_two_party_share: 1.0
+  war: 0.4934
+  intercept_component: 0.4223
+  intercept_component_sd: 0.0295
+  lean_component: 0.0061
+  lean_component_sd: 0.0003
+  lean_standardized: 0.0681
+  lean_standardized_sd: 0.003
+  tide_component: 0.0048
+  tide_component_sd: 0.0041
+  tide_standardized: -0.0039
+  tide_standardized_sd: 0.0033
+  approval_component: -0.0255
+  approval_component_sd: 0.0039
+  approval_standardized: 0.0126
+  approval_standardized_sd: 0.0019
+  incumbency_adjustment: 0.1338
+  incumbency_adjustment_sd: 0.0081
+  incumbency_standardized: 0.0602
+  incumbency_standardized_sd: 0.0036
+  demographics_component: -0.0021
+  demographics_component_sd: 0.0064
+  demographics_standardized: 0.0009
+  demographics_standardized_sd: 0.0027
+  fundraising_component: null
+  fundraising_component_sd: null
+  fundraising_standardized: null
+  fundraising_standardized_sd: null
+  demographics_tier: core
+  expected_share_resolved: 0.5393
+  war_resolved: null
+  war_resolved_sd: null
+  war_factors:
+  - District lean
+  - Statewide tide
+  - National presidential approval
+  - Incumbency
+  - District demographics (bachelor's degree %)
+  is_uncontested: true
+  is_incumbent: true
+  incumbent_terms: 1
+  is_redistricting_year: false
+  stage: general
+  is_special: false
+- chamber: senate
+  year: 2026
+  vintage: 2022-present
+  district_name: Third Bristol and Plymouth District
+  district_url: /district/senate-third-bristol-and-plymouth-district-2022-present/
+  party: Republican
+  votes: 8437
+  winner: true
+  actual_primary_share: 1.0
+  fair_share: 1.0
+  n_candidates: 1
+  primary_baseline_component: 0.8278
+  primary_baseline_component_sd: 0.0038
+  primary_incumbency_component: 0.1659
+  primary_incumbency_component_sd: 0.0773
+  primary_fundraising_component: 0.0063
+  primary_fundraising_component_sd: 0.0004
+  primary_expected_share: 1.0
+  primary_war: null
+  primary_war_sd: null
+  primary_war_factors:
+  - Equal share among candidates
+  - Incumbency (interacted with statewide tide and district lean)
+  - Campaign fundraising
+  is_uncontested: true
+  is_incumbent: true
+  incumbent_terms: 1
+  is_redistricting_year: false
+  stage: primary
+  is_special: false
+- chamber: senate
   year: 2024
   vintage: 2022-present
   district_name: Third Bristol and Plymouth District
@@ -13,36 +95,36 @@ races:
   winner: true
   actual_two_party_share: 0.5091
   war: -0.0149
-  intercept_component: 0.4679
-  intercept_component_sd: 0.0308
-  lean_component: 0.0069
+  intercept_component: 0.4686
+  intercept_component_sd: 0.0298
+  lean_component: 0.0061
   lean_component_sd: 0.0003
-  lean_standardized: 0.0686
-  lean_standardized_sd: 0.0029
-  tide_component: 0.0026
-  tide_component_sd: 0.0037
-  tide_standardized: -0.0023
+  lean_standardized: 0.0681
+  lean_standardized_sd: 0.003
+  tide_component: 0.0043
+  tide_component_sd: 0.0036
+  tide_standardized: -0.0039
   tide_standardized_sd: 0.0033
-  approval_component: 0.0177
-  approval_component_sd: 0.0019
-  approval_standardized: 0.0184
+  approval_component: 0.0109
+  approval_component_sd: 0.0017
+  approval_standardized: 0.0126
   approval_standardized_sd: 0.0019
   incumbency_adjustment: 0.0
   incumbency_adjustment_sd: 0.0
-  incumbency_standardized: 0.0598
-  incumbency_standardized_sd: 0.0038
-  demographics_component: 0.0002
-  demographics_component_sd: 0.008
-  demographics_standardized: -0.0001
-  demographics_standardized_sd: 0.0025
-  fundraising_component: 0.0863
-  fundraising_component_sd: 0.0065
-  fundraising_standardized: 0.0444
-  fundraising_standardized_sd: 0.0038
+  incumbency_standardized: 0.0602
+  incumbency_standardized_sd: 0.0036
+  demographics_component: -0.0021
+  demographics_component_sd: 0.0064
+  demographics_standardized: 0.0009
+  demographics_standardized_sd: 0.0027
+  fundraising_component: 0.0791
+  fundraising_component_sd: 0.0061
+  fundraising_standardized: 0.0413
+  fundraising_standardized_sd: 0.0035
   demographics_tier: core
-  expected_share_resolved: 0.5816
-  war_resolved: -0.0725
-  war_resolved_sd: 0.0725
+  expected_share_resolved: 0.5668
+  war_resolved: -0.0577
+  war_resolved_sd: 0.0726
   war_factors:
   - District lean
   - Statewide tide
@@ -67,12 +149,12 @@ races:
   actual_primary_share: 1.0
   fair_share: 1.0
   n_candidates: 1
-  primary_baseline_component: 0.9216
+  primary_baseline_component: 0.9239
   primary_baseline_component_sd: 0.0043
   primary_incumbency_component: 0.0
   primary_incumbency_component_sd: 0.0
-  primary_fundraising_component: 0.0784
-  primary_fundraising_component_sd: 0.0046
+  primary_fundraising_component: 0.0761
+  primary_fundraising_component_sd: 0.0045
   primary_expected_share: 1.0
   primary_war: null
   primary_war_sd: null
@@ -95,36 +177,36 @@ races:
   winner: false
   actual_two_party_share: 0.4197
   war: 0.0008
-  intercept_component: 0.4679
-  intercept_component_sd: 0.0308
+  intercept_component: 0.4686
+  intercept_component_sd: 0.0298
   lean_component: 0.0062
   lean_component_sd: 0.0003
-  lean_standardized: 0.0686
-  lean_standardized_sd: 0.0029
-  tide_component: 0.0035
-  tide_component_sd: 0.0049
-  tide_standardized: -0.0023
+  lean_standardized: 0.0681
+  lean_standardized_sd: 0.003
+  tide_component: 0.0057
+  tide_component_sd: 0.0048
+  tide_standardized: -0.0039
   tide_standardized_sd: 0.0033
-  approval_component: -0.0079
-  approval_component_sd: 0.0008
-  approval_standardized: 0.0184
+  approval_component: -0.0049
+  approval_component_sd: 0.0007
+  approval_standardized: 0.0126
   approval_standardized_sd: 0.0019
   incumbency_adjustment: 0.0
   incumbency_adjustment_sd: 0.0
-  incumbency_standardized: 0.0598
-  incumbency_standardized_sd: 0.0038
+  incumbency_standardized: 0.0602
+  incumbency_standardized_sd: 0.0036
   demographics_component: null
   demographics_component_sd: null
   demographics_standardized: null
   demographics_standardized_sd: null
-  fundraising_component: -0.0159
-  fundraising_component_sd: 0.0014
-  fundraising_standardized: 0.0444
-  fundraising_standardized_sd: 0.0038
+  fundraising_component: -0.0146
+  fundraising_component_sd: 0.0013
+  fundraising_standardized: 0.0413
+  fundraising_standardized_sd: 0.0035
   demographics_tier: null
-  expected_share_resolved: 0.4538
-  war_resolved: -0.0341
-  war_resolved_sd: 0.0725
+  expected_share_resolved: 0.461
+  war_resolved: -0.0413
+  war_resolved_sd: 0.0726
   war_factors:
   - District lean
   - Statewide tide
@@ -148,12 +230,12 @@ races:
   actual_primary_share: 1.0
   fair_share: 1.0
   n_candidates: 1
-  primary_baseline_component: 0.9683
-  primary_baseline_component_sd: 0.0046
+  primary_baseline_component: 0.9706
+  primary_baseline_component_sd: 0.0045
   primary_incumbency_component: 0.0
   primary_incumbency_component_sd: 0.0
-  primary_fundraising_component: 0.0317
-  primary_fundraising_component_sd: 0.0019
+  primary_fundraising_component: 0.0294
+  primary_fundraising_component_sd: 0.0017
   primary_expected_share: 1.0
   primary_war: null
   primary_war_sd: null
@@ -177,12 +259,12 @@ races:
   actual_primary_share: 1.0
   fair_share: 1.0
   n_candidates: 1
-  primary_baseline_component: 0.9683
-  primary_baseline_component_sd: 0.0046
+  primary_baseline_component: 0.9706
+  primary_baseline_component_sd: 0.0045
   primary_incumbency_component: 0.0
   primary_incumbency_component_sd: 0.0
-  primary_fundraising_component: 0.0317
-  primary_fundraising_component_sd: 0.0019
+  primary_fundraising_component: 0.0294
+  primary_fundraising_component_sd: 0.0017
   primary_expected_share: 1.0
   primary_war: null
   primary_war_sd: null
@@ -202,6 +284,9 @@ ocpf_finance:
     2024:
       total_raised: 130747.23
       total_spent: 161693.5
+    2026:
+      total_raised: 20045.0
+      total_spent: 9940.32
     2020:
       total_raised: 35444.23
       total_spent: 33843.41

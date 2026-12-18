@@ -14,15 +14,15 @@ races:
   actual_primary_share: 0.079
   fair_share: 0.3333
   n_candidates: 3
-  primary_baseline_component: 0.2671
+  primary_baseline_component: 0.2696
   primary_baseline_component_sd: 0.0039
   primary_incumbency_component: 0.0
   primary_incumbency_component_sd: 0.0
-  primary_fundraising_component: -0.0219
-  primary_fundraising_component_sd: 0.0013
-  primary_expected_share: 0.2453
-  primary_war: -0.1663
-  primary_war_sd: 0.1641
+  primary_fundraising_component: -0.0238
+  primary_fundraising_component_sd: 0.0014
+  primary_expected_share: 0.2458
+  primary_war: -0.1668
+  primary_war_sd: 0.1636
   primary_war_factors:
   - Equal share among candidates
   - Campaign fundraising
