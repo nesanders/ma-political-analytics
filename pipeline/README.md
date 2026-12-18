@@ -2149,7 +2149,7 @@ from zero); U.S. House n=126, R²=0.9074; primary n=1,562, R²=0.2726.
 Odd-year special primaries (2023, 2025) are on disk but, as before, not
 run through `derived_metrics` (it's invoked per even year).
 
-Not done: the new 2025-2026 PD43+ rows weren't pushed to the
-`pd43-raw-cache` branch (only the working branch was authorized), so a
-fresh container will need to re-fetch them — the backfill workflow, now
-extended to 2026, will do that on its next run.
+The new 2025-2026 PD43+ rows were then pushed to the `pd43-raw-cache`
+branch (every row already cached checked unchanged first), along with the
+U.S. House/Senate tables, which were never cached before — so a fresh
+container can restore all six PD43+ offices without re-fetching.
